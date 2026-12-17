@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#130b08" />
+  <title>守株待兔 · 皮影寓言</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="player">
+      <header>
+        <div><p>韩非子 · 五蠹</p><h1>守株待兔</h1></div>
+        <span id="sceneLabel">宋人有耕者 · 1/6</span>
+      </header>
+
+      <div class="stage-shell">
+        <div class="stage" id="stage" data-scene="0">
+          <img class="backdrop" src="./assets/field.png" alt="宋代农田皮影场景" />
+          <div class="paper-texture"></div>
+          <div class="sun" id="sun"></div><div class="moon" id="moon"></div>
+          <div class="cloud c1"></div><div class="cloud c2"></div>
+          <div class="dust d1"></div><div class="dust d2"></div><div class="dust d3"></div>
+          <div class="light-pool"></div>
+
+          <img class="prop stump" id="stump" src="./assets/prop-01.png" alt="树桩" />
+          <img class="prop weeds young" id="youngWeeds" src="./assets/prop-05.png" alt="幼小杂草" />
+          <img class="prop weeds tall" id="tallWeeds" src="./assets/prop-06.png" alt="茂盛杂草" />
+          <img class="prop basket" id="basket" src="./assets/prop-03.png" alt="竹篮" />
+
+          <div class="puppet farmer" id="farmer" aria-label="农夫皮影">
+            <span class="rod rod-a"></span><span class="rod rod-b"></span>
+            <svg class="farmer-svg-rig" viewBox="0 0 1024 1536" aria-hidden="true">
+              <defs>
+                <clipPath id="farmer-body-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M367 356 385 318 424 307 424 286C382 262 360 219 366 170 373 107 427 67 498 66 573 66 632 111 640 176 647 232 618 277 572 297L572 321 616 341 650 390 654 806 624 914 388 914 352 806 354 407Z"/>
+                  <path d="M338 135 420 40 590 50 690 142 610 178 390 180Z"/>
+                </clipPath>
+                <clipPath id="farmer-back-arm-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M386 424C347 425 329 452 313 489L244 628C231 659 241 687 270 699 299 710 322 694 336 665L405 519C422 483 423 444 386 424Z"/>
+                  <path d="M278 626C246 618 224 638 216 671L175 817C166 850 180 878 211 887 243 896 267 877 276 844L316 698C325 665 310 635 278 626Z"/>
+                  <path d="M180 838C143 852 133 889 150 924L183 982 226 955 244 893C247 866 214 826 180 838Z"/>
+                  <circle cx="385" cy="450" r="44"/><circle cx="276" cy="646" r="42"/><circle cx="226" cy="834" r="38"/>
+                </clipPath>
+                <clipPath id="farmer-front-arm-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M611 425C651 425 670 451 686 488L744 628C757 659 746 687 717 699 688 710 664 694 651 665L592 520C577 482 574 444 611 425Z"/>
+                  <path d="M713 626C744 618 767 638 775 671L816 817C825 850 811 878 780 887 748 896 724 877 715 844L675 698C666 665 681 635 713 626Z"/>
+                  <path d="M811 838C848 852 858 889 841 924L808 982 765 955 747 893C744 866 777 826 811 838Z"/>
+                  <circle cx="616" cy="450" r="44"/><circle cx="697" cy="646" r="42"/><circle cx="785" cy="834" r="38"/>
+                </clipPath>
+                <clipPath id="farmer-legs-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M390 868 499 868 465 1088C459 1120 433 1138 400 1132 367 1126 351 1100 358 1068Z"/>
+                  <path d="M399 1060C366 1057 344 1078 341 1112L318 1367C315 1402 336 1425 369 1428 402 1431 425 1410 428 1375L451 1121C454 1087 432 1063 399 1060Z"/>
+                  <path d="M319 1355 424 1355 496 1429C507 1446 497 1465 476 1468L300 1467C278 1463 275 1440 290 1424Z"/>
+                  <path d="M517 868 626 868 658 1068C665 1100 649 1126 616 1132 583 1138 557 1120 551 1088Z"/>
+                  <path d="M617 1060C584 1063 562 1087 565 1121L588 1375C591 1410 614 1431 647 1428 680 1425 701 1402 698 1367L675 1112C672 1078 650 1057 617 1060Z"/>
+                  <path d="M592 1355 697 1355 726 1424C741 1440 738 1463 716 1467L540 1468C519 1465 509 1446 520 1429Z"/>
+                  <circle cx="420" cy="900" r="47"/><circle cx="387" cy="1082" r="47"/><circle cx="350" cy="1376" r="41"/>
+                  <circle cx="586" cy="900" r="47"/><circle cx="615" cy="1082" r="47"/><circle cx="646" cy="1376" r="41"/>
+                </clipPath>
+              </defs>
+              <g class="rig-bone rig-back-arm" clip-path="url(#farmer-back-arm-mask)"><image href="./assets/farmer-master-v3.png" width="1024" height="1536" /></g>
+              <g class="rig-legs" clip-path="url(#farmer-legs-mask)"><image href="./assets/farmer-master-v3.png" width="1024" height="1536" /></g>
+              <g class="rig-body" clip-path="url(#farmer-body-mask)"><image href="./assets/farmer-master-v3.png" width="1024" height="1536" /></g>
+              <g class="rig-bone rig-front-arm" clip-path="url(#farmer-front-arm-mask)"><image href="./assets/farmer-master-v3.png" width="1024" height="1536" /></g>
+            </svg>
+            <span class="part f-hoe"><img src="./assets/farmer-part-11.png" alt="" /></span>
+          </div>
+
+          <div class="puppet rabbit" id="rabbit" aria-label="兔子皮影">
+            <svg class="rabbit-svg-rig" viewBox="0 0 1200 800" aria-hidden="true">
+              <defs>
+                <clipPath id="rabbit-body-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M327 300C374 268 422 258 470 270 525 224 619 213 710 235 828 264 902 340 889 437 878 526 787 568 660 552L463 516C385 502 330 455 312 392Z"/>
+                  <path d="M180 275C231 234 314 236 363 282 411 327 401 407 347 450 295 491 212 475 176 420 144 371 148 315 180 275Z"/>
+                  <circle cx="895" cy="342" r="78"/>
+                  <path d="M231 282C188 226 160 139 183 57 252 102 287 183 279 276Z"/>
+                  <path d="M276 270C260 197 273 112 325 53 360 133 340 226 316 292Z"/>
+                </clipPath>
+                <clipPath id="rabbit-front-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M421 413C452 398 480 416 484 449L470 591C466 626 440 642 410 628 385 616 380 589 387 558Z"/>
+                  <path d="M411 585C435 565 464 571 481 595L526 650C541 673 526 697 499 696L395 691C366 687 354 661 372 639Z"/>
+                  <circle cx="441" cy="432" r="45"/><circle cx="430" cy="595" r="41"/>
+                </clipPath>
+                <clipPath id="rabbit-rear-mask" clipPathUnits="userSpaceOnUse">
+                  <path d="M733 423C771 389 825 400 845 445 863 486 843 531 799 555L690 606C654 620 621 599 623 563 625 536 648 516 676 492Z"/>
+                  <path d="M704 573C748 545 796 560 812 599L840 646 936 665C971 674 973 705 940 717L780 720C746 717 729 700 721 678L676 621C662 602 676 584 704 573Z"/>
+                  <circle cx="779" cy="440" r="49"/><circle cx="704" cy="594" r="45"/>
+                </clipPath>
+              </defs>
+              <g class="rig-bone rig-rabbit-rear" clip-path="url(#rabbit-rear-mask)"><image href="./assets/rabbit-master-v2.png" width="1200" height="800" preserveAspectRatio="none" /></g>
+              <g class="rig-rabbit-body" clip-path="url(#rabbit-body-mask)"><image href="./assets/rabbit-master-v2.png" width="1200" height="800" preserveAspectRatio="none" /></g>
+              <g class="rig-bone rig-rabbit-front" clip-path="url(#rabbit-front-mask)"><image href="./assets/rabbit-master-v2.png" width="1200" height="800" preserveAspectRatio="none" /></g>
+            </svg>
+          </div>
+
+          <div class="impact" id="impact"></div>
+          <div class="crowd" id="crowd"><i></i><i></i><i></i><i></i><i></i></div>
+
+          <div class="caption" id="caption">
+            <small id="kicker">宋国 · 田间</small>
+            <blockquote id="quote">宋人有耕者，田中有株。</blockquote>
+            <p id="narration">一个宋国农夫，日日在田间耕作。</p>
+          </div>
+
+          <div class="transition" id="transition"><i></i></div>
+          <div class="opening" id="opening"><small>韩非子 · 五蠹</small><strong>守株待兔</strong><span>部件骨骼流程验证版</span></div>
+          <div class="ending" id="ending"><small>寓意</small><strong>偶然不可复制，旧法不可固守。</strong><button id="replay">再看一遍</button></div>
+          <div class="frame"></div>
+        </div>
+      </div>
+
+      <footer>
+        <button id="play" aria-label="播放或暂停"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7Z"/></svg><span>播放</span></button>
+        <div class="timeline" id="timeline"><i id="progress"></i></div>
+        <time id="time">00:00 / 00:48</time>
+      </footer>
+    </section>
+
+    <nav class="chapters" id="chapters">
+      <button class="active" data-index="0"><b>01</b><span>耕者</span></button>
+      <button data-index="1"><b>02</b><span>田中有株</span></button>
+      <button data-index="2"><b>03</b><span>兔触株</span></button>
+      <button data-index="3"><b>04</b><span>释耒守株</span></button>
+      <button data-index="4"><b>05</b><span>冀复得兔</span></button>
+      <button data-index="5"><b>06</b><span>宋国笑</span></button>
+    </nav>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
