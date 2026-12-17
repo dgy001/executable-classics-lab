@@ -1,0 +1,420 @@
+{
+  "schemaVersion": "1.0.0",
+  "workspaces": [
+    {
+      "schemaVersion": "1.0.0",
+      "id": "zhouyi-critical-apparatus",
+      "title": "周易十卷",
+      "subtitle": "王弼本系统 · 官方循证记录校勘工作包",
+      "description": "从上海图书馆古籍循证记录中抽取明确的异文、分卷、版式与避讳描述，用于生成可复核的谱系假说。树是算法推断，不是馆藏结论。",
+      "dataTier": "curated_apparatus",
+      "sourceLabel": "上海图书馆古籍知识库 · 《铁琴铜剑楼藏书目录》源流记录",
+      "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+      "retrievedAt": "2026-08-24",
+      "audit": {
+        "catalogInstanceCount": 738,
+        "countVerifiedAt": "2026-08-24",
+        "sourceEndpoint": "https://data1.library.sh.cn/sparql",
+        "sourceWorkUri": "http://data.library.sh.cn/gj/resource/work/uxl77dqet786a16v",
+        "selectedCatalogRecords": 3,
+        "fulltextVerifiedRecords": 0,
+        "imageVerifiedRecords": 0,
+        "statement": "738 是关联至《周易》作品 URI 的书目实例数，不等于 738 套完整全文或影像。当前工作包的异文证据来自一条公开循证记录；全文和逐页图像仍为独立数据门禁。"
+      },
+      "loci": [
+        {
+          "id": "bi-6-ta",
+          "citation": "《比》初六及《象传》",
+          "lemma": "有它吉 / 有他吉",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "dayou-bianxi",
+          "citation": "《大有·象传》",
+          "lemma": "明辩晢 / 明辨晳",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "kan-qi",
+          "citation": "《坎》九五",
+          "lemma": "祇既平 / 祗既平",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "kun-jili",
+          "citation": "《困》六三、《系辞》",
+          "lemma": "蒺藜 / 藜",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "xici-sancai",
+          "citation": "《系辞》",
+          "lemma": "三材 / 三才",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "xugua-fanyu",
+          "citation": "《序卦》",
+          "lemma": "反於家 / 反於其家",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "xugua-youyu",
+          "citation": "《序卦》",
+          "lemma": "决必有遇 / 决必有所遇",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "xugua-dongzhi",
+          "citation": "《序卦》",
+          "lemma": "物不可以终动，动必止之 / 物不可以终动止之",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "qian-yan",
+          "citation": "《乾·文言》",
+          "lemma": "可与言几也 / 可与几也",
+          "kind": "addition",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "fu-qi",
+          "citation": "《复》初九",
+          "lemma": "无祇悔 / 无祗悔",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "zhongfu-mi",
+          "citation": "《中孚》九二、《系辞》",
+          "lemma": "縻 / 靡",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "xici-lishao",
+          "citation": "《系辞》下",
+          "lemma": "力少 / 力小",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "zagua-shi",
+          "citation": "《杂卦》",
+          "lemma": "蛊则饰也 / 蛊则饬也",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "zagua-gou",
+          "citation": "《杂卦》",
+          "lemma": "遘遇也 / 姤遇也",
+          "kind": "reading",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "shuogua-note",
+          "citation": "《说卦》注文",
+          "lemma": "十三字注文存 / 佚",
+          "kind": "omission",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        },
+        {
+          "id": "zagua-note",
+          "citation": "《杂卦》注文",
+          "lemma": "十八字注文存 / 佚",
+          "kind": "omission",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"
+        }
+      ],
+      "editions": [
+        {
+          "id": "song-minqiu",
+          "siglum": "S",
+          "title": "周易十卷",
+          "label": "宋刊本（孝宗时刻）",
+          "date": { "label": "南宋孝宗时期", "start": 1162, "end": 1189, "precision": "reign" },
+          "creator": "王弼、韩康伯注；陆德明释文；邢璹注",
+          "sourceName": "《铁琴铜剑楼藏书目录》循证记录",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+          "verification": "verified",
+          "witnessType": "reference_witness",
+          "readings": {
+            "bi-6-ta": { "text": "它", "state": "variant", "verification": "verified" },
+            "dayou-bianxi": { "text": "辩晢", "state": "variant", "verification": "verified" },
+            "kan-qi": { "text": "祇", "state": "variant", "verification": "verified" },
+            "kun-jili": { "text": "蒺藜", "state": "variant", "verification": "verified" },
+            "xici-sancai": { "text": "材", "state": "variant", "verification": "verified" },
+            "xugua-fanyu": { "text": "反於家", "state": "variant", "verification": "verified" },
+            "xugua-youyu": { "text": "决必有遇", "state": "variant", "verification": "verified" },
+            "xugua-dongzhi": { "text": "物不可以终动，动必止之", "state": "variant", "verification": "verified" },
+            "qian-yan": { "text": "可与言几也", "state": "addition", "verification": "verified" },
+            "fu-qi": { "text": "无祇悔", "state": "variant", "verification": "verified" },
+            "zhongfu-mi": { "text": "縻", "state": "variant", "verification": "verified" },
+            "xici-lishao": { "text": "力少", "state": "variant", "verification": "verified" },
+            "zagua-shi": { "text": "饰", "state": "variant", "verification": "verified" },
+            "zagua-gou": { "text": "遘遇", "state": "variant", "verification": "verified" },
+            "shuogua-note": { "text": "存", "state": "addition", "verification": "verified" },
+            "zagua-note": { "text": "存", "state": "addition", "verification": "verified" }
+          },
+          "layout": {
+            "linesPerHalfLeaf": "12",
+            "charsPerLine": "21–22",
+            "annotationCharsPerLine": "28",
+            "division": "经九卷、略例一卷；序卦与杂卦分子卷",
+            "tabooChars": ["殷", "匡", "筐", "恒", "贞", "徵", "惩", "构", "媾", "遘", "慎"]
+          }
+        },
+        {
+          "id": "yuan-yueshi",
+          "siglum": "Y",
+          "title": "周易九卷［周易］略例一卷",
+          "label": "元相臺岳氏荆溪家塾刻本",
+          "date": { "label": "元", "start": 1271, "end": 1368, "precision": "dynasty" },
+          "creator": "王弼、韩康伯注；陆德明释文；邢璹注",
+          "publisher": "相臺岳氏",
+          "extent": "4册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/erznt6sblaujzopv",
+          "sourceName": "上海图书馆古籍知识库",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/instance/erznt6sblaujzopv",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {
+            "bi-6-ta": { "text": "它", "verification": "derived" },
+            "dayou-bianxi": { "text": "辩晢", "verification": "derived" },
+            "kan-qi": { "text": "祇", "verification": "derived" },
+            "kun-jili": { "text": "蒺藜", "verification": "derived" },
+            "xici-sancai": { "text": "材", "verification": "derived" },
+            "xugua-fanyu": { "text": "反於家", "verification": "derived" },
+            "xugua-youyu": { "text": "决必有遇", "verification": "derived" },
+            "xugua-dongzhi": { "text": "物不可以终动，动必止之", "verification": "derived" },
+            "qian-yan": { "text": "可与几也", "verification": "derived" },
+            "fu-qi": { "text": "无祗悔", "verification": "derived" },
+            "zhongfu-mi": { "text": "靡", "verification": "derived" },
+            "xici-lishao": { "text": "力小", "verification": "derived" },
+            "zagua-shi": { "text": "饬", "verification": "derived" },
+            "zagua-gou": { "text": "姤遇", "verification": "derived" }
+          },
+          "layout": {
+            "division": "经九卷、略例一卷；序卦与杂卦分子卷"
+          }
+        },
+        {
+          "id": "received-text",
+          "siglum": "T",
+          "title": "周易通行本",
+          "label": "循证记录所称通行本",
+          "date": { "label": "年代未定", "precision": "unknown" },
+          "sourceName": "《铁琴铜剑楼藏书目录》循证记录中的对校见本",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+          "verification": "derived",
+          "witnessType": "reference_witness",
+          "readings": {
+            "bi-6-ta": { "text": "他", "state": "corrected", "verification": "derived" },
+            "dayou-bianxi": { "text": "辨晳", "state": "corrected", "verification": "derived" },
+            "kan-qi": { "text": "祗", "state": "corrected", "verification": "derived" },
+            "kun-jili": { "text": "藜", "state": "corrected", "verification": "derived" },
+            "xici-sancai": { "text": "才", "state": "corrected", "verification": "derived" },
+            "xugua-fanyu": { "text": "反於其家", "state": "corrected", "verification": "derived" },
+            "xugua-youyu": { "text": "决必有所遇", "state": "corrected", "verification": "derived" },
+            "xugua-dongzhi": { "text": "物不可以终动止之", "state": "corrected", "verification": "derived" },
+            "qian-yan": { "text": "可与几也", "verification": "derived" },
+            "fu-qi": { "text": "无祗悔", "verification": "derived" },
+            "zhongfu-mi": { "text": "靡", "verification": "derived" },
+            "xici-lishao": { "text": "力小", "verification": "derived" },
+            "zagua-shi": { "text": "饬", "verification": "derived" },
+            "zagua-gou": { "text": "姤遇", "verification": "derived" },
+            "shuogua-note": { "text": "佚", "state": "omission", "verification": "derived" },
+            "zagua-note": { "text": "佚", "state": "omission", "verification": "derived" }
+          }
+        },
+        {
+          "id": "official-text",
+          "siglum": "G",
+          "title": "周易官本",
+          "label": "循证记录所称官本",
+          "date": { "label": "年代未定", "precision": "unknown" },
+          "sourceName": "《铁琴铜剑楼藏书目录》循证记录中的对校见本",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+          "verification": "derived",
+          "witnessType": "reference_witness",
+          "readings": {
+            "bi-6-ta": { "text": "他", "verification": "derived" },
+            "dayou-bianxi": { "text": "辨晳", "verification": "derived" },
+            "kan-qi": { "text": "祗", "verification": "derived" },
+            "kun-jili": { "text": "藜", "verification": "derived" },
+            "xici-sancai": { "text": "才", "verification": "derived" },
+            "xugua-fanyu": { "text": "反於其家", "verification": "derived" },
+            "xugua-youyu": { "text": "决必有所遇", "verification": "derived" },
+            "xugua-dongzhi": { "text": "物不可以终动止之", "verification": "derived" },
+            "qian-yan": { "text": "可与几也", "verification": "derived" },
+            "fu-qi": { "text": "无祗悔", "verification": "derived" },
+            "zhongfu-mi": { "text": "靡", "verification": "derived" },
+            "xici-lishao": { "text": "力小", "verification": "derived" },
+            "zagua-shi": { "text": "饬", "verification": "derived" },
+            "zagua-gou": { "text": "姤遇", "verification": "derived" },
+            "shuogua-note": { "text": "佚", "state": "omission", "verification": "derived" },
+            "zagua-note": { "text": "佚", "state": "omission", "verification": "derived" }
+          }
+        },
+        {
+          "id": "kaowen-citation",
+          "siglum": "K",
+          "title": "《考文》所载见本",
+          "label": "日本山井鼎《考文》引证见本",
+          "date": { "label": "年代未定", "precision": "unknown" },
+          "sourceName": "《铁琴铜剑楼藏书目录》循证记录中的旁证",
+          "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+          "verification": "derived",
+          "witnessType": "reference_witness",
+          "readings": {
+            "shuogua-note": { "text": "存", "state": "addition", "verification": "derived" },
+            "zagua-note": { "text": "存", "state": "addition", "verification": "derived" }
+          }
+        }
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "zhouyi-catalog-audit",
+      "title": "周易",
+      "subtitle": "上图古籍图谱 · 公开版本实例审计样本",
+      "description": "8 条从公开 RDF 逐条核验的真实书目实例。该工作区用于证明多版本元数据覆盖，不具备逐字校勘证据，因此系统会拒绝生成谱系。",
+      "dataTier": "catalog",
+      "sourceLabel": "上海图书馆古籍知识库公开 SPARQL 与资源 URI",
+      "sourceUri": "http://data.library.sh.cn/gj/resource/work/uxl77dqet786a16v",
+      "retrievedAt": "2026-08-24",
+      "audit": {
+        "catalogInstanceCount": 738,
+        "countVerifiedAt": "2026-08-24",
+        "sourceEndpoint": "https://data1.library.sh.cn/sparql",
+        "sourceWorkUri": "http://data.library.sh.cn/gj/resource/work/uxl77dqet786a16v",
+        "selectedCatalogRecords": 8,
+        "fulltextVerifiedRecords": 0,
+        "imageVerifiedRecords": 0,
+        "statement": "已证明同一作品 URI 下存在大规模多版本书目实例；未证明这些实例均有完整数字全文或可再发布影像。"
+      },
+      "loci": [],
+      "editions": [
+        {
+          "id": "ey3izt3fqnbp8sv8",
+          "siglum": "S1",
+          "title": "周易九卷略例一卷",
+          "label": "宋刻本",
+          "date": { "label": "宋", "start": 960, "end": 1279, "precision": "dynasty" },
+          "creator": "王弼、韩康伯注；王弼撰；邢璹注",
+          "extent": "4册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/ey3izt3fqnbp8sv8",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "w70a8l4a87u01v4g",
+          "siglum": "S2",
+          "title": "周易九卷［周易］略例一卷",
+          "label": "宋刻本",
+          "date": { "label": "宋", "start": 960, "end": 1279, "precision": "dynasty" },
+          "creator": "王弼、韩康伯注；陆德明释文；邢璹注",
+          "extent": "3册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/w70a8l4a87u01v4g",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "qb60u87r0lb4lxml",
+          "siglum": "S3",
+          "title": "周易十一卷",
+          "label": "宋刻本",
+          "date": { "label": "宋", "start": 960, "end": 1279, "precision": "dynasty" },
+          "creator": "朱震集传",
+          "extent": "6册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/qb60u87r0lb4lxml",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "erznt6sblaujzopv",
+          "siglum": "Y1",
+          "title": "周易九卷［周易］略例一卷",
+          "label": "元相臺岳氏荆溪家塾刻本",
+          "date": { "label": "元", "start": 1271, "end": 1368, "precision": "dynasty" },
+          "creator": "王弼、韩康伯注；陆德明释文；邢璹注",
+          "publisher": "相臺岳氏",
+          "extent": "4册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/erznt6sblaujzopv",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "ecdsf41vqdmkgw7p",
+          "siglum": "Y2",
+          "title": "周易十二卷",
+          "label": "元刻本",
+          "date": { "label": "元", "start": 1271, "end": 1368, "precision": "dynasty" },
+          "creator": "丁易东象义",
+          "extent": "17册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/ecdsf41vqdmkgw7p",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "wy4wazfz8hw5h7os",
+          "siglum": "M",
+          "title": "周易一卷",
+          "label": "明嘉靖三十一年翁溥刻本",
+          "date": { "label": "明嘉靖三十一年", "start": 1552, "end": 1552, "precision": "exact" },
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/wy4wazfz8hw5h7os",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "alirhvd1cm7eyxzh",
+          "siglum": "KX",
+          "title": "周易",
+          "label": "清康熙刻本",
+          "date": { "label": "清康熙", "start": 1662, "end": 1722, "precision": "reign" },
+          "extent": "1册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/alirhvd1cm7eyxzh",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        },
+        {
+          "id": "j2bdxi0xmuwqghyg",
+          "siglum": "QL",
+          "title": "周易十卷",
+          "label": "清乾隆刻本",
+          "date": { "label": "清乾隆", "start": 1736, "end": 1795, "precision": "reign" },
+          "creator": "王弼注",
+          "extent": "4册",
+          "catalogUri": "http://data.library.sh.cn/gj/resource/instance/j2bdxi0xmuwqghyg",
+          "sourceName": "上海图书馆古籍知识库",
+          "verification": "verified",
+          "witnessType": "physical_edition",
+          "readings": {}
+        }
+      ]
+    }
+  ]
+}

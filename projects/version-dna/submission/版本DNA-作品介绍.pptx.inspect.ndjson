@@ -1,0 +1,250 @@
+{"kind":"deck","id":"pr/zl2mbv","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"VERSION DNA 2.0","textShapes":6}
+{"kind":"textbox","id":"sh/fu94fe98","slide":1,"name":"cover-eyebrow","text":"VERSION DNA 2.0","textPreview":"VERSION DNA 2.0","textChars":15,"textLines":1,"bbox":[64,62,360,28]}
+{"kind":"textbox","id":"sh/547294r6","slide":1,"name":"cover-title","text":"版本 DNA","textPreview":"版本 DNA","textChars":6,"textLines":1,"bbox":[64,174,760,88]}
+{"kind":"textbox","id":"sh/k3yl0zql","slide":1,"name":"cover-subtitle","text":"让古籍版本自己长出一棵可审阅的谱系树","textPreview":"让古籍版本自己长出一棵可审阅的谱系树","textChars":18,"textLines":1,"bbox":[64,282,930,52]}
+{"kind":"shape","id":"sh/7qp4be9c","slide":1,"bbox":[64,380,1152,2]}
+{"kind":"textbox","id":"sh/65g3298r","slide":1,"name":"cover-flow","text":"古籍 PDF → 本机识读 → 自动校勘 → 谱系推断 → 未知本落位","textPreview":"古籍 PDF → 本机识读 → 自动校勘 → 谱系推断 → 未知本落位","textChars":35,"textLines":1,"bbox":[64,412,980,40]}
+{"kind":"textbox","id":"sh/ts7md4r2","slide":1,"name":"cover-context","text":"第十一届上海图书馆开放数据竞赛｜应用开发及智能体","textPreview":"第十一届上海图书馆开放数据竞赛｜应用开发及智能体","textChars":24,"textLines":1,"bbox":[64,608,760,30]}
+{"kind":"textbox","id":"sh/sryl4zqx","slide":1,"name":"cover-url","text":"https://version-dna-shl-2026.netlify.app","textPreview":"https://version-dna-shl-2026.netlify.app","textChars":40,"textLines":1,"bbox":[64,644,760,24]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":"[Sources]\n- https://version-dna-shl-2026.netlify.app\n- https://opendata.library.sh.cn/news/2026/4/23/index.html"}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"作品概述","textShapes":9}
+{"kind":"textbox","id":"sh/nu58f2hs","slide":2,"name":"section-2","text":"作品概述","textPreview":"作品概述","textChars":4,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/9072xkry","slide":2,"name":"title-2","text":"不是看两本书哪里不同，而是判断它们怎样传承","textPreview":"不是看两本书哪里不同，而是判断它们怎样传承","textChars":21,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/ozy1ofad","slide":2,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/b29kza94","slide":2,"name":"overview-input-label","text":"输入","textPreview":"输入","textChars":2,"textLines":1,"bbox":[64,178,120,26]}
+{"kind":"textbox","id":"sh/a10jqpsj","slide":2,"name":"overview-input","text":"古籍 PDF 入库；同书版本建树","textPreview":"古籍 PDF 入库；同书版本建树","textChars":16,"textLines":1,"bbox":[64,208,330,42]}
+{"kind":"textbox","id":"sh/x4r21kru","slide":2,"name":"overview-output-label","text":"输出","textPreview":"输出","textChars":2,"textLines":1,"bbox":[64,288,120,26]}
+{"kind":"textbox","id":"sh/w3i1sfa9","slide":2,"name":"overview-output","text":"可解释谱系树\n逐条证据\n未知版本位置","textPreview":"可解释谱系树 | 逐条证据 | 未知版本位置","textChars":18,"textLines":3,"bbox":[64,320,330,150]}
+{"kind":"textbox","id":"sh/r65knqtk","slide":2,"name":"overview-boundary","text":"PDF 页面与正文只在用户浏览器处理；OCR 结果待复核，人工采纳不改写官方数据。","textPreview":"PDF 页面与正文只在用户浏览器处理；OCR 结果待复核，人工采纳不改写官方数据。","textChars":41,"textLines":1,"bbox":[64,514,350,76]}
+{"kind":"shape","id":"sh/ove9o7yd","slide":2,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/9wnqhczy","slide":2,"name":"footer-name-2","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/mtwrmxg7","slide":2,"name":"footer-page-2","text":"02 / 12","textPreview":"02 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"image","id":"im/vu5wza18","slide":2,"name":"","bbox":[448,176,768,432]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":"[Sources]\n- https://version-dna-shl-2026.netlify.app\n- 项目内：output/browser/desktop-auto-tree.png"}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"解决的主要问题","textShapes":11}
+{"kind":"textbox","id":"sh/w7ulsvqp","slide":3,"name":"section-3","text":"解决的主要问题","textPreview":"解决的主要问题","textChars":7,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/cza94vmx","slide":3,"name":"title-3","text":"现有数字工具停在识字与对照，版本学问题仍靠人工拼接","textPreview":"现有数字工具停在识字与对照，版本学问题仍靠人工拼接","textChars":25,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/d0jax03i","slide":3,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/298ryl4v","slide":3,"name":"problem-ocr","text":"OCR","textPreview":"OCR","textChars":3,"textLines":1,"bbox":[64,184,300,38]}
+{"kind":"textbox","id":"sh/3ah8rqlg","slide":3,"name":"problem-ocr-copy","text":"告诉你“写了什么”\n不回答“从哪一本来”","textPreview":"告诉你“写了什么” | 不回答“从哪一本来”","textChars":20,"textLines":2,"bbox":[64,238,300,82]}
+{"kind":"shape","id":"sh/obq90bml","slide":3,"bbox":[398,178,1,330]}
+{"kind":"textbox","id":"sh/pcjqtg36","slide":3,"name":"problem-collate","text":"并排校勘","textPreview":"并排校勘","textChars":4,"textLines":1,"bbox":[440,184,300,38]}
+{"kind":"textbox","id":"sh/m5cra54z","slide":3,"name":"problem-collate-copy","text":"告诉你“A 与 B 不同”\n不判断谁先、谁后、谁可能翻刻谁","textPreview":"告诉你“A 与 B 不同” | 不判断谁先、谁后、谁可能翻刻谁","textChars":29,"textLines":2,"bbox":[440,238,330,110]}
+{"kind":"shape","id":"sh/n6ls3alk","slide":3,"bbox":[814,178,1,330]}
+{"kind":"textbox","id":"sh/n2l4fq98","slide":3,"name":"problem-dna","text":"版本 DNA","textPreview":"版本 DNA","textChars":6,"textLines":1,"bbox":[856,184,330,38]}
+{"kind":"textbox","id":"sh/m1c3mlsn","slide":3,"name":"problem-dna-copy","text":"把异文、年代、版式与改正方向组织成\n“父本 → 子本”的可审阅证据链","textPreview":"把异文、年代、版式与改正方向组织成 | “父本 → 子本”的可审阅证据链","textChars":34,"textLines":2,"bbox":[856,238,330,110]}
+{"kind":"shape","id":"sh/943mhgre","slide":3,"bbox":[64,532,1152,2]}
+{"kind":"textbox","id":"sh/83ulovat","slide":3,"name":"problem-question","text":"用户真正要回答：这一本位于版本树的哪里？为什么？还有哪些备选解释？","textPreview":"用户真正要回答：这一本位于版本树的哪里？为什么？还有哪些备选解释？","textChars":33,"textLines":1,"bbox":[64,560,1120,52]}
+{"kind":"shape","id":"sh/v6l4jq94","slide":3,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/a5c3ql8z","slide":3,"name":"footer-name-3","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/x8nml0ra","slide":3,"name":"footer-page-3","text":"03 / 12","textPreview":"03 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":"[Sources]\n- https://opendata.library.sh.cn/news/2026/4/23/index.html\n- https://opendata.library.sh.cn/docs/"}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"解决的主要问题","textShapes":27}
+{"kind":"textbox","id":"sh/knex8j21","slide":4,"name":"section-4","text":"解决的主要问题","textPreview":"解决的主要问题","textChars":7,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/1cj2d8b6","slide":4,"name":"title-4","text":"数据不闭环，就不生成一棵看似漂亮的假树","textPreview":"数据不闭环，就不生成一棵看似漂亮的假树","textChars":19,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/0ba143al","slide":4,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/rm1k7yt4","slide":4,"name":"metric-738-64","text":"738","textPreview":"738","textChars":3,"textLines":1,"bbox":[64,178,300,62]}
+{"kind":"textbox","id":"sh/ql8jytsj","slide":4,"name":"metric-label-64","text":"《周易》关联目录实例\n不是 738 套数字全文","textPreview":"《周易》关联目录实例 | 不是 738 套数字全文","textChars":23,"textLines":2,"bbox":[64,240,300,52]}
+{"kind":"shape","id":"sh/doj29oba","slide":4,"bbox":[390,176,1,160]}
+{"kind":"textbox","id":"sh/sna103ap","slide":4,"name":"metric-16-438","text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[438,178,300,62]}
+{"kind":"textbox","id":"sh/3ihk3et8","slide":4,"name":"metric-label-438","text":"当前官方循证记录中\n可结构化的校勘位置","textPreview":"当前官方循证记录中 | 可结构化的校勘位置","textChars":19,"textLines":2,"bbox":[438,240,300,52]}
+{"kind":"shape","id":"sh/ih8ju9sn","slide":4,"bbox":[764,176,1,160]}
+{"kind":"textbox","id":"sh/kbm987y5","slide":4,"name":"metric-0 + 0-812","text":"0 + 0","textPreview":"0 + 0","textChars":5,"textLines":1,"bbox":[812,178,360,62]}
+{"kind":"textbox","id":"sh/5cva1cfq","slide":4,"name":"metric-label-812","text":"已核验完整全文 + 逐页影像\n绝不把目录冒充正文","textPreview":"已核验完整全文 + 逐页影像 | 绝不把目录冒充正文","textChars":24,"textLines":2,"bbox":[812,240,360,52]}
+{"kind":"textbox","id":"sh/i94r6xgz","slide":4,"name":"gate-title","text":"四级数据门禁","textPreview":"四级数据门禁","textChars":6,"textLines":1,"bbox":[64,392,250,32]}
+{"kind":"textbox","id":"sh/jadsz2xk","slide":4,"name":"gate-num-0","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[64,456,34,34]}
+{"kind":"textbox","id":"sh/w72947yt","slide":4,"name":"gate-label-0","text":"目录级","textPreview":"目录级","textChars":3,"textLines":1,"bbox":[106,452,190,34]}
+{"kind":"textbox","id":"sh/x8vaxsfe","slide":4,"name":"gate-desc-0","text":"题名、版本、年代","textPreview":"题名、版本、年代","textChars":8,"textLines":1,"bbox":[106,492,205,42]}
+{"kind":"textbox","id":"sh/a5kr2xg3","slide":4,"name":"gate-arrow-0","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[308,458,32,34]}
+{"kind":"textbox","id":"sh/v6tsv2xo","slide":4,"name":"gate-num-1","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[350,456,34,34]}
+{"kind":"textbox","id":"sh/g36tgryd","slide":4,"name":"gate-label-1","text":"校勘级","textPreview":"校勘级","textChars":3,"textLines":1,"bbox":[392,452,190,34]}
+{"kind":"textbox","id":"sh/h4fa9wfy","slide":4,"name":"gate-desc-1","text":"同位置明确读法","textPreview":"同位置明确读法","textChars":7,"textLines":1,"bbox":[392,492,205,42]}
+{"kind":"textbox","id":"sh/p0batw72","slide":4,"name":"gate-arrow-1","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[594,458,32,34]}
+{"kind":"textbox","id":"sh/oz29krqh","slide":4,"name":"gate-num-2","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[636,456,34,34]}
+{"kind":"textbox","id":"sh/3ytsrmpw","slide":4,"name":"gate-label-2","text":"全文级","textPreview":"全文级","textChars":3,"textLines":1,"bbox":[678,452,190,34]}
+{"kind":"textbox","id":"sh/2xkrih8b","slide":4,"name":"gate-desc-2","text":"完整可定位文本","textPreview":"完整可定位文本","textChars":7,"textLines":1,"bbox":[678,492,205,42]}
+{"kind":"textbox","id":"sh/1wbapc7q","slide":4,"name":"gate-arrow-2","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[880,458,32,34]}
+{"kind":"textbox","id":"sh/gv29g7q5","slide":4,"name":"gate-num-3","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[922,456,34,34]}
+{"kind":"textbox","id":"sh/fu9sn2p0","slide":4,"name":"gate-label-3","text":"页图级","textPreview":"页图级","textChars":3,"textLines":1,"bbox":[964,452,190,34]}
+{"kind":"textbox","id":"sh/et0reh8f","slide":4,"name":"gate-desc-3","text":"逐页影像与版式","textPreview":"逐页影像与版式","textChars":7,"textLines":1,"bbox":[964,492,205,42]}
+{"kind":"textbox","id":"sh/tsrqlc7u","slide":4,"name":"gate-condition","text":"门禁条件：≥ 3 个见本 · ≥ 3 个可比位置 · ≥ 3 个见本实际贡献证据","textPreview":"门禁条件：≥ 3 个见本 · ≥ 3 个可比位置 · ≥ 3 个见本实际贡献证据","textChars":40,"textLines":1,"bbox":[64,586,900,34]}
+{"kind":"shape","id":"sh/sri9s7q9","slide":4,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/ilwf69kv","slide":4,"name":"footer-name-4","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/jm5gze1g","slide":4,"name":"footer-page-4","text":"04 / 12","textPreview":"04 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":"[Sources]\n- https://data1.library.sh.cn/sparql\n- http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8\n- 项目内：research/DATA_AUDIT.md"}
+{"kind":"slide","id":"sl/i107q5of","slide":5,"title":"技术实现方案","textShapes":22}
+{"kind":"textbox","id":"sh/xwn2dszi","slide":5,"name":"section-5","text":"技术实现方案","textPreview":"技术实现方案","textChars":6,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/dgbulwnm","slide":5,"name":"title-5","text":"整条链路在用户浏览器内完成，数据不外传","textPreview":"整条链路在用户浏览器内完成，数据不外传","textChars":19,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/cf2tcr61","slide":5,"bbox":[64,139,1152,1]}
+{"kind":"shape","id":"sh/z2tcnm5s","slide":5,"name":"pipeline-node-0","bbox":[64,236,130,94]}
+{"kind":"textbox","id":"sh/yhkbe1o7","slide":5,"name":"pipeline-text-0","text":"古籍 PDF","textPreview":"古籍 PDF","textChars":6,"textLines":1,"bbox":[76,260,106,52]}
+{"kind":"textbox","id":"sh/l4bupwny","slide":5,"name":"pipeline-arrow-0","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[199,268,28,34]}
+{"kind":"shape","id":"sh/032tgr6d","slide":5,"name":"pipeline-node-1","bbox":[228,236,145,94]}
+{"kind":"textbox","id":"sh/n6dcr65o","slide":5,"name":"pipeline-text-1","text":"文本层 / OCR","textPreview":"文本层 / OCR","textChars":9,"textLines":1,"bbox":[240,260,121,52]}
+{"kind":"textbox","id":"sh/m5kbi1oj","slide":5,"name":"pipeline-arrow-1","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[378,268,28,34]}
+{"kind":"shape","id":"sh/w32dkbuh","slide":5,"name":"pipeline-node-2","bbox":[407,236,145,94]}
+{"kind":"textbox","id":"sh/x4vedgvm","slide":5,"name":"pipeline-text-2","text":"逐页质检","textPreview":"逐页质检","textChars":4,"textLines":1,"bbox":[419,260,121,52]}
+{"kind":"textbox","id":"sh/ahkvi1cb","slide":5,"name":"pipeline-arrow-2","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[557,268,28,34]}
+{"kind":"shape","id":"sh/v2twb6dw","slide":5,"name":"pipeline-node-3","bbox":[586,236,130,94]}
+{"kind":"textbox","id":"sh/k7mxovud","slide":5,"name":"pipeline-text-3","text":"自动校勘","textPreview":"自动校勘","textChars":4,"textLines":1,"bbox":[598,260,106,52]}
+{"kind":"textbox","id":"sh/58vehgvy","slide":5,"name":"pipeline-arrow-3","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[721,268,28,34]}
+{"kind":"shape","id":"sh/i54fmlc7","slide":5,"name":"pipeline-node-4","bbox":[750,236,150,94]}
+{"kind":"textbox","id":"sh/j6dwfqds","slide":5,"name":"pipeline-text-4","text":"年代约束树","textPreview":"年代约束树","textChars":5,"textLines":1,"bbox":[762,260,126,52]}
+{"kind":"textbox","id":"sh/sb6xsvu9","slide":5,"name":"pipeline-arrow-4","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[905,268,28,34]}
+{"kind":"shape","id":"sh/tcfel0vu","slide":5,"name":"pipeline-node-5","bbox":[934,236,135,94]}
+{"kind":"textbox","id":"sh/hgrmpwj2","slide":5,"name":"pipeline-text-5","text":"200 次\nBootstrap","textPreview":"200 次 | Bootstrap","textChars":15,"textLines":2,"bbox":[946,260,111,52]}
+{"kind":"textbox","id":"sh/gfi5grih","slide":5,"name":"pipeline-arrow-5","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[1074,268,28,34]}
+{"kind":"shape","id":"sh/fe94nm1w","slide":5,"name":"pipeline-node-6","bbox":[1103,236,180,94]}
+{"kind":"textbox","id":"sh/ud0ne10b","slide":5,"name":"pipeline-text-6","text":"人工审阅 /\n未知落位","textPreview":"人工审阅 / | 未知落位","textChars":11,"textLines":2,"bbox":[1115,260,156,52]}
+{"kind":"textbox","id":"sh/pkr6tgjy","slide":5,"name":"arch-rule-title","text":"入库原则","textPreview":"入库原则","textChars":4,"textLines":1,"bbox":[64,402,240,30]}
+{"kind":"textbox","id":"sh/4ji5kbid","slide":5,"name":"arch-rule-copy","text":"文本层直接提取；扫描页使用本机繁体 OCR。失败页、低置信度与处理方法逐页可见。","textPreview":"文本层直接提取；扫描页使用本机繁体 OCR。失败页、低置信度与处理方法逐页可见。","textChars":40,"textLines":1,"bbox":[64,446,520,84]}
+{"kind":"shape","id":"sh/3i94r61s","slide":5,"bbox":[618,400,1,160]}
+{"kind":"textbox","id":"sh/2h0ni107","slide":5,"name":"arch-repeat-title","text":"可审计原则","textPreview":"可审计原则","textChars":5,"textLines":1,"bbox":[660,402,240,30]}
+{"kind":"textbox","id":"sh/5o7mhcju","slide":5,"name":"arch-repeat-copy","text":"每部 PDF 保留页级方法、OCR 置信度、失败页、版本指纹与转录；Bootstrap 固定种子。","textPreview":"每部 PDF 保留页级方法、OCR 置信度、失败页、版本指纹与转录；Bootstrap 固定种子。","textChars":49,"textLines":1,"bbox":[660,446,500,84]}
+{"kind":"textbox","id":"sh/kny587i9","slide":5,"name":"arch-limits","text":"PDF：单部 ≤ 200 MB · 每批 ≤ 500 MB · 最多 8 部；谱系需 3–20 个同书版本。","textPreview":"PDF：单部 ≤ 200 MB · 每批 ≤ 500 MB · 最多 8 部；谱系需 3–20 个同书版本。","textChars":54,"textLines":1,"bbox":[64,590,1000,30]}
+{"kind":"shape","id":"sh/atcjidg7","slide":5,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/vu5kbihc","slide":5,"name":"footer-name-5","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/wve1knyx","slide":5,"name":"footer-page-5","text":"05 / 12","textPreview":"05 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"notes","id":"nt/i107q5of","slide":5,"text":"[Sources]\n- 项目内：src/collation.ts\n- 项目内：src/algorithm.ts\n- https://version-dna-shl-2026.netlify.app"}
+{"kind":"slide","id":"sl/x8f69ofe","slide":6,"title":"技术实现方案","textShapes":10}
+{"kind":"textbox","id":"sh/j6dcr65c","slide":6,"name":"section-6","text":"技术实现方案","textPreview":"技术实现方案","textChars":6,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/yhg7epsj","slide":6,"name":"title-6","text":"PDF 入库后的正文，自动进入同书版本校勘池","textPreview":"PDF 入库后的正文，自动进入同书版本校勘池","textChars":22,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/zi98nu94","slide":6,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/98rqt4r6","slide":6,"name":"collate-base","text":"单本先闭环","textPreview":"单本先闭环","textChars":5,"textLines":1,"bbox":[866,184,260,28]}
+{"kind":"textbox","id":"sh/ml07i9sv","slide":6,"name":"collate-base-copy","text":"先得逐页转录、质量报告与版本指纹；不必凑满三本才有结果。","textPreview":"先得逐页转录、质量报告与版本指纹；不必凑满三本才有结果。","textChars":28,"textLines":1,"bbox":[866,222,320,72]}
+{"kind":"shape","id":"sh/7m98ru9g","slide":6,"bbox":[866,314,320,1]}
+{"kind":"textbox","id":"sh/oryp8fah","slide":6,"name":"collate-loci","text":"同书再建树","textPreview":"同书再建树","textChars":5,"textLines":1,"bbox":[866,338,260,28]}
+{"kind":"textbox","id":"sh/pc76hkr2","slide":6,"name":"collate-loci-copy","text":"三部同书版本自动对齐；无关作品由同书门禁拒绝，避免生成伪谱系。","textPreview":"三部同书版本自动对齐；无关作品由同书门禁拒绝，避免生成伪谱系。","textChars":31,"textLines":1,"bbox":[866,376,320,92]}
+{"kind":"shape","id":"sh/h4bupgn6","slide":6,"bbox":[866,486,320,1]}
+{"kind":"textbox","id":"sh/w32twb6l","slide":6,"name":"collate-boundary","text":"识读边界","textPreview":"识读边界","textChars":4,"textLines":1,"bbox":[866,510,260,28]}
+{"kind":"textbox","id":"sh/v2tcn650","slide":6,"name":"collate-boundary-copy","text":"文本层与 OCR 均标明来源；机器识读不会自动升级为权威古籍全文。","textPreview":"文本层与 OCR 均标明来源；机器识读不会自动升级为权威古籍全文。","textChars":33,"textLines":1,"bbox":[866,548,320,70]}
+{"kind":"shape","id":"sh/u1kbu1ov","slide":6,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/5svutgni","slide":6,"name":"footer-name-6","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/47mt0b6x","slide":6,"name":"footer-page-6","text":"06 / 12","textPreview":"06 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"image","id":"im/lw3uh4be","slide":6,"name":"","bbox":[64,176,760,428]}
+{"kind":"notes","id":"nt/x8f69ofe","slide":6,"text":"[Sources]\n- 项目内：output/browser/desktop-auto-collation.png\n- http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8\n- 项目内：src/collation.ts"}
+{"kind":"slide","id":"sl/gnmp4jqx","slide":7,"title":"技术实现方案","textShapes":8}
+{"kind":"textbox","id":"sh/cbq1sv25","slide":7,"name":"section-7","text":"技术实现方案","textPreview":"技术实现方案","textChars":6,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/cb2tkvap","slide":7,"name":"title-7","text":"树的每一条边，都能打开看它为什么成立","textPreview":"树的每一条边，都能打开看它为什么成立","textChars":18,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/dcbud0ra","slide":7,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/ydkbm5sv","slide":7,"name":"infer-score-title","text":"父子关系分","textPreview":"父子关系分","textChars":5,"textLines":1,"bbox":[64,180,300,30]}
+{"kind":"textbox","id":"sh/zedcfa9g","slide":7,"name":"infer-score-list","text":"共有稀见异文\n+ 共有特殊讹误\n+ 后出本改正方向\n+ 版式一致\n+ 年代方向\n− 冲突读法","textPreview":"共有稀见异文 | + 共有特殊讹误 | + 后出本改正方向 | + 版式一致 | + 年代方向 | − 冲突读法","textChars":46,"textLines":6,"bbox":[64,226,300,220]}
+{"kind":"shape","id":"sh/kzmdova1","slide":7,"bbox":[64,472,310,1]}
+{"kind":"textbox","id":"sh/l0vuh0rm","slide":7,"name":"infer-bootstrap-title","text":"Bootstrap 支持率","textPreview":"Bootstrap 支持率","textChars":13,"textLines":1,"bbox":[64,496,300,30]}
+{"kind":"textbox","id":"sh/eh0ba1sr","slide":7,"name":"infer-bootstrap-copy","text":"对校勘位置有放回重采样 200 次；边上百分比是关系重现率，不是“版本真伪概率”。","textPreview":"对校勘位置有放回重采样 200 次；边上百分比是关系重现率，不是“版本真伪概率”。","textChars":41,"textLines":1,"bbox":[64,536,320,84]}
+{"kind":"shape","id":"sh/baxkjqlk","slide":7,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/a9ojq5kz","slide":7,"name":"footer-name-7","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/xcz2l03q","slide":7,"name":"footer-page-7","text":"07 / 12","textPreview":"07 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"image","id":"im/k36xo3i5","slide":7,"name":"","bbox":[420,176,796,448]}
+{"kind":"notes","id":"nt/gnmp4jqx","slide":7,"text":"[Sources]\n- 项目内：output/browser/desktop-auto-tree.png\n- 项目内：src/algorithm.ts\n- https://version-dna-shl-2026.netlify.app"}
+{"kind":"slide","id":"sl/fu1gfa1s","slide":8,"title":"技术实现方案","textShapes":9}
+{"kind":"textbox","id":"sh/0jydkreh","slide":8,"name":"section-8","text":"技术实现方案","textPreview":"技术实现方案","textChars":6,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/18byd4zy","slide":8,"name":"title-8","text":"未知版本可以直接上传 PDF，重新进入整棵树","textPreview":"未知版本可以直接上传 PDF，重新进入整棵树","textChars":22,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/g72x4zyd","slide":8,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/ri9g7uhw","slide":8,"name":"unknown-eyebrow","text":"DROP AN UNKNOWN EDITION","textPreview":"DROP AN UNKNOWN EDITION","textChars":23,"textLines":1,"bbox":[64,184,340,24]}
+{"kind":"textbox","id":"sh/6h0fypgb","slide":8,"name":"unknown-input","text":"1 份未知 PDF","textPreview":"1 份未知 PDF","textChars":9,"textLines":1,"bbox":[64,226,330,40]}
+{"kind":"textbox","id":"sh/tkby9kzm","slide":8,"name":"unknown-steps","text":"提取文本层或本机 OCR\n重新与已知见本对齐\n生成同一套异文坐标\n执行年代约束与 200 次重采样","textPreview":"提取文本层或本机 OCR | 重新与已知见本对齐 | 生成同一套异文坐标 | 执行年代约束与 200 次重采样","textChars":49,"textLines":4,"bbox":[64,286,330,126]}
+{"kind":"shape","id":"sh/sjix0zy1","slide":8,"bbox":[64,444,320,1]}
+{"kind":"textbox","id":"sh/je9g3ahk","slide":8,"name":"unknown-output-label","text":"输出","textPreview":"输出","textChars":2,"textLines":1,"bbox":[64,470,120,24]}
+{"kind":"textbox","id":"sh/id0fu50z","slide":8,"name":"unknown-output","text":"首选位置\n备选父本\n逐条依据\n可能的子树调整","textPreview":"首选位置 | 备选父本 | 逐条依据 | 可能的子树调整","textChars":22,"textLines":4,"bbox":[64,508,300,126]}
+{"kind":"shape","id":"sh/98rehwve","slide":8,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/m5gvmhwn","slide":8,"name":"footer-name-8","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/n6pwfmd8","slide":8,"name":"footer-page-8","text":"08 / 12","textPreview":"08 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"image","id":"im/ep47m9kn","slide":8,"name":"","bbox":[420,176,796,448]}
+{"kind":"notes","id":"nt/fu1gfa1s","slide":8,"text":"[Sources]\n- 项目内：output/browser/desktop-unknown-placement.png\n- http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8\n- 项目内：src/algorithm.ts"}
+{"kind":"slide","id":"sl/udsvah03","slide":9,"title":"数据使用情况","textShapes":15}
+{"kind":"textbox","id":"sh/98ji147e","slide":9,"name":"section-9","text":"数据使用情况","textPreview":"数据使用情况","textChars":6,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/1cfmhgne","slide":9,"name":"title-9","text":"开放数据既提供证据，也规定了不能越过的边界","textPreview":"开放数据既提供证据，也规定了不能越过的边界","textChars":21,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/0b65obm9","slide":9,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/nex4jq5k","slide":9,"name":"data-pool-title","text":"官方资源池","textPreview":"官方资源池","textChars":5,"textLines":1,"bbox":[64,180,300,30]}
+{"kind":"textbox","id":"sh/mdonql4z","slide":9,"name":"data-pool-list","text":"130 万余种  古籍循证数据\n10,802 种  古籍原文\n5,800 余人  古籍刻工\n22,000 余个  藏书印\n697 个  避讳字知识库","textPreview":"130 万余种  古籍循证数据 | 10,802 种  古籍原文 | 5,800 余人  古籍刻工 | 22,000 余个  藏书印 | 697 个  避讳字知识库","textChars":74,"textLines":5,"bbox":[64,228,420,188]}
+{"kind":"textbox","id":"sh/9gzml0nq","slide":9,"name":"data-pool-boundary","text":"资源规模来自竞赛公告；具体可用字段仍需按作品逐项审计。","textPreview":"资源规模来自竞赛公告；具体可用字段仍需按作品逐项审计。","textChars":27,"textLines":1,"bbox":[64,448,420,66]}
+{"kind":"shape","id":"sh/ofq5svm5","slide":9,"bbox":[530,176,1,430]}
+{"kind":"textbox","id":"sh/bih4na5w","slide":9,"name":"data-used-title","text":"本作品已核验并实际使用","textPreview":"本作品已核验并实际使用","textChars":11,"textLines":1,"bbox":[574,180,560,30]}
+{"kind":"textbox","id":"sh/ah8nu54b","slide":9,"name":"metric-738-574","text":"738","textPreview":"738","textChars":3,"textLines":1,"bbox":[574,236,260,62]}
+{"kind":"textbox","id":"sh/oza1gfyh","slide":9,"name":"metric-label-574","text":"《周易》关联书目实例（SPARQL 实查）","textPreview":"《周易》关联书目实例（SPARQL 实查）","textChars":21,"textLines":1,"bbox":[574,298,260,52]}
+{"kind":"textbox","id":"sh/p0ji9kf2","slide":9,"name":"metric-16-874","text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[874,236,300,62]}
+{"kind":"textbox","id":"sh/2xsjepgb","slide":9,"name":"metric-label-874","text":"一个官方 annotation 中结构化的校勘位置","textPreview":"一个官方 annotation 中结构化的校勘位置","textChars":25,"textLines":1,"bbox":[874,298,300,52]}
+{"kind":"shape","id":"sh/3y107axw","slide":9,"bbox":[574,362,600,1]}
+{"kind":"textbox","id":"sh/cnu1kzyd","slide":9,"name":"data-source-label","text":"稳定来源","textPreview":"稳定来源","textChars":4,"textLines":1,"bbox":[574,392,180,26]}
+{"kind":"textbox","id":"sh/do3id4fy","slide":9,"name":"data-source-list","text":"作品 / 版本 RDF URI\n官方 SPARQL 命名图\n循证 annotation URI","textPreview":"作品 / 版本 RDF URI | 官方 SPARQL 命名图 | 循证 annotation URI","textChars":47,"textLines":3,"bbox":[574,430,360,110]}
+{"kind":"textbox","id":"sh/qlcjipgn","slide":9,"name":"data-zero-boundary","text":"当前核验完整全文 0 · 逐页影像 0\n片段可验证算法闭环，但不会被冒充成完整馆藏数字版本。","textPreview":"当前核验完整全文 0 · 逐页影像 0 | 片段可验证算法闭环，但不会被冒充成完整馆藏数字版本。","textChars":46,"textLines":2,"bbox":[574,552,600,74]}
+{"kind":"shape","id":"sh/bml0buxs","slide":9,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/0ru1ozyp","slide":9,"name":"footer-name-9","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/lsn2h4fa","slide":9,"name":"footer-page-9","text":"09 / 12","textPreview":"09 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"notes","id":"nt/udsvah03","slide":9,"text":"[Sources]\n- https://opendata.library.sh.cn/news/2026/4/23/index.html\n- https://opendata.library.sh.cn/opendata/\n- https://data1.library.sh.cn/sparql\n- http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8"}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"创新点","textShapes":19}
+{"kind":"textbox","id":"sh/yxgbilcj","slide":10,"name":"section-10","text":"创新点","textPreview":"创新点","textChars":3,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/xc3mho32","slide":10,"name":"title-10","text":"版本 DNA 把“谱系”从展示对象变成可计算、可反驳的研究过程","textPreview":"版本 DNA 把“谱系”从展示对象变成可计算、可反驳的研究过程","textChars":31,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/cbu58j2h","slide":10,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/zelojyl8","slide":10,"name":"compare-capability","text":"能力","textPreview":"能力","textChars":2,"textLines":1,"bbox":[64,178,220,26]}
+{"kind":"textbox","id":"sh/ydcnatkn","slide":10,"name":"compare-common","text":"常见数字古籍工具","textPreview":"常见数字古籍工具","textChars":8,"textLines":1,"bbox":[350,178,330,26]}
+{"kind":"textbox","id":"sh/l036l83y","slide":10,"name":"compare-dna","text":"版本 DNA","textPreview":"版本 DNA","textChars":6,"textLines":1,"bbox":[770,178,390,26]}
+{"kind":"shape","id":"sh/kzu5c32t","slide":10,"bbox":[64,220,1152,2]}
+{"kind":"textbox","id":"sh/725onyl4","slide":10,"name":"compare-r0-a","text":"输入","textPreview":"输入","textChars":2,"textLines":1,"bbox":[64,256,220,46]}
+{"kind":"textbox","id":"sh/m1cnetkj","slide":10,"name":"compare-r0-b","text":"已知题名、已知版本、单页 OCR","textPreview":"已知题名、已知版本、单页 OCR","textChars":16,"textLines":1,"bbox":[350,250,330,62]}
+{"kind":"textbox","id":"sh/s7yt4b21","slide":10,"name":"compare-r0-c","text":"古籍 PDF 直接入库；单本先报告，三本同书再建树","textPreview":"古籍 PDF 直接入库；单本先报告，三本同书再建树","textChars":25,"textLines":1,"bbox":[770,250,390,62]}
+{"kind":"shape","id":"sh/d87uxg3m","slide":10,"bbox":[64,326,1152,1]}
+{"kind":"textbox","id":"sh/q5gb21kb","slide":10,"name":"compare-r1-a","text":"核心计算","textPreview":"核心计算","textChars":4,"textLines":1,"bbox":[64,352,220,46]}
+{"kind":"textbox","id":"sh/r6pcv6lw","slide":10,"name":"compare-r1-b","text":"检索、识字、A/B 并排","textPreview":"检索、识字、A/B 并排","textChars":12,"textLines":1,"bbox":[350,346,330,62]}
+{"kind":"textbox","id":"sh/0bit8b2d","slide":10,"name":"compare-r1-c","text":"文本层 / 本机 OCR → 自动对齐 → 年代约束谱系","textPreview":"文本层 / 本机 OCR → 自动对齐 → 年代约束谱系","textChars":28,"textLines":1,"bbox":[770,346,390,62]}
+{"kind":"shape","id":"sh/1cru1g3y","slide":10,"bbox":[64,422,1152,1]}
+{"kind":"textbox","id":"sh/e9gb61k7","slide":10,"name":"compare-r2-a","text":"结果可信度","textPreview":"结果可信度","textChars":5,"textLines":1,"bbox":[64,448,220,46]}
+{"kind":"textbox","id":"sh/fapcz6ls","slide":10,"name":"compare-r2-b","text":"相似度或不可解释结论","textPreview":"相似度或不可解释结论","textChars":10,"textLines":1,"bbox":[350,442,330,62]}
+{"kind":"textbox","id":"sh/ozitcv29","slide":10,"name":"compare-r2-c","text":"逐页方法、失败页、OCR 置信度、冲突、备选父本、Bootstrap","textPreview":"逐页方法、失败页、OCR 置信度、冲突、备选父本、Bootstrap","textChars":34,"textLines":1,"bbox":[770,442,390,62]}
+{"kind":"shape","id":"sh/p0ru503u","slide":10,"bbox":[64,518,1152,1]}
+{"kind":"textbox","id":"sh/xwnupgvy","slide":10,"name":"compare-r3-a","text":"研究协作","textPreview":"研究协作","textChars":4,"textLines":1,"bbox":[64,544,220,46]}
+{"kind":"textbox","id":"sh/wvetgbud","slide":10,"name":"compare-r3-b","text":"静态展示","textPreview":"静态展示","textChars":4,"textLines":1,"bbox":[350,538,330,62]}
+{"kind":"textbox","id":"sh/bu5cnqd8","slide":10,"name":"compare-r3-c","text":"采纳 / 待复核 / 排除 / 备注；报告可导出","textPreview":"采纳 / 待复核 / 排除 / 备注；报告可导出","textChars":24,"textLines":1,"bbox":[770,538,390,62]}
+{"kind":"shape","id":"sh/atwbelcn","slide":10,"bbox":[64,614,1152,1]}
+{"kind":"shape","id":"sh/lk7ut0va","slide":10,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/kjytkvup","slide":10,"name":"footer-name-10","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/jypcrqd4","slide":10,"name":"footer-page-10","text":"10 / 12","textPreview":"10 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":"[Sources]\n- https://version-dna-shl-2026.netlify.app\n- 项目内：README.md"}
+{"kind":"slide","id":"sl/jetc3ut0","slide":11,"title":"验证情况","textShapes":17}
+{"kind":"textbox","id":"sh/65wzelo7","slide":11,"name":"section-11","text":"验证情况","textPreview":"验证情况","textChars":4,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/xcryxg7y","slide":11,"name":"title-11","text":"公开版已用真实 PDF 跑通，不靠写死的演示结果","textPreview":"公开版已用真实 PDF 跑通，不靠写死的演示结果","textChars":24,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/wbih4b6d","slide":11,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/250zy18b","slide":11,"name":"validation-shot-caption","text":"界面截图：内置样例","textPreview":"界面截图：内置样例","textChars":9,"textLines":1,"bbox":[64,476,440,28]}
+{"kind":"textbox","id":"sh/98rytw72","slide":11,"name":"validation-shot-note","text":"独立 PDF 实测 B → U · 96% Bootstrap，不读取内置答案。","textPreview":"独立 PDF 实测 B → U · 96% Bootstrap，不读取内置答案。","textChars":40,"textLines":1,"bbox":[64,510,440,24]}
+{"kind":"textbox","id":"sh/o7ih0r6h","slide":11,"name":"metric-14-560","text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[560,174,270,62]}
+{"kind":"textbox","id":"sh/72t03qp0","slide":11,"name":"metric-label-560","text":"自动化测试全部通过\nPDF 入库、校勘、门禁、谱系与落位","textPreview":"自动化测试全部通过 | PDF 入库、校勘、门禁、谱系与落位","textChars":28,"textLines":2,"bbox":[560,236,270,52]}
+{"kind":"textbox","id":"sh/61kzalof","slide":11,"name":"metric-3 + 1-880","text":"3 + 1 PDF","textPreview":"3 + 1 PDF","textChars":9,"textLines":1,"bbox":[880,174,290,62]}
+{"kind":"textbox","id":"sh/ofqtgnyt","slide":11,"name":"metric-label-880","text":"三部非预置 PDF 生成新树\n第四部未知 PDF 自动落位","textPreview":"三部非预置 PDF 生成新树 | 第四部未知 PDF 自动落位","textChars":29,"textLines":2,"bbox":[880,236,290,52]}
+{"kind":"shape","id":"sh/9gza9sze","slide":11,"bbox":[560,324,610,1]}
+{"kind":"textbox","id":"sh/mdobedg3","slide":11,"name":"metric-0-560","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[560,354,270,62]}
+{"kind":"textbox","id":"sh/nehs7iho","slide":11,"name":"metric-label-560","text":"公开版控制台 error / warning","textPreview":"公开版控制台 error / warning","textChars":22,"textLines":1,"bbox":[560,416,270,52]}
+{"kind":"textbox","id":"sh/0b6tc3yx","slide":11,"name":"metric-390 px-880","text":"390 px","textPreview":"390 px","textChars":6,"textLines":1,"bbox":[880,354,290,62]}
+{"kind":"textbox","id":"sh/1cfa58zi","slide":11,"name":"metric-label-880","text":"手机全页宽度验收\n树图仅在自身容器横向滚动","textPreview":"手机全页宽度验收 | 树图仅在自身容器横向滚动","textChars":21,"textLines":2,"bbox":[880,416,290,52]}
+{"kind":"shape","id":"sh/epobatgr","slide":11,"bbox":[560,508,610,1]}
+{"kind":"textbox","id":"sh/zaxs3yhc","slide":11,"name":"validation-https","text":"公开 HTTPS","textPreview":"公开 HTTPS","textChars":8,"textLines":1,"bbox":[560,540,260,28]}
+{"kind":"textbox","id":"sh/cn6t83y1","slide":11,"name":"validation-url","text":"https://version-dna-shl-2026.netlify.app","textPreview":"https://version-dna-shl-2026.netlify.app","textChars":40,"textLines":1,"bbox":[560,580,610,28]}
+{"kind":"textbox","id":"sh/dofa18z6","slide":11,"name":"validation-local","text":"本机版：Node.js 22.13+；macOS 双击启动，Windows / Linux 用 npm start。","textPreview":"本机版：Node.js 22.13+；macOS 双击启动，Windows / Linux 用 npm start。","textChars":58,"textLines":1,"bbox":[560,618,610,30]}
+{"kind":"shape","id":"sh/tsnip0ny","slide":11,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/87ehgv6d","slide":11,"name":"footer-name-11","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/7650nq5s","slide":11,"name":"footer-page-11","text":"11 / 12","textPreview":"11 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"image","id":"im/6hkrqp43","slide":11,"name":"","bbox":[64,210.25,440,247.5]}
+{"kind":"notes","id":"nt/jetc3ut0","slide":11,"text":"[Sources]\n- 项目内：output/browser/desktop-unknown-placement.png\n- 项目内：output/browser/mobile-unknown-placement-fixed.png\n- https://version-dna-shl-2026.netlify.app\n- 项目内：tests/"}
+{"kind":"slide","id":"sl/8f2psfyx","slide":12,"title":"作品潜在价值","textShapes":13}
+{"kind":"textbox","id":"sh/1oj61kn6","slide":12,"name":"section-12","text":"作品潜在价值","textPreview":"作品潜在价值","textChars":6,"textLines":1,"bbox":[64,42,360,24]}
+{"kind":"textbox","id":"sh/1gbm9s3a","slide":12,"name":"title-12","text":"把版本树变成图书馆与研究者共同维护的证据基础设施","textPreview":"把版本树变成图书馆与研究者共同维护的证据基础设施","textChars":24,"textLines":1,"bbox":[64,76,1152,56]}
+{"kind":"shape","id":"sh/0f2lgnmp","slide":12,"bbox":[64,139,1152,1]}
+{"kind":"textbox","id":"sh/ra943il8","slide":12,"name":"value-scholar","text":"版本学研究者","textPreview":"版本学研究者","textChars":6,"textLines":1,"bbox":[64,188,260,34]}
+{"kind":"textbox","id":"sh/q903ad4n","slide":12,"name":"value-scholar-copy","text":"从 PDF 页级质量审计到同书谱系筛选；把时间留给反证、源流判断与专家复核。","textPreview":"从 PDF 页级质量审计到同书谱系筛选；把时间留给反证、源流判断与专家复核。","textChars":38,"textLines":1,"bbox":[64,238,330,102]}
+{"kind":"shape","id":"sh/dcbm583y","slide":12,"bbox":[420,184,1,300]}
+{"kind":"textbox","id":"sh/sb2lcnmd","slide":12,"name":"value-library","text":"图书馆与整理机构","textPreview":"图书馆与整理机构","textChars":8,"textLines":1,"bbox":[462,188,300,34]}
+{"kind":"textbox","id":"sh/b6d4f2lc","slide":12,"name":"value-library-copy","text":"接收 PDF，逐页检查失败页与 OCR 质量；输出可审阅关系、CSV、转录和研究报告。","textPreview":"接收 PDF，逐页检查失败页与 OCR 质量；输出可审阅关系、CSV、转录和研究报告。","textChars":43,"textLines":1,"bbox":[462,238,330,102]}
+{"kind":"shape","id":"sh/a543mx4r","slide":12,"bbox":[818,184,1,300]}
+{"kind":"textbox","id":"sh/wvupgz6t","slide":12,"name":"value-public","text":"教学与公众理解","textPreview":"教学与公众理解","textChars":7,"textLines":1,"bbox":[860,188,300,34]}
+{"kind":"textbox","id":"sh/xw3q94ne","slide":12,"name":"value-public-copy","text":"让“共有讹误”“后出改正”“版本源流”从抽象概念变成可以点击、质疑和复核的证据。","textPreview":"让“共有讹误”“后出改正”“版本源流”从抽象概念变成可以点击、质疑和复核的证据。","textChars":40,"textLines":1,"bbox":[860,238,330,116]}
+{"kind":"shape","id":"sh/atc7epon","slide":12,"bbox":[64,414,1152,2]}
+{"kind":"textbox","id":"sh/bulo7u58","slide":12,"name":"value-close","text":"下一步：接入更多完整、可授权、可定位的同书多版本 PDF。","textPreview":"下一步：接入更多完整、可授权、可定位的同书多版本 PDF。","textChars":29,"textLines":1,"bbox":[64,450,1080,68]}
+{"kind":"textbox","id":"sh/orapcf6h","slide":12,"name":"value-final","text":"版本 DNA 先保证每一页与每一个数字都能回到证据，再让 AI 做知识发现。","textPreview":"版本 DNA 先保证每一页与每一个数字都能回到证据，再让 AI 做知识发现。","textChars":38,"textLines":1,"bbox":[64,548,980,48]}
+{"kind":"textbox","id":"sh/9sj65kn2","slide":12,"name":"value-url","text":"在线作品  https://version-dna-shl-2026.netlify.app","textPreview":"在线作品  https://version-dna-shl-2026.netlify.app","textChars":46,"textLines":1,"bbox":[64,628,720,24]}
+{"kind":"shape","id":"sh/mps7a5or","slide":12,"bbox":[64,680,1152,1]}
+{"kind":"textbox","id":"sh/nq1o3a5w","slide":12,"name":"footer-name-12","text":"版本 DNA 2.0","textPreview":"版本 DNA 2.0","textChars":10,"textLines":1,"bbox":[64,689,300,18]}
+{"kind":"textbox","id":"sh/0nap8f6l","slide":12,"name":"footer-page-12","text":"12 / 12","textPreview":"12 / 12","textChars":7,"textLines":1,"bbox":[1040,689,176,18]}
+{"kind":"notes","id":"nt/8f2psfyx","slide":12,"text":"[Sources]\n- https://version-dna-shl-2026.netlify.app\n- https://opendata.library.sh.cn/news/2026/4/23/index.html"}
