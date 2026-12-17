@@ -1,0 +1,158 @@
+{
+  "title": "那一晚",
+  "subtitle": "戏单夜行",
+  "date": "2010-10-22",
+  "dateDisplay": "2010年10月22日 · 星期五",
+  "premise": "897条戏单里，这一晚至少有三扇真实的剧场门同时亮着。",
+  "boundary": "这是一条用于检查同时发生之演出的城市夜游界面，不声称一位观众完整观看了三场演出。场景画面均为AIGC情境重构，不作历史影像。",
+  "scan": {
+    "total": 897,
+    "detailsOk": 897,
+    "withTime": 849,
+    "withVenue": 579,
+    "withAddress": 277,
+    "ticketMentions": 200
+  },
+  "venues": [
+    {
+      "id": "music-hall",
+      "order": 1,
+      "stamp": "弦",
+      "scene": "./scenes/01-music-hall.webp",
+      "accent": "#ffbd52",
+      "accentRgb": "255, 189, 82",
+      "venue": "上海音乐厅",
+      "address": "延安东路523号",
+      "addressNote": "本条戏单未写地址；以同数据集NID 2648的场馆地址作同名关联。",
+      "title": "莫扎特在夜里先开口",
+      "kicker": "第一扇门 · 古典音乐",
+      "invitation": "雨刚停，旧音乐厅像一只点亮的纸盒。门内是长笛、乐队与一串没有写明开场钟点的节目。",
+      "nid": "2659",
+      "workType": "计划",
+      "rawTime": "20101022 星期五",
+      "program": [
+        "《费加罗的婚礼》序曲",
+        "C大调长笛与乐队行板，K.315",
+        "D大调第二长笛协奏曲，K.314",
+        "《魔笛》：为双长笛和乐队而作",
+        "A大调第29交响曲，K.201"
+      ],
+      "transit": "沿延安东路向人民广场移动",
+      "sensoryCue": "听：雨、门厅回声、五个缓慢浮起的音点",
+      "evidence": [
+        {
+          "label": "原始戏单",
+          "level": "source",
+          "text": "浦发银行·上海交响乐生活系列音乐会；上海音乐厅；20101022 星期五。",
+          "field": "NID 2659 · Event / PerformanceWork"
+        },
+        {
+          "label": "场馆地址",
+          "level": "linked",
+          "text": "延安东路523号来自同一戏单数据集的上海音乐厅记录。",
+          "field": "NID 2648 · performance_address"
+        },
+        {
+          "label": "场景画面",
+          "level": "aigc",
+          "text": "雨夜抵达为情境重构；建筑细节、车辆和人物不作为史料。",
+          "field": "ImageGen · scene 01"
+        }
+      ]
+    },
+    {
+      "id": "grand-theatre",
+      "order": 2,
+      "stamp": "星",
+      "scene": "./scenes/02-grand-theatre.webp",
+      "accent": "#a98bff",
+      "accentRgb": "169, 139, 255",
+      "venue": "上海大剧院",
+      "address": "人民大道300号",
+      "addressNote": "本条戏单未写地址；以同数据集NID 2456的场馆地址作同名关联。",
+      "title": "把弦乐抛进一颗星球",
+      "kicker": "第二扇门 · 多媒体音乐会",
+      "invitation": "下一扇门是玻璃的。纸做的行星被弦牵住，观众从人民广场的倒影里走进宇宙。",
+      "nid": "2538",
+      "workType": "音乐会",
+      "rawTime": "20101022",
+      "program": [
+        "大地竖琴序曲",
+        "抵达",
+        "紫色天际",
+        "翼竖琴表演",
+        "“敲打”夹克表演"
+      ],
+      "transit": "穿过人民广场，再向华山路出发",
+      "sensoryCue": "看：一条红幕穿过玻璃，行星随指针轻轻偏移",
+      "evidence": [
+        {
+          "label": "原始戏单",
+          "level": "source",
+          "text": "多媒体创意音乐会—星球弦乐；上海大剧院；20101022。",
+          "field": "NID 2538 · Event / PerformanceWork"
+        },
+        {
+          "label": "场馆地址",
+          "level": "linked",
+          "text": "人民大道300号来自同一戏单数据集的上海大剧院记录。",
+          "field": "NID 2456 · performance_address"
+        },
+        {
+          "label": "场景画面",
+          "level": "aigc",
+          "text": "纸行星与红幕为作品视觉隐喻，不是当晚真实舞美记录。",
+          "field": "ImageGen · scene 02"
+        }
+      ]
+    },
+    {
+      "id": "sta-theatre",
+      "order": 3,
+      "stamp": "澜",
+      "scene": "./scenes/03-sta-theatre.webp",
+      "accent": "#f06c58",
+      "accentRgb": "240, 108, 88",
+      "venue": "上戏剧院",
+      "address": "华山路630号",
+      "addressNote": "地址与演出时间均来自本条戏单。",
+      "title": "19:30，水面开始起皱",
+      "kicker": "第三扇门 · 京剧",
+      "invitation": "华山路的夜更窄。自行车停在树影里，《死水微澜》在19:30开场，也在这一天结束本轮演出。",
+      "nid": "1809",
+      "workType": "京剧",
+      "rawTime": "20101020—20101022 晚19:30",
+      "program": [
+        "死水微澜"
+      ],
+      "transit": "三扇门收拢成一张夜行票",
+      "sensoryCue": "触：把纸门推开，墨色水纹会向两侧散开",
+      "evidence": [
+        {
+          "label": "原始戏单",
+          "level": "source",
+          "text": "《死水微澜》；上戏剧院；华山路630号；20101020—20101022晚19:30。",
+          "field": "NID 1809 · Event / performance_place"
+        },
+        {
+          "label": "时间判断",
+          "level": "linked",
+          "text": "10月22日为该条记录所列日期范围的最后一天。",
+          "field": "performance_start_time / performance_end_time"
+        },
+        {
+          "label": "场景画面",
+          "level": "aigc",
+          "text": "纸门、河镇与灯笼是对剧名的情境化视觉回应，不是剧照或实景复原。",
+          "field": "ImageGen · scene 03"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "provider": "上海图书馆开放数据",
+    "listEndpoint": "https://data1.library.sh.cn/webapi/xd/list",
+    "detailEndpoint": "https://data1.library.sh.cn/webapi/xd/detail",
+    "accessedAt": "2026-07-28T20:14:00+08:00"
+  }
+}

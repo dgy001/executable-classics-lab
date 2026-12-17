@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="预约潮汐——公共文化预约需求与履约优化微站原型"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%229%22 fill=%22%2314211d%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2218%22 fill=%22%23fffdf8%22>潮</text></svg>"
+    />
+    <title>预约潮汐｜运营方案推演</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">潮</span>
+        <div>
+          <p class="eyebrow">公共文化运营 · 交互原型</p>
+          <h1>预约潮汐</h1>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>基于 138 万余条官方预约记录</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">公共文化预约需求与履约优化原型</p>
+          <h2>排活动之前，先看见预约的潮汐。</h2>
+        </div>
+        <p class="intro-copy">
+          为活动运营人员提供需求区间、明确记录的违约/取消风险，以及候补与提醒方案推演。
+          原型不把“自动签退”解释为实际到场，也不声称方案具有因果收益。
+        </p>
+      </section>
+
+      <section class="workspace" aria-label="运营方案推演工作区">
+        <form class="config-panel" id="scenario-form">
+          <div class="section-heading">
+            <div>
+              <p class="step">01 / 输入方案</p>
+              <h3>拟办活动</h3>
+            </div>
+            <button class="text-button" type="button" id="reset-button">恢复示例</button>
+          </div>
+
+          <label class="field field-wide">
+            <span>活动标题</span>
+            <input
+              id="activity-title"
+              type="text"
+              value="城市漫游：从地名读懂上海"
+              autocomplete="off"
+            />
+          </label>
+
+          <div class="field-grid">
+            <label class="field">
+              <span>场馆</span>
+              <select id="venue">
+                <option value="east">东馆</option>
+                <option value="huaihai">淮海路</option>
+                <option value="xujiahui">徐家汇藏书楼</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>日期</span>
+              <input id="event-date" type="date" value="2026-08-08" />
+            </label>
+            <label class="field">
+              <span>开始时间</span>
+              <select id="event-time">
+                <option value="9">09:15</option>
+                <option value="13">13:00</option>
+                <option value="14" selected>14:00</option>
+                <option value="17">16:45</option>
+                <option value="19">19:00</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>开放名额</span>
+              <input id="capacity" type="number" min="20" max="500" value="100" />
+            </label>
+          </div>
+
+          <div class="policy-block">
+            <p class="step">02 / 设置运营策略</p>
+            <div class="field-grid policy-grid">
+              <label class="field">
+                <span>候补人数</span>
+                <input id="waitlist" type="number" min="0" max="100" value="12" />
+              </label>
+              <label class="field">
+                <span>提醒时间</span>
+                <select id="reminder">
+                  <option value="0">不额外提醒</option>
+                  <option value="12">提前 12 小时</option>
+                  <option value="24" selected>提前 24 小时</option>
+                  <option value="48">提前 48 小时</option>
+                </select>
+              </label>
+            </div>
+            <p class="assumption">
+              推演假设：候补响应率 60%；提醒效果是可调参数，当前不是因果实验结论。
+            </p>
+          </div>
+
+          <button class="primary-button" type="submit">
+            <span>运行方案推演</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <section class="result-panel" aria-live="polite">
+          <div class="section-heading">
+            <div>
+              <p class="step">03 / 查看判断</p>
+              <h3>条件预测</h3>
+            </div>
+            <span class="model-tag">原型 · v0.1</span>
+          </div>
+
+          <div class="hero-result">
+            <div>
+              <span class="result-label">预约需求区间</span>
+              <strong id="demand-range">86–104</strong>
+              <span class="unit">人</span>
+            </div>
+            <p id="demand-note">周六下午属于历史高需求时段，建议保留候补。</p>
+          </div>
+
+          <div class="risk-grid">
+            <article class="risk-card">
+              <div class="risk-title">
+                <span>违约风险</span>
+                <strong id="breach-risk">28.8%</strong>
+              </div>
+              <div class="risk-track" aria-hidden="true">
+                <span id="breach-bar" class="risk-fill breach-fill"></span>
+              </div>
+              <p>时间切分基线 AUC 0.669</p>
+            </article>
+            <article class="risk-card">
+              <div class="risk-title">
+                <span>取消风险</span>
+                <strong id="cancel-risk">26.2%</strong>
+              </div>
+              <div class="risk-track" aria-hidden="true">
+                <span id="cancel-bar" class="risk-fill cancel-fill"></span>
+              </div>
+              <p>时间切分基线 AUC 0.643</p>
+            </article>
+          </div>
+
+          <div class="comparison">
+            <div class="comparison-heading">
+              <div>
+                <p class="step">04 / 对比方案</p>
+                <h4>预期可履约预约</h4>
+              </div>
+              <span class="uncertainty">含推演假设</span>
+            </div>
+            <div class="comparison-row">
+              <span>基础方案</span>
+              <div class="comparison-track">
+                <span id="base-plan-bar" class="plan-bar base-plan"></span>
+              </div>
+              <strong id="base-plan-value">66</strong>
+            </div>
+            <div class="comparison-row">
+              <span>候补 + 提醒</span>
+              <div class="comparison-track">
+                <span id="policy-plan-bar" class="plan-bar policy-plan"></span>
+              </div>
+              <strong id="policy-plan-value">76</strong>
+            </div>
+          </div>
+
+          <article class="recommendation">
+            <span class="recommendation-index">建议 01</span>
+            <div>
+              <h4 id="recommendation-title">保留 12 个候补名额</h4>
+              <p id="recommendation-copy">
+                当前时段需求接近开放名额；先用提醒确认意向，再按取消与违约风险递补。
+              </p>
+            </div>
+          </article>
+
+          <button class="evidence-button" id="evidence-button" type="button">
+            <span>为什么给出这个判断？</span>
+            <span id="evidence-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="evidence-panel" id="evidence-panel" hidden>
+            <dl>
+              <div>
+                <dt>需求基线</dt>
+                <dd>滚动 8 周同星期日，最后 60 天 WMAPE 8.64%</dd>
+              </div>
+              <div>
+                <dt>主要信号</dt>
+                <dd id="signal-list">星期、开始时段、提前预约时长、历史履约记录</dd>
+              </div>
+              <div>
+                <dt>数据来源</dt>
+                <dd>东馆预约 1,264,545 条；2025 活动预约 117,332 条</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+      </section>
+
+      <section class="boundary-note">
+        <span class="boundary-mark">!</span>
+        <p>
+          <strong>模型边界：</strong>
+          当前数据没有活动容量、实际签到时刻或馆内客流。容量由运营人员输入；页面展示的是条件预测和方案假设，不是自动决策或因果证明。
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>数据：第十一届上海图书馆开放数据竞赛官方数据包</span>
+      <span>条件推演仅供运营判断</span>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

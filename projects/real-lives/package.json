@@ -1,0 +1,23 @@
+{
+  "name": "real-lives",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "data:build": "python3 scripts/build_cohort_matrix.py",
+    "data:verify": "python3 scripts/build_cohort_matrix.py && python3 -m json.tool data/derived/COHORT_MATRIX_AUDIT.json >/dev/null"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  }
+}

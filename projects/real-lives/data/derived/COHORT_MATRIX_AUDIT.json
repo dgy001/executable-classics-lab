@@ -1,0 +1,199 @@
+{
+  "status": "verified-selectable-cohort-matrix",
+  "generatedAtUtc": "2026-08-26T09:07:02.005185+00:00",
+  "database": "/Users/yourname/Documents/上图/real-lives/data/raw/cbdb_20260822.sqlite3",
+  "cohortCount": 12,
+  "dimensions": {
+    "dynasty": [
+      "清代"
+    ],
+    "regions": [
+      "浙江",
+      "江苏",
+      "安徽"
+    ],
+    "entries": [
+      "进士",
+      "举人"
+    ],
+    "ageBands": [
+      "19–29岁",
+      "30–39岁"
+    ]
+  },
+  "cohorts": [
+    {
+      "key": "zhejiang-jinshi-19-29",
+      "region": "浙江",
+      "regionId": 7599,
+      "entry": "进士",
+      "entryCode": 36,
+      "ageLabel": "19–29岁",
+      "ageMin": 19,
+      "ageMax": 29,
+      "continuousCareerPeople": 40,
+      "entryEdges": 16,
+      "consecutiveEdges": 144,
+      "stageRecords": 244
+    },
+    {
+      "key": "zhejiang-jinshi-30-39",
+      "region": "浙江",
+      "regionId": 7599,
+      "entry": "进士",
+      "entryCode": 36,
+      "ageLabel": "30–39岁",
+      "ageMin": 30,
+      "ageMax": 39,
+      "continuousCareerPeople": 41,
+      "entryEdges": 19,
+      "consecutiveEdges": 123,
+      "stageRecords": 224
+    },
+    {
+      "key": "zhejiang-juren-19-29",
+      "region": "浙江",
+      "regionId": 7599,
+      "entry": "举人",
+      "entryCode": 39,
+      "ageLabel": "19–29岁",
+      "ageMin": 19,
+      "ageMax": 29,
+      "continuousCareerPeople": 35,
+      "entryEdges": 12,
+      "consecutiveEdges": 96,
+      "stageRecords": 183
+    },
+    {
+      "key": "zhejiang-juren-30-39",
+      "region": "浙江",
+      "regionId": 7599,
+      "entry": "举人",
+      "entryCode": 39,
+      "ageLabel": "30–39岁",
+      "ageMin": 30,
+      "ageMax": 39,
+      "continuousCareerPeople": 16,
+      "entryEdges": 9,
+      "consecutiveEdges": 57,
+      "stageRecords": 93
+    },
+    {
+      "key": "jiangsu-jinshi-19-29",
+      "region": "江苏",
+      "regionId": 7512,
+      "entry": "进士",
+      "entryCode": 36,
+      "ageLabel": "19–29岁",
+      "ageMin": 19,
+      "ageMax": 29,
+      "continuousCareerPeople": 43,
+      "entryEdges": 20,
+      "consecutiveEdges": 157,
+      "stageRecords": 265
+    },
+    {
+      "key": "jiangsu-jinshi-30-39",
+      "region": "江苏",
+      "regionId": 7512,
+      "entry": "进士",
+      "entryCode": 36,
+      "ageLabel": "30–39岁",
+      "ageMin": 30,
+      "ageMax": 39,
+      "continuousCareerPeople": 48,
+      "entryEdges": 21,
+      "consecutiveEdges": 171,
+      "stageRecords": 279
+    },
+    {
+      "key": "jiangsu-juren-19-29",
+      "region": "江苏",
+      "regionId": 7512,
+      "entry": "举人",
+      "entryCode": 39,
+      "ageLabel": "19–29岁",
+      "ageMin": 19,
+      "ageMax": 29,
+      "continuousCareerPeople": 38,
+      "entryEdges": 18,
+      "consecutiveEdges": 157,
+      "stageRecords": 250
+    },
+    {
+      "key": "jiangsu-juren-30-39",
+      "region": "江苏",
+      "regionId": 7512,
+      "entry": "举人",
+      "entryCode": 39,
+      "ageLabel": "30–39岁",
+      "ageMin": 30,
+      "ageMax": 39,
+      "continuousCareerPeople": 20,
+      "entryEdges": 8,
+      "consecutiveEdges": 48,
+      "stageRecords": 102
+    },
+    {
+      "key": "anhui-jinshi-19-29",
+      "region": "安徽",
+      "regionId": 7693,
+      "entry": "进士",
+      "entryCode": 36,
+      "ageLabel": "19–29岁",
+      "ageMin": 19,
+      "ageMax": 29,
+      "continuousCareerPeople": 14,
+      "entryEdges": 6,
+      "consecutiveEdges": 37,
+      "stageRecords": 81
+    },
+    {
+      "key": "anhui-jinshi-30-39",
+      "region": "安徽",
+      "regionId": 7693,
+      "entry": "进士",
+      "entryCode": 36,
+      "ageLabel": "30–39岁",
+      "ageMin": 30,
+      "ageMax": 39,
+      "continuousCareerPeople": 16,
+      "entryEdges": 7,
+      "consecutiveEdges": 55,
+      "stageRecords": 100
+    },
+    {
+      "key": "anhui-juren-19-29",
+      "region": "安徽",
+      "regionId": 7693,
+      "entry": "举人",
+      "entryCode": 39,
+      "ageLabel": "19–29岁",
+      "ageMin": 19,
+      "ageMax": 29,
+      "continuousCareerPeople": 13,
+      "entryEdges": 5,
+      "consecutiveEdges": 36,
+      "stageRecords": 75
+    },
+    {
+      "key": "anhui-juren-30-39",
+      "region": "安徽",
+      "regionId": 7693,
+      "entry": "举人",
+      "entryCode": 39,
+      "ageLabel": "30–39岁",
+      "ageMin": 30,
+      "ageMax": 39,
+      "continuousCareerPeople": 12,
+      "entryEdges": 6,
+      "consecutiveEdges": 30,
+      "stageRecords": 67
+    }
+  ],
+  "assertions": {
+    "allCohortsPlayable": true,
+    "everyChoiceChangesDataset": true,
+    "cohortCountMatchesCartesianProduct": true
+  }
+}

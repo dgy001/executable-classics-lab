@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>庭有枇杷树 · 重制版</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="theatre">
+    <header class="topbar">
+      <div class="brand"><span class="seal">明</span><strong>庭有枇杷树</strong><small>《项脊轩志》皮影微剧 · 重制版</small></div>
+      <div id="chapter">第一折 · 修轩</div>
+    </header>
+
+    <section class="stage" id="stage">
+      <div class="camera">
+        <div class="background early"></div>
+        <div class="background final"></div>
+      </div>
+      <div class="lamp-light"></div>
+      <div class="moon-light"></div>
+      <div class="memory-light"></div>
+      <div class="rain"></div>
+      <div class="leaf leaf-a">◆</div><div class="leaf leaf-b">◆</div><div class="leaf leaf-c">◆</div>
+      <div class="dust" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="knock-rings"><i></i><i></i><i></i></div>
+      <div class="sapling"><i></i><b></b><b></b><b></b></div>
+
+      <div class="actor-layer" id="actorLayer"></div>
+
+      <div class="emotion-word" id="emotionWord"></div>
+      <div class="transition-light"></div>
+
+      <aside class="subtitles" aria-live="polite">
+        <div class="scene-kicker" id="kicker">十五岁 · 项脊轩</div>
+        <div class="line-main">
+          <span class="speaker" id="speaker">旁白</span>
+          <p id="dialogue">归有光十五岁时，把家里那间又小又旧的屋子修好，日夜在这里读书。</p>
+        </div>
+        <div class="line-source"><span>原文</span><p id="original">项脊轩，旧南阁子也。余稍为修葺，使不上漏。</p></div>
+      </aside>
+    </section>
+
+    <footer class="controls">
+      <button id="play" type="button" aria-label="暂停">Ⅱ</button>
+      <div class="progress"><i id="progress"></i></div>
+      <span id="time">00:00 / 00:56</span>
+      <button id="sound" class="sound" type="button">声场：开</button>
+      <span class="hint">空格暂停 · ← → 换折</span>
+    </footer>
+    <nav class="scene-nav" id="sceneNav" aria-label="选折"></nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

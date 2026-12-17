@@ -1,0 +1,459 @@
+{
+  "title": "三夜上海",
+  "subtitle": "戏单城市夜行",
+  "premise": "把897条戏单按馆藏年代切成三段，找出每段中“日期明确、记录去重、场馆可解释”的密度高峰。先看一张伪手绘地图，再沿三条路线推开九扇门。",
+  "boundary": "路线用于比较同一天并行发生的演出，不声称一位真实观众按顺序完整观看全部节目。地图是空间化界面，不是导航；AIGC画面只承担情境重构。",
+  "scan": {
+    "total": 897,
+    "detailsOk": 897,
+    "withTime": 849,
+    "withVenue": 579,
+    "withAddress": 277
+  },
+  "eraRule": "馆藏结构化年份的三个观察窗：1994—2008、2009—2011、2012—2023。峰值按同日唯一NID计数，并剔除日期说明与结构化日期明显冲突、重复时间段和无法解释场馆的记录。",
+  "routes": [
+    {
+      "id": "past",
+      "label": "过去",
+      "eraYears": "1994—2008",
+      "date": "2008-03-15",
+      "dateDisplay": "2008年3月15日",
+      "weekday": "星期六",
+      "title": "一夜，三种舞台语言",
+      "subtitle": "戏曲在浦东换气，弦乐在音乐厅碰撞，京昆从福州路折回。",
+      "accent": "#e7aa45",
+      "accentRgb": "231, 170, 69",
+      "texture": "./routes/route-past-v2.webp",
+      "routePath": "M 76 40 C 67 31, 59 48, 49 55 S 43 49, 39 43",
+      "count": 4,
+      "venueCount": 3,
+      "methodology": "4条日期一致且可解释的唯一戏单记录，落在3个场馆；上海音乐厅同夜有2条不同戏单。",
+      "stops": [
+        {
+          "id": "past-east",
+          "order": 1,
+          "stamp": "戏",
+          "venue": "上海东方艺术中心·歌剧厅",
+          "address": "丁香路425号",
+          "mapX": 76,
+          "mapY": 40,
+          "portal": "curtain",
+          "accent": "#dc604d",
+          "accentRgb": "220, 96, 77",
+          "headline": "四种戏曲，在一座歌剧厅换气",
+          "invitation": "红幕不是垂直落下，而是像一口气慢慢鼓起。京剧、越剧、甬剧、昆曲在同一个月度展演里接续。",
+          "transit": "穿过纸做的黄浦江，向延安东路移动",
+          "sensoryVerb": "掀",
+          "sensoryCue": "看：幕布随指针分开；听：低频锣点在门框里回旋。",
+          "gesture": "向两侧拖开红幕",
+          "soundMode": "opera",
+          "performances": [
+            {
+              "title": "迎世博·长三角名家名剧月",
+              "nid": "2646",
+              "rawTime": "20080315—20080418",
+              "workType": "京剧；越剧；甬剧；昆曲",
+              "works": ["曹操与杨修", "梁祝", "春琴传", "典妻", "贞观盛事"],
+              "note": "这是一段连续展演；3月15日是结构化开始日。"
+            }
+          ],
+          "evidence": [
+            {
+              "label": "日期与场馆",
+              "level": "source",
+              "text": "演出开始日为2008年3月15日，场馆为上海东方艺术中心·歌剧厅。",
+              "field": "NID 2646 · Event.performance_time / performance_place"
+            },
+            {
+              "label": "红幕入口",
+              "level": "aigc",
+              "text": "红幕、锣点与纸剧场是感官化入口，不是当晚真实舞美。",
+              "field": "AIGC route texture + CSS portal"
+            }
+          ]
+        },
+        {
+          "id": "past-music",
+          "order": 2,
+          "stamp": "弦",
+          "venue": "上海音乐厅",
+          "address": "延安东路523号",
+          "mapX": 49,
+          "mapY": 55,
+          "portal": "strings",
+          "accent": "#ffbd52",
+          "accentRgb": "255, 189, 82",
+          "headline": "一扇门里，撞进两张戏单",
+          "invitation": "同一座音乐厅留下两条不同馆藏记录：一边是“英雄施特劳斯与怪杰帕格尼尼”，另一边是勃拉姆斯与德沃夏克。",
+          "transit": "沿延安东路向福州路拐弯",
+          "sensoryVerb": "拨",
+          "sensoryCue": "听：两组和弦互相靠近；触：把光弦拨向不同方向。",
+          "gesture": "横向拨动五根光弦",
+          "soundMode": "strings",
+          "scene": "./scenes/01-music-hall.webp",
+          "performances": [
+            {
+              "title": "英雄施特劳斯与怪杰帕格尼尼",
+              "nid": "2648",
+              "rawTime": "2008/3/15 19:30",
+              "workType": "计划",
+              "works": []
+            },
+            {
+              "title": "陈宏宽的勃拉姆斯",
+              "nid": "2528",
+              "rawTime": "20080315",
+              "workType": "音乐会",
+              "works": ["勃拉姆斯：第二钢琴协奏曲", "德沃夏克：第八交响曲"]
+            }
+          ],
+          "evidence": [
+            {
+              "label": "双记录",
+              "level": "source",
+              "text": "同一日期、同一场馆对应NID 2648与2528两条不同戏单。",
+              "field": "NID 2648 / 2528"
+            },
+            {
+              "label": "地址",
+              "level": "source",
+              "text": "延安东路523号来自NID 2648的演出地点字段。",
+              "field": "performance_address"
+            }
+          ]
+        },
+        {
+          "id": "past-tianchan",
+          "order": 3,
+          "stamp": "扇",
+          "venue": "上海天蟾逸夫舞台",
+          "address": "福州路701号",
+          "mapX": 39,
+          "mapY": 43,
+          "portal": "fan",
+          "accent": "#f07864",
+          "accentRgb": "240, 120, 100",
+          "headline": "五折戏，从一把纸扇里掉出来",
+          "invitation": "纸扇展开，《打子》《百花赠剑》《锁五龙》《大登殿》《下山》依次出场。地图边缘开始带上锣鼓的毛刺。",
+          "transit": "三枚夜章压进一张旧报纸",
+          "sensoryVerb": "展",
+          "sensoryCue": "看：五个剧目像扇骨弹开；听：木鱼、鼓点与脚步逐层加快。",
+          "gesture": "转动纸扇进入戏单",
+          "soundMode": "opera",
+          "performances": [
+            {
+              "title": "京昆演唱会",
+              "nid": "2506",
+              "rawTime": "20080314—20080316",
+              "workType": "京昆",
+              "works": ["打子", "百花赠剑", "锁五龙", "大登殿", "下山"]
+            }
+          ],
+          "evidence": [
+            {
+              "label": "日期范围",
+              "level": "source",
+              "text": "3月15日位于馆藏记录所列3月14日至16日范围内。",
+              "field": "NID 2506 · performance_start_time / performance_end_time"
+            },
+            {
+              "label": "地址关联",
+              "level": "linked",
+              "text": "福州路701号取自同数据集中同名天蟾逸夫舞台记录。",
+              "field": "same-venue address linkage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transition",
+      "label": "近现代",
+      "eraYears": "2009—2011",
+      "date": "2010-10-22",
+      "dateDisplay": "2010年10月22日",
+      "weekday": "星期五",
+      "title": "三扇门，同时发光",
+      "subtitle": "莫扎特、纸行星与《死水微澜》把世博之年的一晚折成三层。",
+      "accent": "#55d1c5",
+      "accentRgb": "85, 209, 197",
+      "texture": "./routes/route-transition-v2.webp",
+      "routePath": "M 48 54 C 46 51, 44 49, 42 46 S 34 54, 29 63",
+      "count": 3,
+      "venueCount": 3,
+      "methodology": "3条唯一戏单记录，3个明确场馆；日期均由结构化字段或可解释的闭区间支持。",
+      "stops": [
+        {
+          "id": "transition-music",
+          "order": 1,
+          "stamp": "弦",
+          "venue": "上海音乐厅",
+          "address": "延安东路523号",
+          "mapX": 48,
+          "mapY": 54,
+          "portal": "strings",
+          "accent": "#ffbd52",
+          "accentRgb": "255, 189, 82",
+          "headline": "莫扎特在雨后先开口",
+          "invitation": "旧音乐厅像一只被点亮的纸盒。五个音点浮起，长笛把门厅的雨声切成细线。",
+          "transit": "沿延安东路步入人民广场",
+          "sensoryVerb": "拨",
+          "sensoryCue": "听：雨、门厅回声、五个缓慢浮起的音点。",
+          "gesture": "拨动光弦，展开曲目",
+          "soundMode": "strings",
+          "scene": "./scenes/01-music-hall.webp",
+          "performances": [
+            {
+              "title": "浦发银行·上海交响乐生活系列音乐会",
+              "nid": "2659",
+              "rawTime": "20101022 星期五",
+              "workType": "计划",
+              "works": ["《费加罗的婚礼》序曲", "C大调长笛与乐队行板，K.315", "D大调第二长笛协奏曲，K.314", "《魔笛》：为双长笛和乐队而作", "A大调第29交响曲，K.201"]
+            }
+          ],
+          "evidence": [
+            {
+              "label": "原始戏单",
+              "level": "source",
+              "text": "上海音乐厅；20101022 星期五。",
+              "field": "NID 2659"
+            },
+            {
+              "label": "地址",
+              "level": "linked",
+              "text": "延安东路523号来自同数据集NID 2648。",
+              "field": "same-venue address linkage"
+            }
+          ]
+        },
+        {
+          "id": "transition-grand",
+          "order": 2,
+          "stamp": "星",
+          "venue": "上海大剧院",
+          "address": "人民大道300号",
+          "mapX": 42,
+          "mapY": 46,
+          "portal": "planet",
+          "accent": "#a98bff",
+          "accentRgb": "169, 139, 255",
+          "headline": "把弦乐抛进一颗星球",
+          "invitation": "玻璃门后，纸做的行星被弦牵住。你转动轨道，曲目从人民广场的倒影里升起来。",
+          "transit": "穿过人民广场，向华山路移动",
+          "sensoryVerb": "转",
+          "sensoryCue": "看：三层轨道跟随指针偏转；听：泛音像星点在头顶绕行。",
+          "gesture": "转动行星轨道",
+          "soundMode": "planet",
+          "scene": "./scenes/02-grand-theatre.webp",
+          "performances": [
+            {
+              "title": "多媒体创意音乐会—星球弦乐",
+              "nid": "2538",
+              "rawTime": "20101022",
+              "workType": "音乐会",
+              "works": ["大地竖琴序曲", "抵达", "紫色天际", "翼竖琴表演", "“敲打”夹克表演"]
+            }
+          ],
+          "evidence": [
+            {
+              "label": "原始戏单",
+              "level": "source",
+              "text": "上海大剧院；20101022。",
+              "field": "NID 2538"
+            },
+            {
+              "label": "纸行星",
+              "level": "aigc",
+              "text": "行星轨道是对节目名的视觉回应，不是原演出舞美。",
+              "field": "AIGC scene 02 + CSS portal"
+            }
+          ]
+        },
+        {
+          "id": "transition-sta",
+          "order": 3,
+          "stamp": "澜",
+          "venue": "上戏剧院",
+          "address": "华山路630号",
+          "mapX": 29,
+          "mapY": 63,
+          "portal": "ripples",
+          "accent": "#f06c58",
+          "accentRgb": "240, 108, 88",
+          "headline": "19:30，水面开始起皱",
+          "invitation": "华山路的夜更窄。《死水微澜》在19:30开场，也在这一天结束本轮演出。",
+          "transit": "水纹收拢为第三枚夜章",
+          "sensoryVerb": "推",
+          "sensoryCue": "触：把纸门推开，墨色水纹会向两侧散开。",
+          "gesture": "推开墨色水面",
+          "soundMode": "ripples",
+          "scene": "./scenes/03-sta-theatre.webp",
+          "performances": [
+            {
+              "title": "死水微澜",
+              "nid": "1809",
+              "rawTime": "20101020—20101022 晚19:30",
+              "workType": "京剧",
+              "works": ["死水微澜"]
+            }
+          ],
+          "evidence": [
+            {
+              "label": "原始戏单",
+              "level": "source",
+              "text": "场馆、地址与日期范围均来自该条记录。",
+              "field": "NID 1809"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern",
+      "label": "现代",
+      "eraYears": "2012—2023",
+      "date": "2013-11-15",
+      "dateDisplay": "2013年11月15日",
+      "weekday": "星期五",
+      "title": "爱情、母亲与四个婚礼",
+      "subtitle": "安福路、复兴中路、茂名南路的三扇门，把话剧和音乐剧压进同一片雨。",
+      "accent": "#ff745c",
+      "accentRgb": "255, 116, 92",
+      "texture": "./routes/route-modern-v2.webp",
+      "routePath": "M 28 56 C 31 63, 36 68, 42 66 S 43 59, 40 54",
+      "count": 4,
+      "venueCount": 3,
+      "methodology": "全量扫描聚合显示4条同日记录分布于3个场馆。已逐条确认NID 2683；其余场馆级节目映射在界面中保持“聚合记录”标识，避免把汇总列表误写成单条戏单。",
+      "stops": [
+        {
+          "id": "modern-dramatic",
+          "order": 1,
+          "stamp": "遇",
+          "venue": "上海话剧艺术中心",
+          "address": "安福路288号",
+          "mapX": 28,
+          "mapY": 56,
+          "portal": "spotlight",
+          "accent": "#ff745c",
+          "accentRgb": "255, 116, 92",
+          "headline": "爱情从安福路开始排练",
+          "invitation": "黑匣子里只有两束追光。你把它们叠在一起，舞台中央才出现《当亚当遇到夏娃》。",
+          "transit": "沿陕西南路向复兴中路",
+          "sensoryVerb": "合",
+          "sensoryCue": "看：两束追光只有在交叠时显出标题；听：呼吸声由远到近。",
+          "gesture": "移动追光，使它们相遇",
+          "soundMode": "drama",
+          "performances": [
+            {
+              "title": "当亚当遇到夏娃",
+              "nid": "2683",
+              "rawTime": "2013年11月15日—12月8日",
+              "workType": "话剧；音乐剧",
+              "works": ["当亚当遇到夏娃"]
+            }
+          ],
+          "evidence": [
+            {
+              "label": "原始戏单",
+              "level": "source",
+              "text": "上海话剧艺术中心；安福路288号；2013年11月15日起。",
+              "field": "NID 2683"
+            }
+          ]
+        },
+        {
+          "id": "modern-culture",
+          "order": 2,
+          "stamp": "声",
+          "venue": "上海文化广场",
+          "address": "复兴中路597号",
+          "mapX": 42,
+          "mapY": 66,
+          "portal": "chorus",
+          "accent": "#a9d88e",
+          "accentRgb": "169, 216, 142",
+          "headline": "一座大剧场，把人声叠成一面墙",
+          "invitation": "馆藏同日聚合中出现上海文化广场和《妈妈再爱我一次》等节目名。这里不强行建立未经复核的单条对应，而让声音以合唱墙的形式出现。",
+          "transit": "离开复兴中路，向茂名南路折返",
+          "sensoryVerb": "叠",
+          "sensoryCue": "听：三层人声从左右靠拢；触：音量只随用户主动开启。",
+          "gesture": "按住发光声部，叠成合唱",
+          "soundMode": "chorus",
+          "performances": [
+            {
+              "title": "同日馆藏节目聚合",
+              "nid": "聚合扫描",
+              "rawTime": "2013-11-15",
+              "workType": "音乐剧等",
+              "works": ["妈妈再爱我一次", "I Love You", "四个婚礼"],
+              "note": "节目名来自该日四条戏单的聚合；场馆级逐条映射未在缓存中保留，故不作单条断言。"
+            }
+          ],
+          "evidence": [
+            {
+              "label": "同日聚合",
+              "level": "linked",
+              "text": "全量扫描确认该日场馆集合包含上海文化广场。",
+              "field": "dateCandidatesAll · 2013-11-15"
+            },
+            {
+              "label": "映射边界",
+              "level": "linked",
+              "text": "节目名只展示为当日聚合，不把它们伪装成已逐条确认的场馆节目单。",
+              "field": "quality-control note"
+            }
+          ]
+        },
+        {
+          "id": "modern-lyceum",
+          "order": 3,
+          "stamp": "门",
+          "venue": "兰心大戏院",
+          "address": "茂名南路57号",
+          "mapX": 40,
+          "mapY": 54,
+          "portal": "machinery",
+          "accent": "#ffb24c",
+          "accentRgb": "255, 178, 76",
+          "headline": "老剧院的门，仍在换景",
+          "invitation": "滑轮、吊杆与纸门片在暗处同时工作。你拉动一根绳，六个同日节目名像后台布景轮换。",
+          "transit": "三条路线在茂名南路合拢",
+          "sensoryVerb": "拉",
+          "sensoryCue": "触：拉绳让纸门片逐层换景；听：木地板、滑轮与观众低语。",
+          "gesture": "向下拉动舞台绳",
+          "soundMode": "drama",
+          "performances": [
+            {
+              "title": "同日馆藏节目聚合",
+              "nid": "聚合扫描",
+              "rawTime": "2013-11-15",
+              "workType": "话剧等",
+              "works": ["糊涂戏班", "名字", "I Love You...", "艺术"],
+              "note": "节目名来自该日聚合；未把缺失的逐条NID映射补写成确定事实。"
+            }
+          ],
+          "evidence": [
+            {
+              "label": "同日聚合",
+              "level": "linked",
+              "text": "全量扫描确认该日场馆集合包含兰心大戏院。",
+              "field": "dateCandidatesAll · 2013-11-15"
+            },
+            {
+              "label": "历史建筑地址",
+              "level": "linked",
+              "text": "茂名南路57号用于路线定位，不承担当日演出证明。",
+              "field": "优秀历史建筑同名地址关联"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "provider": "上海图书馆开放数据",
+    "listEndpoint": "https://data1.library.sh.cn/webapi/xd/list",
+    "detailEndpoint": "https://data1.library.sh.cn/webapi/xd/detail",
+    "accessedAt": "2026-07-28T20:14:00+08:00"
+  }
+}

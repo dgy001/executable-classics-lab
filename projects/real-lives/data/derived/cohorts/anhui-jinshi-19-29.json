@@ -1,0 +1,2711 @@
+{
+  "meta": {
+    "product": "史实重开 REAL LIVES",
+    "snapshot": "cbdb_20260822.sqlite3",
+    "snapshotDate": "2026-08-22",
+    "snapshotSha256": "25861a3506ace7163348557f1ba0f59ef24cbe49f408f8cdde3041bd0083dffb",
+    "generatedAtUtc": "2026-08-26T09:06:54.775257+00:00",
+    "dataLicense": "CBDB data: CC BY-NC-SA 4.0; mainland China commercial use is restricted",
+    "citation": "Harvard University, Academia Sinica, and Peking University, China Biographical Database (CBDB), accessed 2026-08-25.",
+    "personUrlTemplate": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id={personId}"
+  },
+  "database": {
+    "people": 660835,
+    "postingRecords": 590580,
+    "entryRecords": 264683,
+    "qingOfficePeople": 149998,
+    "qingOfficePostingRecords": 291894
+  },
+  "cohort": {
+    "dynasty": "清",
+    "origin": "安徽",
+    "entry": "进士",
+    "targetAge": 24,
+    "allEntryPeople": 1186,
+    "zhejiangJinshiPeople": 1186,
+    "exactAgePeople": 5,
+    "ageBand": [
+      19,
+      29
+    ],
+    "ageBandPeople": 52,
+    "minimumQingPostings": 4,
+    "eligibleExactAgePeople": 5,
+    "eligibleAgeBandPeople": 34,
+    "continuousCareerPeople": 14,
+    "continuousCareerExactAgePeople": 3,
+    "careerPeopleWithSixStages": 7,
+    "entryToFirstKnownStageEdges": 6,
+    "consecutiveTransitionEdges": 37,
+    "method": "同一人物、同一来源、任职序号相邻；序号跳跃不连边"
+  },
+  "families": {
+    "hanlin": {
+      "label": "留京馆阁",
+      "short": "馆阁",
+      "description": "翰林、詹事府及馆阁文字之职",
+      "color": "#d9c8a6"
+    },
+    "capital": {
+      "label": "进入部院",
+      "short": "部院",
+      "description": "六部、都察院、内阁与中央寺监",
+      "color": "#b7c0aa"
+    },
+    "county": {
+      "label": "外放州县",
+      "short": "州县",
+      "description": "知县及县级佐贰、地方基层实职",
+      "color": "#c59668"
+    },
+    "prefecture": {
+      "label": "历练府州",
+      "short": "府州",
+      "description": "知州、知府、府丞及府级职官",
+      "color": "#bf765a"
+    },
+    "education": {
+      "label": "主持文教",
+      "short": "文教",
+      "description": "学政、教谕、教授与地方教育职官",
+      "color": "#7e9e91"
+    },
+    "exam": {
+      "label": "典试衡文",
+      "short": "典试",
+      "description": "乡试、会试及学政考校差遣",
+      "color": "#aa8fbd"
+    },
+    "provincial": {
+      "label": "省级主政",
+      "short": "省司",
+      "description": "道员、按察使、布政使等省级职官",
+      "color": "#d56a4b"
+    },
+    "governor": {
+      "label": "出任督抚",
+      "short": "督抚",
+      "description": "巡抚、总督及同级封疆职任",
+      "color": "#b83f2c"
+    },
+    "diplomatic": {
+      "label": "奉使出洋",
+      "short": "出使",
+      "description": "使臣、副使与对外差遣",
+      "color": "#56869a"
+    },
+    "other": {
+      "label": "转入他途",
+      "short": "他职",
+      "description": "当前样本中未归入主要仕途门类的实职",
+      "color": "#8b887d"
+    }
+  },
+  "people": [
+    {
+      "personId": 33180,
+      "name": "程恩澤",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1811,
+        "age": 26,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 15,
+      "source": {
+        "sourceId": 65192,
+        "title": "民國歙縣志: 十六卷",
+        "url": null
+      },
+      "track": {
+        "stageCount": 6,
+        "minSequence": 1,
+        "maxSequence": 12,
+        "stages": [
+          {
+            "sequence": 1,
+            "family": "hanlin",
+            "familyLabel": "留京馆阁",
+            "title": "翰林院庶吉士",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 513025,
+                "officeId": 82315,
+                "office": "翰林院庶吉士",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163699",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "直南書房",
+            "firstYear": 1821,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 513026,
+                "officeId": 87493,
+                "office": "直南書房",
+                "firstYear": 1821,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163699",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 5,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "國子監祭酒",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 509276,
+                "officeId": 82223,
+                "office": "國子監祭酒",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163699",
+                "notes": "祭酒",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "內閣學士",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 513027,
+                "officeId": 84209,
+                "office": "內閣學士",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163699",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 11,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "工部右侍郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 513028,
+                "officeId": 81760,
+                "office": "工部右侍郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163699",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 12,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "戶部侍郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 513029,
+                "officeId": 82541,
+                "office": "戶部侍郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163699",
+                "notes": null,
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=33180"
+    },
+    {
+      "personId": 34189,
+      "name": "洪朴",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1771,
+        "age": 25,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 15,
+      "source": {
+        "sourceId": 65192,
+        "title": "民國歙縣志: 十六卷",
+        "url": null
+      },
+      "track": {
+        "stageCount": 4,
+        "minSequence": 2,
+        "maxSequence": 7,
+        "stages": [
+          {
+            "sequence": 2,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "吏部主事",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512403,
+                "officeId": 83812,
+                "office": "吏部主事",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1153695",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "吏部郎中",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512404,
+                "officeId": 83767,
+                "office": "吏部郎中",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1153695",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "刑部郎中、總辦秋審",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512407,
+                "officeId": 86301,
+                "office": "刑部郎中",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1153695",
+                "notes": null,
+                "places": []
+              },
+              {
+                "postingId": 512408,
+                "officeId": 87771,
+                "office": "總辦秋審",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1153695",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 7,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "御史",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512410,
+                "officeId": 87087,
+                "office": "御史",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1153695",
+                "notes": null,
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=34189"
+    },
+    {
+      "personId": 56432,
+      "name": "方維甸",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1781,
+        "age": 23,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7706,
+        "name": "桐城",
+        "x": 116.93860626,
+        "y": 31.052280426
+      },
+      "qingPostingCount": 13,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 6,
+        "minSequence": 4,
+        "maxSequence": 30,
+        "stages": [
+          {
+            "sequence": 4,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "文選司員外郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 462977,
+                "officeId": 85701,
+                "office": "文選司員外郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=7547",
+                "notes": "文選司員外郎",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 5,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "戶部坐糧廳監督",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 462978,
+                "officeId": 82605,
+                "office": "戶部坐糧廳監督",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=7547",
+                "notes": "戶部坐糧廳監督",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "禮部主客司郎中",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 462979,
+                "officeId": 83724,
+                "office": "禮部主客司郎中",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=7547",
+                "notes": "禮部主客司郎中",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 19,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "鹽政",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 462980,
+                "officeId": 86646,
+                "office": "鹽政",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=7547",
+                "notes": "長蘆鹽政",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 20,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "關監督",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7242,
+                "name": "天津",
+                "x": 117.18782043,
+                "y": 39.13697052
+              }
+            ],
+            "records": [
+              {
+                "postingId": 462981,
+                "officeId": 81869,
+                "office": "關監督",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=7547",
+                "notes": "天津關監督",
+                "places": [
+                  {
+                    "addressId": 7242,
+                    "name": "天津",
+                    "x": 117.18782043,
+                    "y": 39.13697052
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 30,
+            "family": "governor",
+            "familyLabel": "出任督抚",
+            "title": "巡撫",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8938,
+                "name": "陝西省",
+                "x": 108.94420624,
+                "y": 34.266605377
+              }
+            ],
+            "records": [
+              {
+                "postingId": 462983,
+                "officeId": 86541,
+                "office": "巡撫",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=7547",
+                "notes": "陜西巡撫",
+                "places": [
+                  {
+                    "addressId": 8938,
+                    "name": "陝西省",
+                    "x": 108.94420624,
+                    "y": 34.266605377
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=56432"
+    },
+    {
+      "personId": 56850,
+      "name": "曹振鏞",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1781,
+        "age": 26,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 26,
+      "source": {
+        "sourceId": 65192,
+        "title": "民國歙縣志: 十六卷",
+        "url": null
+      },
+      "track": {
+        "stageCount": 10,
+        "minSequence": 1,
+        "maxSequence": 12,
+        "stages": [
+          {
+            "sequence": 1,
+            "family": "hanlin",
+            "familyLabel": "留京馆阁",
+            "title": "翰林院編修",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512544,
+                "officeId": 82297,
+                "office": "翰林院編修",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "經筵講官",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512545,
+                "officeId": 83149,
+                "office": "經筵講官",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 4,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "文淵閣直閣事",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512546,
+                "officeId": 85723,
+                "office": "文淵閣直閣事",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 5,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "吏部右侍郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512547,
+                "officeId": 83806,
+                "office": "吏部右侍郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "工部右侍郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512548,
+                "officeId": 81760,
+                "office": "工部右侍郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 8,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "太子少保",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512549,
+                "officeId": 85288,
+                "office": "太子少保",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 9,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "吏部尚書",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512550,
+                "officeId": 83775,
+                "office": "吏部尚書",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 10,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "體仁閣大學士",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512551,
+                "officeId": 85419,
+                "office": "體仁閣大學士",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 11,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "武英殿大學士",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512552,
+                "officeId": 85882,
+                "office": "武英殿大學士",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 12,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "軍機大臣",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512553,
+                "officeId": 83226,
+                "office": "軍機大臣",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163606",
+                "notes": null,
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=56850"
+    },
+    {
+      "personId": 57106,
+      "name": "潘錫恩",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1811,
+        "age": 24,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7747,
+        "name": "涇縣",
+        "x": 118.40658569,
+        "y": 30.686710358
+      },
+      "qingPostingCount": 11,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 4,
+        "minSequence": 16,
+        "maxSequence": 21,
+        "stages": [
+          {
+            "sequence": 16,
+            "family": "exam",
+            "familyLabel": "典试衡文",
+            "title": "武鄉試副考官",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7417,
+                "name": "武鄉",
+                "x": 112.9162674,
+                "y": 36.826816559
+              }
+            ],
+            "records": [
+              {
+                "postingId": 440100,
+                "officeId": 85840,
+                "office": "武鄉試副考官",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=325",
+                "notes": "武鄉試副考官",
+                "places": [
+                  {
+                    "addressId": 7417,
+                    "name": "武鄉",
+                    "x": 112.9162674,
+                    "y": 36.826816559
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 18,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "副總河",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 440101,
+                "officeId": 81629,
+                "office": "副總河",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=325",
+                "notes": "南河副總河",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 20,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "宗人府府丞",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 440102,
+                "officeId": 87704,
+                "office": "宗人府府丞",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=325",
+                "notes": "宗人府府丞",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 21,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "覺羅學",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 440103,
+                "officeId": 83198,
+                "office": "覺羅學",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=325",
+                "notes": "稽察西四旗覺羅學",
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=57106"
+    },
+    {
+      "personId": 57500,
+      "name": "程祖洛",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1799,
+        "age": 23,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 13,
+      "source": {
+        "sourceId": 65192,
+        "title": "民國歙縣志: 十六卷",
+        "url": null
+      },
+      "track": {
+        "stageCount": 6,
+        "minSequence": 1,
+        "maxSequence": 8,
+        "stages": [
+          {
+            "sequence": 1,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "刑部主事",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512557,
+                "officeId": 86386,
+                "office": "刑部主事",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163607",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "布政使司布政使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8287,
+                "name": "湖南省",
+                "x": 112.97813416,
+                "y": 28.198198318
+              }
+            ],
+            "records": [
+              {
+                "postingId": 512558,
+                "officeId": 80472,
+                "office": "布政使司布政使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163607",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 8287,
+                    "name": "湖南省",
+                    "x": 112.97813416,
+                    "y": 28.198198318
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "布政使司布政使",
+            "firstYear": 1821,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7948,
+                "name": "山東省",
+                "x": 117.00148773,
+                "y": 36.650131226
+              }
+            ],
+            "records": [
+              {
+                "postingId": 512559,
+                "officeId": 80472,
+                "office": "布政使司布政使",
+                "firstYear": 1821,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163607",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 7948,
+                    "name": "山東省",
+                    "x": 117.00148773,
+                    "y": 36.650131226
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "governor",
+            "familyLabel": "出任督抚",
+            "title": "巡撫",
+            "firstYear": 1827,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8287,
+                "name": "湖南省",
+                "x": 112.97813416,
+                "y": 28.198198318
+              }
+            ],
+            "records": [
+              {
+                "postingId": 512560,
+                "officeId": 86541,
+                "office": "巡撫",
+                "firstYear": 1827,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163607",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 8287,
+                    "name": "湖南省",
+                    "x": 112.97813416,
+                    "y": 28.198198318
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 7,
+            "family": "governor",
+            "familyLabel": "出任督抚",
+            "title": "巡撫",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7512,
+                "name": "江蘇省",
+                "x": 120.61862183,
+                "y": 31.312709808
+              }
+            ],
+            "records": [
+              {
+                "postingId": 512561,
+                "officeId": 86541,
+                "office": "巡撫",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163607",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 7512,
+                    "name": "江蘇省",
+                    "x": 120.61862183,
+                    "y": 31.312709808
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 8,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "太子太保",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512562,
+                "officeId": 85293,
+                "office": "太子太保",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163607",
+                "notes": null,
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=57500"
+    },
+    {
+      "personId": 58435,
+      "name": "張若溎",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1730,
+        "age": 27,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7706,
+        "name": "桐城",
+        "x": 116.93860626,
+        "y": 31.052280426
+      },
+      "qingPostingCount": 10,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 4,
+        "minSequence": 4,
+        "maxSequence": 16,
+        "stages": [
+          {
+            "sequence": 4,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "兵部職方司主事",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 447696,
+                "officeId": 80426,
+                "office": "兵部職方司主事",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=1687",
+                "notes": "兵部職方司主事",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 10,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "道監察御史",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 447697,
+                "officeId": 80920,
+                "office": "道監察御史",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=1687",
+                "notes": "掌京畿道監察御史",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 15,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "太僕寺卿",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 447698,
+                "officeId": 85269,
+                "office": "太僕寺卿",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=1687",
+                "notes": "太僕寺卿",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 16,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "通政使司通政使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 447699,
+                "officeId": 85462,
+                "office": "通政使司通政使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=1687",
+                "notes": "通政使司通政使",
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=58435"
+    },
+    {
+      "personId": 58909,
+      "name": "李振祜",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1801,
+        "age": 24,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7704,
+        "name": "太湖",
+        "x": 116.26507568,
+        "y": 30.420059204
+      },
+      "qingPostingCount": 12,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 5,
+        "minSequence": 2,
+        "maxSequence": 20,
+        "stages": [
+          {
+            "sequence": 2,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "宗人府主事",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449641,
+                "officeId": 87723,
+                "office": "宗人府主事",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2190",
+                "notes": "宗人府主事",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 9,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "參議",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449642,
+                "officeId": 80540,
+                "office": "參議",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2190",
+                "notes": "通政司參議",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 12,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "太僕寺少卿",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449643,
+                "officeId": 85271,
+                "office": "太僕寺少卿",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2190",
+                "notes": "太僕寺少卿",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 16,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "稽察東四旗覺羅學",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449644,
+                "officeId": 82924,
+                "office": "稽察東四旗覺羅學",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2190",
+                "notes": "稽察東四旗覺羅學",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 20,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "宗人府府丞",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449645,
+                "officeId": 87704,
+                "office": "宗人府府丞",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2190",
+                "notes": "宗人府府丞",
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=58909"
+    },
+    {
+      "personId": 58961,
+      "name": "李鴻章",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1847,
+        "age": 24,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7695,
+        "name": "合肥",
+        "x": 117.27645874,
+        "y": 31.864456177
+      },
+      "qingPostingCount": 8,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 7,
+        "minSequence": 3,
+        "maxSequence": 46,
+        "stages": [
+          {
+            "sequence": 3,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "辦理團練",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449846,
+                "officeId": 80122,
+                "office": "辦理團練",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "辦理團練",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 4,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "知府銜",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449847,
+                "officeId": 87467,
+                "office": "知府銜",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "知府銜",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 5,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "按察使銜",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449848,
+                "officeId": 80021,
+                "office": "按察使銜",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "按察使銜",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 22,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "軍務",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449849,
+                "officeId": 83245,
+                "office": "軍務",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "總統北路軍務",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 26,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "軍務",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449850,
+                "officeId": 83245,
+                "office": "軍務",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "督辦剿苗軍務",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 27,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "辦軍務",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8938,
+                "name": "陝西省",
+                "x": 108.94420624,
+                "y": 34.266605377
+              }
+            ],
+            "records": [
+              {
+                "postingId": 449851,
+                "officeId": 80087,
+                "office": "辦軍務",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "陜西督辦軍務",
+                "places": [
+                  {
+                    "addressId": 8938,
+                    "name": "陝西省",
+                    "x": 108.94420624,
+                    "y": 34.266605377
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 46,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "頭等專使大臣",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 449852,
+                "officeId": 85539,
+                "office": "頭等專使大臣",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=2242",
+                "notes": "致賀俄國加冕頭等專使大臣",
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=58961"
+    },
+    {
+      "personId": 64994,
+      "name": "洪鈞",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1868,
+        "age": 29,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 13,
+      "source": {
+        "sourceId": 65192,
+        "title": "民國歙縣志: 十六卷",
+        "url": null
+      },
+      "track": {
+        "stageCount": 4,
+        "minSequence": 2,
+        "maxSequence": 6,
+        "stages": [
+          {
+            "sequence": 2,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "內閣學士",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512612,
+                "officeId": 84209,
+                "office": "內閣學士",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163612",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "禮部侍郎銜",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512613,
+                "officeId": 83701,
+                "office": "禮部侍郎銜",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163612",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 5,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "兵部左侍郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512614,
+                "officeId": 80430,
+                "office": "兵部左侍郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163612",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "總理各國事務衙門大臣",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 512615,
+                "officeId": 87835,
+                "office": "總理各國事務衙門大臣",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163612",
+                "notes": null,
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=64994"
+    },
+    {
+      "personId": 66590,
+      "name": "倪文蔚",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1852,
+        "age": 29,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7702,
+        "name": "望江",
+        "x": 116.67433167,
+        "y": 30.123537064
+      },
+      "qingPostingCount": 6,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 6,
+        "minSequence": 6,
+        "maxSequence": 27,
+        "stages": [
+          {
+            "sequence": 6,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "知府",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8263,
+                "name": "荊州府",
+                "x": 112.19077301,
+                "y": 30.350444794
+              }
+            ],
+            "records": [
+              {
+                "postingId": 468839,
+                "officeId": 87465,
+                "office": "知府",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=10167",
+                "notes": "湖北荊州府知府",
+                "places": [
+                  {
+                    "addressId": 8263,
+                    "name": "荊州府",
+                    "x": 112.19077301,
+                    "y": 30.350444794
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 18,
+            "family": "governor",
+            "familyLabel": "出任督抚",
+            "title": "巡撫",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8072,
+                "name": "河南省",
+                "x": 114.34333038,
+                "y": 34.785476685
+              }
+            ],
+            "records": [
+              {
+                "postingId": 468840,
+                "officeId": 86541,
+                "office": "巡撫",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=10167",
+                "notes": "河南巡撫",
+                "places": [
+                  {
+                    "addressId": 8072,
+                    "name": "河南省",
+                    "x": 114.34333038,
+                    "y": 34.785476685
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 21,
+            "family": "exam",
+            "familyLabel": "典试衡文",
+            "title": "鄉試監臨",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8072,
+                "name": "河南省",
+                "x": 114.34333038,
+                "y": 34.785476685
+              }
+            ],
+            "records": [
+              {
+                "postingId": 468841,
+                "officeId": 85987,
+                "office": "鄉試監臨",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=10167",
+                "notes": "河南鄉試監臨",
+                "places": [
+                  {
+                    "addressId": 8072,
+                    "name": "河南省",
+                    "x": 114.34333038,
+                    "y": 34.785476685
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 23,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "武闈主考",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8072,
+                "name": "河南省",
+                "x": 114.34333038,
+                "y": 34.785476685
+              }
+            ],
+            "records": [
+              {
+                "postingId": 468843,
+                "officeId": 85831,
+                "office": "武闈主考",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=10167",
+                "notes": "河南武闈主考",
+                "places": [
+                  {
+                    "addressId": 8072,
+                    "name": "河南省",
+                    "x": 114.34333038,
+                    "y": 34.785476685
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 25,
+            "family": "education",
+            "familyLabel": "主持文教",
+            "title": "學政",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8072,
+                "name": "河南省",
+                "x": 114.34333038,
+                "y": 34.785476685
+              }
+            ],
+            "records": [
+              {
+                "postingId": 468845,
+                "officeId": 86497,
+                "office": "學政",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=10167",
+                "notes": "河南學政",
+                "places": [
+                  {
+                    "addressId": 8072,
+                    "name": "河南省",
+                    "x": 114.34333038,
+                    "y": 34.785476685
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 27,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "閱兵大臣",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8072,
+                "name": "河南省",
+                "x": 114.34333038,
+                "y": 34.785476685
+              }
+            ],
+            "records": [
+              {
+                "postingId": 468846,
+                "officeId": 87153,
+                "office": "閱兵大臣",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=10167",
+                "notes": "河南閱兵大臣",
+                "places": [
+                  {
+                    "addressId": 8072,
+                    "name": "河南省",
+                    "x": 114.34333038,
+                    "y": 34.785476685
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=66590"
+    },
+    {
+      "personId": 67059,
+      "name": "方覲",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1709,
+        "age": 28,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 13,
+      "source": {
+        "sourceId": 65192,
+        "title": "民國歙縣志: 十六卷",
+        "url": null
+      },
+      "track": {
+        "stageCount": 10,
+        "minSequence": 1,
+        "maxSequence": 10,
+        "stages": [
+          {
+            "sequence": 1,
+            "family": "hanlin",
+            "familyLabel": "留京馆阁",
+            "title": "翰林院編修",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 494766,
+                "officeId": 82297,
+                "office": "翰林院編修",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "督學道",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8660,
+                "name": "四川省",
+                "x": 104.0779953,
+                "y": 30.650384903
+              }
+            ],
+            "records": [
+              {
+                "postingId": 494767,
+                "officeId": 81201,
+                "office": "督學道",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 8660,
+                    "name": "四川省",
+                    "x": 104.0779953,
+                    "y": 30.650384903
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "監察御史",
+            "firstYear": 1724,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 494768,
+                "officeId": 82997,
+                "office": "監察御史",
+                "firstYear": 1724,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 4,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "戶科給事中",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 494769,
+                "officeId": 82608,
+                "office": "戶科給事中",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 5,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "坐糧廳",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7215,
+                "name": "通州",
+                "x": 116.65880585,
+                "y": 39.905921936
+              }
+            ],
+            "records": [
+              {
+                "postingId": 494770,
+                "officeId": 88033,
+                "office": "坐糧廳",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 7215,
+                    "name": "通州",
+                    "x": 116.65880585,
+                    "y": 39.905921936
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "按察使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7599,
+                "name": "浙江省",
+                "x": 120.16862488,
+                "y": 30.294124603
+              }
+            ],
+            "records": [
+              {
+                "postingId": 494771,
+                "officeId": 80015,
+                "office": "按察使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 7599,
+                    "name": "浙江省",
+                    "x": 120.16862488,
+                    "y": 30.294124603
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 7,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "布政使司布政使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7599,
+                "name": "浙江省",
+                "x": 120.16862488,
+                "y": 30.294124603
+              }
+            ],
+            "records": [
+              {
+                "postingId": 494772,
+                "officeId": 80472,
+                "office": "布政使司布政使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 7599,
+                    "name": "浙江省",
+                    "x": 120.16862488,
+                    "y": 30.294124603
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 8,
+            "family": "other",
+            "familyLabel": "转入他途",
+            "title": "鹽運使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7599,
+                "name": "浙江省",
+                "x": 120.16862488,
+                "y": 30.294124603
+              }
+            ],
+            "records": [
+              {
+                "postingId": 494773,
+                "officeId": 86635,
+                "office": "鹽運使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 7599,
+                    "name": "浙江省",
+                    "x": 120.16862488,
+                    "y": 30.294124603
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 9,
+            "family": "provincial",
+            "familyLabel": "省级主政",
+            "title": "布政使司布政使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8938,
+                "name": "陝西省",
+                "x": 108.94420624,
+                "y": 34.266605377
+              }
+            ],
+            "records": [
+              {
+                "postingId": 494774,
+                "officeId": 80472,
+                "office": "布政使司布政使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": [
+                  {
+                    "addressId": 8938,
+                    "name": "陝西省",
+                    "x": 108.94420624,
+                    "y": 34.266605377
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 10,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "太常寺卿",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 494775,
+                "officeId": 85248,
+                "office": "太常寺卿",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 65192,
+                "pages": "lgid=1163580",
+                "notes": null,
+                "places": []
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=67059"
+    },
+    {
+      "personId": 69004,
+      "name": "方浩",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1730,
+        "age": 27,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7706,
+        "name": "桐城",
+        "x": 116.93860626,
+        "y": 31.052280426
+      },
+      "qingPostingCount": 5,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 5,
+        "minSequence": 1,
+        "maxSequence": 9,
+        "stages": [
+          {
+            "sequence": 1,
+            "family": "county",
+            "familyLabel": "外放州县",
+            "title": "縣知縣",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7392,
+                "name": "祁縣",
+                "x": 112.31529999,
+                "y": 37.353816986
+              }
+            ],
+            "records": [
+              {
+                "postingId": 473526,
+                "officeId": 85968,
+                "office": "縣知縣",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=12696",
+                "notes": "山西太原府祁縣知縣",
+                "places": [
+                  {
+                    "addressId": 7392,
+                    "name": "祁縣",
+                    "x": 112.31529999,
+                    "y": 37.353816986
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "family": "county",
+            "familyLabel": "外放州县",
+            "title": "縣知縣",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7387,
+                "name": "陽曲",
+                "x": 112.56482697,
+                "y": 37.873752594
+              }
+            ],
+            "records": [
+              {
+                "postingId": 473527,
+                "officeId": 85968,
+                "office": "縣知縣",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=12696",
+                "notes": "陽曲縣知縣",
+                "places": [
+                  {
+                    "addressId": 7387,
+                    "name": "陽曲",
+                    "x": 112.56482697,
+                    "y": 37.873752594
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 3,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "知州",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7489,
+                "name": "保德直隸州直轄地方",
+                "x": 111.07948303,
+                "y": 39.01240921
+              }
+            ],
+            "records": [
+              {
+                "postingId": 473528,
+                "officeId": 87474,
+                "office": "知州",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=12696",
+                "notes": "山西保德州直隸州知州",
+                "places": [
+                  {
+                    "addressId": 7489,
+                    "name": "保德直隸州直轄地方",
+                    "x": 111.07948303,
+                    "y": 39.01240921
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 7,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "知府",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7439,
+                "name": "蒲州府",
+                "x": 110.33230591,
+                "y": 34.835128784
+              }
+            ],
+            "records": [
+              {
+                "postingId": 473529,
+                "officeId": 87465,
+                "office": "知府",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=12696",
+                "notes": "蒲州府知府",
+                "places": [
+                  {
+                    "addressId": 7439,
+                    "name": "蒲州府",
+                    "x": 110.33230591,
+                    "y": 34.835128784
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 9,
+            "family": "diplomatic",
+            "familyLabel": "奉使出洋",
+            "title": "道按察副使",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 20265,
+                "name": "廣饒九南道",
+                "x": null,
+                "y": null
+              }
+            ],
+            "records": [
+              {
+                "postingId": 473530,
+                "officeId": 80914,
+                "office": "道按察副使",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=12696",
+                "notes": "江西廣饒九南道按察副使",
+                "places": [
+                  {
+                    "addressId": 20265,
+                    "name": "廣饒九南道",
+                    "x": null,
+                    "y": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=69004"
+    },
+    {
+      "personId": 84539,
+      "name": "胡長庚",
+      "entry": {
+        "type": "科举：进士",
+        "entryCode": 36,
+        "year": 1823,
+        "age": 27,
+        "ageSource": "entry_year - BIOG_MAIN.c_birthyear"
+      },
+      "origin": {
+        "addressId": 7755,
+        "name": "歙縣",
+        "x": 118.4339447,
+        "y": 29.86577034
+      },
+      "qingPostingCount": 4,
+      "source": {
+        "sourceId": 9602,
+        "title": "人名權威資料（中央研究院歷史語言研究所）",
+        "url": "https://newarchive.ihp.sinica.edu.tw/sncaccgi/sncacFtp?ID=241&SECU=872177956&PAGE=main@@7296748"
+      },
+      "track": {
+        "stageCount": 4,
+        "minSequence": 1,
+        "maxSequence": 9,
+        "stages": [
+          {
+            "sequence": 1,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "禮部儀制司主事",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 476632,
+                "officeId": 83718,
+                "office": "禮部儀制司主事",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=14329",
+                "notes": "禮部儀制司主事",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "family": "capital",
+            "familyLabel": "进入部院",
+            "title": "禮部祠祭司員外郎",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [],
+            "records": [
+              {
+                "postingId": 476633,
+                "officeId": 83670,
+                "office": "禮部祠祭司員外郎",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=14329",
+                "notes": "禮部祠祭司員外郎",
+                "places": []
+              }
+            ]
+          },
+          {
+            "sequence": 6,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "知府",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 8919,
+                "name": "昭通府",
+                "x": 103.71525574,
+                "y": 27.34327507
+              }
+            ],
+            "records": [
+              {
+                "postingId": 476634,
+                "officeId": 87465,
+                "office": "知府",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=14329",
+                "notes": "雲南昭通府知府",
+                "places": [
+                  {
+                    "addressId": 8919,
+                    "name": "昭通府",
+                    "x": 103.71525574,
+                    "y": 27.34327507
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 9,
+            "family": "prefecture",
+            "familyLabel": "历练府州",
+            "title": "知府",
+            "firstYear": null,
+            "lastYear": null,
+            "places": [
+              {
+                "addressId": 7398,
+                "name": "汾州府",
+                "x": 111.77902985,
+                "y": 37.263404846
+              }
+            ],
+            "records": [
+              {
+                "postingId": 476635,
+                "officeId": 87465,
+                "office": "知府",
+                "firstYear": null,
+                "lastYear": null,
+                "sourceId": 9602,
+                "pages": "tts_no=14329",
+                "notes": "山西汾州府知府",
+                "places": [
+                  {
+                    "addressId": 7398,
+                    "name": "汾州府",
+                    "x": 111.77902985,
+                    "y": 37.263404846
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "cbdbUrl": "https://cbdb.fas.harvard.edu/cbdbapi/person.php?id=84539"
+    }
+  ]
+}
