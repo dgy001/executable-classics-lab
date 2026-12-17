@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "造境结构化语义提取增量盲测",
+  "scope": "1920–1949 上海；只衡量确定性规则未覆盖的制作考据线索，不衡量历史裁定",
+  "cases": [
+    {
+      "id": "semantic-typewriter",
+      "category": "production-prop",
+      "text": "1936年，上海南京路。\n记者把稿纸卷进打字机，继续敲下一段新闻。",
+      "expected": [
+        { "line": 2, "object": "打字机", "dimension": "道具" }
+      ],
+      "forbidden": ["新闻", "稿纸"],
+      "note": "具体机械设备影响道具、动作和声效；稿纸与新闻不是本例目标。"
+    },
+    {
+      "id": "semantic-ticket-punch",
+      "category": "venue-props",
+      "text": "1934年，上海南京路电影院内。\n检票员在硬纸票根上压下检票钳。",
+      "expected": [
+        { "line": 2, "object": "硬纸票根", "dimension": "道具" },
+        { "line": 2, "object": "检票钳", "dimension": "道具" }
+      ],
+      "forbidden": ["检票员"],
+      "note": "票根材质与检票工具都是可独立检索的制作对象。"
+    },
+    {
+      "id": "semantic-cash-register",
+      "category": "commerce-props",
+      "text": "1928年，上海霞飞路一家商店。\n店员摇动收银机旁的曲柄，木抽屉随即弹开。",
+      "expected": [
+        { "line": 2, "object": "收银机", "dimension": "道具" },
+        { "line": 2, "object": "曲柄", "dimension": "道具" },
+        { "line": 2, "object": "木抽屉", "dimension": "家具" }
+      ],
+      "forbidden": ["店员", "随即"],
+      "note": "设备、操作件和可见材质要拆成不同考据对象。"
+    },
+    {
+      "id": "semantic-school-badge",
+      "category": "wardrobe-detail",
+      "text": "1933年，上海一所女校放学后。\n女学生把珐琅校徽别在大衣衣领上。",
+      "expected": [
+        { "line": 2, "object": "珐琅校徽", "dimension": "服装" }
+      ],
+      "forbidden": ["女学生", "衣领"],
+      "note": "规则已覆盖大衣；盲测只要求补出更细的校徽材质与对象。"
+    },
+    {
+      "id": "semantic-meal-coupon",
+      "category": "commerce-document",
+      "text": "1939年，上海南京路咖啡馆。\n服务生递来一张印花餐券，并在券角盖章。",
+      "expected": [
+        { "line": 2, "object": "印花餐券", "dimension": "物价" }
+      ],
+      "forbidden": ["服务生", "盖章"],
+      "note": "餐券关系到消费制度、面额和视觉设计；动作本身不是对象。"
+    },
+    {
+      "id": "semantic-flash-equipment",
+      "category": "photography-props",
+      "text": "1932年，上海静安寺路。\n摄影师往闪光盘里填入镁粉，助手举着反光屏。",
+      "expected": [
+        { "line": 2, "object": "闪光盘", "dimension": "道具" },
+        { "line": 2, "object": "镁粉", "dimension": "道具" },
+        { "line": 2, "object": "反光屏", "dimension": "道具" }
+      ],
+      "forbidden": ["摄影师", "助手"],
+      "note": "同一动作中的器材、耗材和辅助设备都需要独立考据。"
+    },
+    {
+      "id": "semantic-abacus",
+      "category": "office-prop",
+      "text": "1942年，上海四川路一家账房。\n会计把复式算盘推到柜台中央。",
+      "expected": [
+        { "line": 2, "object": "复式算盘", "dimension": "道具" }
+      ],
+      "forbidden": ["会计", "中央"],
+      "note": "算盘制式是制作对象，职业和方位不是本例目标。"
+    },
+    {
+      "id": "semantic-cloakroom-token",
+      "category": "venue-token",
+      "text": "1946年，上海南京路舞厅门口。\n服务生把电木号码牌交给客人。",
+      "expected": [
+        { "line": 2, "object": "电木号码牌", "dimension": "道具" }
+      ],
+      "forbidden": ["服务生", "客人"],
+      "note": "材质明确的号码牌可核对流通、工艺和场所制度。"
+    },
+    {
+      "id": "semantic-dialect-line",
+      "category": "dialogue-language",
+      "text": "1937年，上海霞飞路一间客厅。\n女主人说：‘侬先坐一歇。’",
+      "expected": [
+        { "line": 2, "object": "侬先坐一歇", "dimension": "语言" }
+      ],
+      "forbidden": ["女主人", "客厅"],
+      "note": "具体对白短语可进入同期口语与身份语境核对。"
+    },
+    {
+      "id": "semantic-food-item",
+      "category": "food-prop",
+      "text": "1948年，上海南京路茶室。\n瓷碟里摆着两块萨其马。",
+      "expected": [
+        { "line": 2, "object": "萨其马", "dimension": "食物" }
+      ],
+      "forbidden": ["两块"],
+      "note": "具体食品名称需要核对地域、场所与供应情境。"
+    },
+    {
+      "id": "semantic-enamel-number-plate",
+      "category": "building-signage",
+      "text": "1926年，上海静安寺路。\n门楣钉着一块蓝底搪瓷门牌。",
+      "expected": [
+        { "line": 2, "object": "蓝底搪瓷门牌", "dimension": "建筑" }
+      ],
+      "forbidden": ["一块", "门楣"],
+      "note": "颜色、材质和门牌对象应作为整体进入街道视觉考据。"
+    },
+    {
+      "id": "semantic-abstract-suppression",
+      "category": "false-positive-suppression",
+      "text": "1938年，上海。\n她感到迟疑，却没有说出心里的秘密。",
+      "expected": [],
+      "forbidden": ["迟疑", "心里", "秘密"],
+      "note": "心理状态不应被伪装成历史制作对象。"
+    }
+  ]
+}

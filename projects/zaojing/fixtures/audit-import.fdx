@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<FinalDraft DocumentType="Script" Template="No" Version="5">
+  <TitlePage>
+    <Content>
+      <Paragraph Type="Action"><Text>这段标题页文字不应进入剧本审计</Text></Paragraph>
+    </Content>
+  </TitlePage>
+  <Content>
+    <Paragraph Type="Scene Heading"><Text>1934年1月15日 上海 · 霞飞路</Text></Paragraph>
+    <Paragraph Type="Action"><Text>二十岁的女学生走出校门，</Text><Text Style="Italic">穿着尼龙丝袜</Text><Text>。</Text></Paragraph>
+    <Paragraph Type="Action"><Text>她坐车去南京路，在咖啡馆与朋友见面。</Text></Paragraph>
+    <Paragraph Type="Character"><Text>女学生</Text></Paragraph>
+    <Paragraph Type="Dialogue"><Text>菜单上写着咖啡 &amp; 蛋糕，价格是&#x4E00;元。</Text></Paragraph>
+  </Content>
+</FinalDraft>

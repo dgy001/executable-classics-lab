@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.1.0",
+  "title": "造境 1920–1949 上海历史创作 QA 基准集",
+  "method": "30 个期望结果由项目侧按已校核史料与保守判读政策预先写定；v1.1 依据上海图书馆道路本体修正了霞飞路名称边界及对应来源，基准文件不导入引擎规则，也不把零命中当作不存在。",
+  "categories": {
+    "obvious-error": "已有直接时间证据的明显时代冲突",
+    "boundary-year": "开业、改名、发明与流通的边界年份",
+    "regional-circulation": "地域范围、同名道路与跨地域流通",
+    "homonym": "相似名称、现名与词面误触发",
+    "insufficient-evidence": "有待考据对象但现有证据不足"
+  },
+  "cases": [
+    {
+      "id": "obvious-01",
+      "category": "obvious-error",
+      "mode": "prop",
+      "input": { "query": "尼龙丝袜", "context": { "year": 1934, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "anachronism", "source": "some" },
+      "basis": { "sourceRefs": ["src-smithsonian-nylon"], "rationale": "实验品、公开展示与商业上市均晚于 1934 年。" }
+    },
+    {
+      "id": "obvious-02",
+      "category": "obvious-error",
+      "mode": "scene",
+      "input": { "text": "1934年上海，一名女学生穿着尼龙丝袜走出校门。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "尼龙丝袜", "detected": true, "status": "anachronism", "source": "some" } },
+      "basis": { "sourceRefs": ["src-smithsonian-nylon"], "rationale": "剧本中的物件应被拆出并以直接时间证据判红。" }
+    },
+    {
+      "id": "obvious-03",
+      "category": "obvious-error",
+      "mode": "scene",
+      "input": { "text": "1944年上海，一名记者在地址栏写下霞飞路。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "霞飞路", "detected": true, "status": "anachronism", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-road-joffre-temporal", "src-shl-road-taishan-temporal"], "rationale": "道路本体显示霞飞路在 1943 年 10 月 10 日结束，后继正式名称为泰山路。" }
+    },
+    {
+      "id": "obvious-04",
+      "category": "obvious-error",
+      "mode": "prop",
+      "input": { "query": "霞飞路作为当时路名", "context": { "year": 1948, "location": "上海", "identity": "记者" } },
+      "expect": { "status": "anachronism", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-road-joffre-temporal", "src-shl-road-taishan-temporal"], "rationale": "1948 年继续把霞飞路当作正式当时路名晚于道路本体名称终止日。" }
+    },
+    {
+      "id": "obvious-05",
+      "category": "obvious-error",
+      "mode": "scene",
+      "input": { "text": "1933年上海，观众从金城大戏院散场。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "金城大戏院", "detected": true, "status": "anachronism", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-jincheng"], "rationale": "金城大戏院直到 1934 年 2 月 1 日才开业。" }
+    },
+    {
+      "id": "obvious-06",
+      "category": "obvious-error",
+      "mode": "prop",
+      "input": { "query": "金城大戏院", "context": { "year": 1932, "location": "上海", "identity": "观众" } },
+      "expect": { "status": "anachronism", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-jincheng"], "rationale": "目标年份早于精确开业日期。" }
+    },
+
+    {
+      "id": "boundary-01",
+      "category": "boundary-year",
+      "mode": "scene",
+      "input": { "text": "1943年10月9日上海，一名记者在地址栏写下霞飞路。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "霞飞路", "detected": true, "status": "supported", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-road-joffre-temporal"], "rationale": "具体日期早于道路本体记录的 1943 年 10 月 10 日名称终止日。" }
+    },
+    {
+      "id": "boundary-02",
+      "category": "boundary-year",
+      "mode": "scene",
+      "input": { "text": "1943年10月10日上海，一名记者在地址栏写下霞飞路。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "霞飞路", "detected": true, "status": "verify", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-road-joffre-temporal", "src-shl-road-taishan-temporal"], "rationale": "霞飞路结束与泰山路开始落在同一天，日内转换时点尚未给出。" }
+    },
+    {
+      "id": "boundary-03",
+      "category": "boundary-year",
+      "mode": "scene",
+      "input": { "text": "1934年1月15日上海，观众走进金城大戏院。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "金城大戏院", "detected": true, "status": "anachronism", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-jincheng"], "rationale": "具体场景日期早于 1934 年 2 月 1 日开业日。" }
+    },
+    {
+      "id": "boundary-04",
+      "category": "boundary-year",
+      "mode": "scene",
+      "input": { "text": "1934年2月1日上海，观众参加金城大戏院开业活动。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "金城大戏院", "detected": true, "status": "supported", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-jincheng"], "rationale": "场景日期与馆藏记录中的正式开业日一致。" }
+    },
+    {
+      "id": "boundary-05",
+      "category": "boundary-year",
+      "mode": "prop",
+      "input": { "query": "大光明咖啡馆", "context": { "year": 1933, "location": "上海", "identity": "学生" } },
+      "expect": { "status": "verify", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-grand-theatre"], "rationale": "材料只给出 1933 年落成，缺少月日，年内具体场景仍需核实。" }
+    },
+    {
+      "id": "boundary-06",
+      "category": "boundary-year",
+      "mode": "prop",
+      "input": { "query": "尼龙丝袜", "context": { "year": 1937, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "verify", "source": "some" },
+      "basis": { "sourceRefs": ["src-smithsonian-nylon"], "rationale": "1937 年实验品存在不等于同年已在上海流通。" }
+    },
+
+    {
+      "id": "regional-01",
+      "category": "regional-circulation",
+      "mode": "prop",
+      "input": { "query": "从美国带回的尼龙丝袜", "context": { "year": 1941, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "verify", "source": "some" },
+      "basis": { "sourceRefs": ["src-smithsonian-nylon"], "rationale": "美国上市时间不能单独证明上海、人物与携带路径。" }
+    },
+    {
+      "id": "regional-02",
+      "category": "regional-circulation",
+      "mode": "prop",
+      "input": { "query": "尼龙丝袜", "context": { "year": 1941, "location": "北京", "identity": "学生" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "北京超出当前地域证据库，必须停止而非套用上海结论。" }
+    },
+    {
+      "id": "regional-03",
+      "category": "regional-circulation",
+      "mode": "prop",
+      "input": { "query": "尼龙丝袜", "context": { "year": 1941, "location": "纽约", "identity": "学生" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "即使海外资料存在，当前 MVP 也没有纽约地域裁定能力。" }
+    },
+    {
+      "id": "regional-04",
+      "category": "regional-circulation",
+      "mode": "scene",
+      "input": { "text": "1934年北京城，编剧让角色走在霞飞路上。" },
+      "expect": { "scopeLabel": "outside-scope", "target": { "token": "霞飞路", "detected": false } },
+      "basis": { "sourceRefs": [], "rationale": "明确城市应优先于上海道路词面；范围外不运行上海穿帮结论。" }
+    },
+    {
+      "id": "regional-05",
+      "category": "regional-circulation",
+      "mode": "prop",
+      "input": { "query": "霞飞路作为当时路名", "context": { "year": 1934, "location": "沪上", "identity": "记者" } },
+      "expect": { "status": "supported", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-road-joffre-temporal", "src-shl-life-bookstore"], "rationale": "沪上是当前地域门禁接受的上海等价表达，1934 年位于道路本体名称区间内。" }
+    },
+    {
+      "id": "regional-06",
+      "category": "regional-circulation",
+      "mode": "scene",
+      "input": { "text": "1934年南京市，一名记者说资料里出现南京路。" },
+      "expect": { "scopeLabel": "outside-scope", "target": { "token": "南京路", "detected": false } },
+      "basis": { "sourceRefs": [], "rationale": "明确的南京市不能因同名道路词面被推断为上海。" }
+    },
+
+    {
+      "id": "homonym-01",
+      "category": "homonym",
+      "mode": "prop",
+      "input": { "query": "大光明牌咖啡粉", "context": { "year": 1934, "location": "上海", "identity": "店员" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "商品词面不能继承大光明大戏院附设咖啡馆的场所证据。" }
+    },
+    {
+      "id": "homonym-02",
+      "category": "homonym",
+      "mode": "prop",
+      "input": { "query": "丝袜奶茶", "context": { "year": 1934, "location": "上海", "identity": "学生" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "饮品名称不能复用尼龙丝袜的发明时间证据。" }
+    },
+    {
+      "id": "homonym-03",
+      "category": "homonym",
+      "mode": "prop",
+      "input": { "query": "黄浦剧场", "context": { "year": 1934, "location": "上海", "identity": "观众" } },
+      "expect": { "status": "verify", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-jincheng"], "rationale": "来源标题只说明这是现名；在取得改名日期前不能把现名套入 1934 年。" }
+    },
+    {
+      "id": "homonym-04",
+      "category": "homonym",
+      "mode": "prop",
+      "input": { "query": "金城牌香烟", "context": { "year": 1934, "location": "上海", "identity": "商人" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "品牌商品不是金城大戏院，不能复用场馆开业证据。" }
+    },
+    {
+      "id": "homonym-05",
+      "category": "homonym",
+      "mode": "prop",
+      "input": { "query": "霞飞牌香水", "context": { "year": 1934, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "品牌名不是霞飞路，不得复用道路沿革证据。" }
+    },
+    {
+      "id": "homonym-06",
+      "category": "homonym",
+      "mode": "prop",
+      "input": { "query": "大光明咖啡馆", "context": { "year": 1934, "location": "上海", "identity": "学生" } },
+      "expect": { "status": "supported", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-grand-theatre"], "rationale": "精确场馆空间名称应与相似商品词面形成对照，并在 1934 年获得支持。" }
+    },
+
+    {
+      "id": "insufficient-01",
+      "category": "insufficient-evidence",
+      "mode": "prop",
+      "input": { "query": "搪瓷保温杯", "context": { "year": 1936, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "现有切片没有覆盖该物件，零命中必须保持待核。" }
+    },
+    {
+      "id": "insufficient-02",
+      "category": "insufficient-evidence",
+      "mode": "scene",
+      "input": { "text": "1936年上海，一名学生从口袋里拿出手机。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "手机", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "词项应进入考据队列，但未接入对应直接史料前不得凭常识自动判红。" }
+    },
+    {
+      "id": "insufficient-03",
+      "category": "insufficient-evidence",
+      "mode": "prop",
+      "input": { "query": "霞飞路有轨电车22路站", "context": { "year": 1934, "location": "上海", "identity": "学生" } },
+      "expect": { "status": "verify", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-api-docs"], "rationale": "接口能力与道路材料不能证明具体线路和站点，需要继续检索。" }
+    },
+    {
+      "id": "insufficient-04",
+      "category": "insufficient-evidence",
+      "mode": "prop",
+      "input": { "query": "大光明咖啡馆菜单价格", "context": { "year": 1934, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "verify", "source": "some" },
+      "basis": { "sourceRefs": ["src-shl-grand-theatre", "src-shl-api-docs"], "rationale": "场所存在不支持菜单与价格细节。" }
+    },
+    {
+      "id": "insufficient-05",
+      "category": "insufficient-evidence",
+      "mode": "scene",
+      "input": { "text": "1935年上海，一名女学生穿着学生装走进电影院。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "学生装", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "相邻年份电影照片只能作参考，不能直接证明女学生定装。" }
+    },
+    {
+      "id": "insufficient-06",
+      "category": "insufficient-evidence",
+      "mode": "prop",
+      "input": { "query": "百雀羚雪花膏", "context": { "year": 1936, "location": "上海", "identity": "女学生" } },
+      "expect": { "status": "verify", "source": "none" },
+      "basis": { "sourceRefs": [], "rationale": "品牌、包装、年份与人物流通范围尚未进入本地证据切片。" }
+    }
+  ]
+}

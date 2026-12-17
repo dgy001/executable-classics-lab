@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noUncheckedIndexedAccess": true
+  },
+  "include": ["server", "scripts/validate-retrieval.ts", "scripts/validate-workspace.ts", "scripts/validate-brief.ts", "vite.config.ts", "src/research.ts", "src/types.ts", "src/workspace.ts", "src/adjudication.ts", "src/brief.ts"]
+}

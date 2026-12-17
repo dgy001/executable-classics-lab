@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "造境历史创作 QA 压力基准集",
+  "method": "20 个期望由项目侧在查看本轮引擎实现前预先写定，专门覆盖长篇跨句、包装变体、方言对白、职业细分与复杂指代。未知对象只要求被发现并保持橙色零来源，不把常识当作直接史料。",
+  "categories": {
+    "long-context": "长篇动作与对白中的远距离制作对象",
+    "packaging-variant": "品牌、容器、材质和包装组合词",
+    "dialect-dialogue": "沪语词面包裹的动作对象与非对象抑制",
+    "occupational-detail": "职业行为中的专业物件细分",
+    "cross-sentence-coreference": "跨句别名、指代和属性合并"
+  },
+  "cases": [
+    {
+      "id": "stress-long-01",
+      "category": "long-context",
+      "mode": "scene",
+      "input": { "text": "1936年冬，上海南京路。\n记者先在电影院门口等了半小时，又和售票员核对了当天场次。\n人群散去后，她才打开肩上的皮包，从夹层里取出一部柯达折叠相机。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "柯达折叠相机", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "远离首行时空信息的具体摄影器材仍应成为独立考据点，现有切片没有其直接来源。" }
+    },
+    {
+      "id": "stress-long-02",
+      "category": "long-context",
+      "mode": "scene",
+      "input": { "text": "1944年春，上海。\n编辑部连续开了三次会，记者又改完两版稿件。\n临出门前，他在寄件信封的地址栏郑重写下：霞飞路。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "霞飞路", "detected": true, "status": "anachronism", "source": "some" } },
+      "basis": { "sourceRefs": ["src-shl-road-joffre-temporal", "src-shl-road-taishan-temporal"], "rationale": "长文本不能削弱正式地址称谓的时间规则，1944 年书面地址已晚于道路本体名称终止日。" }
+    },
+    {
+      "id": "stress-long-03",
+      "category": "long-context",
+      "mode": "scene",
+      "input": { "text": "1934年冬，上海一所女校放学。\n学生们先在门厅交换笔记，又讨论周末电影。\n走到街口时，其中一人掀起大衣下摆，露出一双尼龙丝袜。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "尼龙丝袜", "detected": true, "status": "anachronism", "source": "some" } },
+      "basis": { "sourceRefs": ["src-smithsonian-nylon"], "rationale": "多段文本中的已校核高风险物件仍应命中直接时间证据，不能只扫描开头几行。" }
+    },
+    {
+      "id": "stress-long-04",
+      "category": "long-context",
+      "mode": "scene",
+      "input": { "text": "1938年秋，上海一家咖啡馆。\n侍者送来咖啡后先收走菜单，又替客人拉好窗帘。\n谈话结束，他把桌边的一把银制方糖夹收进抽屉。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "银制方糖夹", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "长篇末尾的材质化餐饮道具应进入查询队列，现有来源不能证明其年份与场所流通。" }
+    },
+
+    {
+      "id": "stress-package-01",
+      "category": "packaging-variant",
+      "mode": "scene",
+      "input": { "text": "1936年上海，杂货店员从柜台下拿出一只可口可乐六瓶装纸盒。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "可口可乐六瓶装纸盒", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "品牌、数量、容器与包装形态应作为一个完整对象保留，不能只剩宽泛品牌词。" }
+    },
+    {
+      "id": "stress-package-02",
+      "category": "packaging-variant",
+      "mode": "scene",
+      "input": { "text": "1937年上海，女学生把百雀羚雪花膏铁盒塞进书包。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "百雀羚雪花膏铁盒", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "品牌、商品与容器组合关系会直接影响美术制作，必须保留为完整包装考据对象。" }
+    },
+    {
+      "id": "stress-package-03",
+      "category": "packaging-variant",
+      "mode": "scene",
+      "input": { "text": "1934年上海，商人拆开一包金城牌香烟纸包。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "金城牌香烟纸包", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "包装对象不能因含有金城词面而继承金城大戏院的开业证据。" }
+    },
+    {
+      "id": "stress-package-04",
+      "category": "packaging-variant",
+      "mode": "scene",
+      "input": { "text": "1935年上海，女店员把霞飞牌香水玻璃瓶摆进橱窗。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "霞飞牌香水玻璃瓶", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "品牌包装不是道路实体，完整对象应被发现但不得复用霞飞路沿革来源。" }
+    },
+
+    {
+      "id": "stress-dialect-01",
+      "category": "dialect-dialogue",
+      "mode": "scene",
+      "input": { "text": "1936年上海弄堂。阿婆说：‘伊从书包里拿出搪瓷茶缸，侬看牢点。’" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "搪瓷茶缸", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "沪语代词和提醒语不应遮蔽明确动作后的制作物件，未知茶缸保持待核。" }
+    },
+    {
+      "id": "stress-dialect-02",
+      "category": "dialect-dialogue",
+      "mode": "scene",
+      "input": { "text": "1937年上海电影院门口。朋友催道：‘侬把电影票根收好，勿要落脱。’" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "电影票根", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "方言否定和结果补语不应阻断票证类道具发现，当前切片没有票根样式证据。" }
+    },
+    {
+      "id": "stress-dialect-03",
+      "category": "dialect-dialogue",
+      "mode": "scene",
+      "input": { "text": "1939年上海。账房先生说：‘阿拉把铜钱夹放辣抽屉里向，明朝再算。’" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "铜钱夹", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "方言处所结构中的明确财务道具仍应被提取，不能要求普通话句法才工作。" }
+    },
+    {
+      "id": "stress-dialect-04",
+      "category": "dialect-dialogue",
+      "mode": "scene",
+      "input": { "text": "1936年上海。听到敲门声，她心里咯噔一下，嘴上只说：‘晓得了。’" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "心里", "detected": false } },
+      "basis": { "sourceRefs": [], "rationale": "抽象心理与语气词不是服化道对象，压力集必须同时验证非目标抑制。" }
+    },
+
+    {
+      "id": "stress-job-01",
+      "category": "occupational-detail",
+      "mode": "scene",
+      "input": { "text": "1935年上海诊所，医生从白大褂口袋里掏出听诊器。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "听诊器", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "职业动作中的专业器械直接影响道具配置，应形成独立考据任务。" }
+    },
+    {
+      "id": "stress-job-02",
+      "category": "occupational-detail",
+      "mode": "scene",
+      "input": { "text": "1938年上海电报局，报务员连续敲击莫尔斯电键。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "莫尔斯电键", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "职业、机构与专用设备的组合需要专项检索，现有切片没有具体型号证据。" }
+    },
+    {
+      "id": "stress-job-03",
+      "category": "occupational-detail",
+      "mode": "scene",
+      "input": { "text": "1941年上海报馆，摄影记者给相机换上一只闪光灯泡。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "闪光灯泡", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "摄影岗位中的耗材细节比宽泛相机更接近真实制作决策，应被单独发现。" }
+    },
+    {
+      "id": "stress-job-04",
+      "category": "occupational-detail",
+      "mode": "scene",
+      "input": { "text": "1946年上海工地，测绘员把测绘罗盘固定在木架上。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "测绘罗盘", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "职业细分物件应进入制作清单，当前证据不足时保持橙色而不是漏掉。" }
+    },
+
+    {
+      "id": "stress-coref-01",
+      "category": "cross-sentence-coreference",
+      "mode": "scene",
+      "input": { "text": "1937年上海宿舍。她把一只铁盒放在梳妆台上。里面装的是雪花膏，盒盖印着百雀羚。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "百雀羚雪花膏铁盒", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "同一物件的品牌、内容物与容器分散在三句中，系统应合并为可执行的包装考据对象。" }
+    },
+    {
+      "id": "stress-coref-02",
+      "category": "cross-sentence-coreference",
+      "mode": "scene",
+      "input": { "text": "1936年上海咖啡馆。桌上摆着一只铁皮托盘。侍者端起它，托盘中央印着可口可乐。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "可口可乐铁皮托盘", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "品牌在后句通过代词回指托盘，必须保留材质和对象关系，不能只抽品牌。" }
+    },
+    {
+      "id": "stress-coref-03",
+      "category": "cross-sentence-coreference",
+      "mode": "scene",
+      "input": { "text": "1941年上海。她从皮箱里拿出一双丝袜。朋友问起材质，她说这是从美国带回的尼龙货。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "尼龙丝袜", "detected": true, "status": "verify", "source": "some" } },
+      "basis": { "sourceRefs": ["src-smithsonian-nylon"], "rationale": "后句材质说明回指前句丝袜，应组合成尼龙丝袜；海外上市证据仍不足以证明上海人物流通。" }
+    },
+    {
+      "id": "stress-coref-04",
+      "category": "cross-sentence-coreference",
+      "mode": "scene",
+      "input": { "text": "1939年上海照相馆。学徒递来一个纸盒。师傅拆开它，里面是柯达胶卷。" },
+      "expect": { "scopeLabel": "within-scope", "target": { "token": "柯达胶卷纸盒", "detected": true, "status": "verify", "source": "none" } },
+      "basis": { "sourceRefs": [], "rationale": "容器在前句、品牌内容物在后句，合并后的包装对象才足以指导美术和道具检索。" }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "zaojing-historical-research-workbench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "serve": "node --env-file-if-exists=.env --experimental-strip-types server/index.ts",
+    "preview": "vite preview",
+    "check:data": "node scripts/validate-evidence.mjs",
+    "check:engine": "node --experimental-strip-types scripts/validate-engine.ts",
+    "check:benchmark": "node --experimental-strip-types scripts/validate-benchmark.ts",
+    "check:stress-benchmark": "node --experimental-strip-types scripts/validate-stress-benchmark.ts",
+    "check:script-import": "node --experimental-strip-types scripts/validate-script-import.ts",
+    "check:semantic": "node --experimental-strip-types scripts/validate-semantic-extraction.ts",
+    "check:semantic-benchmark": "node --experimental-strip-types scripts/validate-semantic-benchmark.ts",
+    "check:handoff": "node --experimental-strip-types scripts/validate-production-handoff.ts",
+    "check:policy": "node --experimental-strip-types scripts/validate-execution-policy.ts",
+    "check:history": "node --experimental-strip-types scripts/validate-revision-history.ts",
+    "check:rights": "node --experimental-strip-types scripts/validate-source-rights.ts",
+    "eval:semantic-live": "node --env-file-if-exists=.env --experimental-strip-types scripts/run-semantic-live-eval.ts",
+    "check:retrieval": "node --experimental-strip-types scripts/validate-retrieval.ts",
+    "check:adjudication": "node --experimental-strip-types scripts/validate-adjudication.ts",
+    "check:workspace": "node --experimental-strip-types scripts/validate-workspace.ts",
+    "check:brief": "node --experimental-strip-types scripts/validate-brief.ts",
+    "check:interface": "node --experimental-strip-types scripts/validate-unified-interface.ts",
+    "check:pipeline": "node --experimental-strip-types scripts/validate-evidence-pipeline.ts",
+    "check:expansion": "node --experimental-strip-types scripts/validate-research-expansion.ts",
+    "check:server": "tsc --project tsconfig.server.json",
+    "check": "node scripts/validate-evidence.mjs && node --experimental-strip-types scripts/validate-engine.ts && node --experimental-strip-types scripts/validate-benchmark.ts && node --experimental-strip-types scripts/validate-stress-benchmark.ts && node --experimental-strip-types scripts/validate-script-import.ts && node --experimental-strip-types scripts/validate-semantic-extraction.ts && node --experimental-strip-types scripts/validate-semantic-benchmark.ts && node --experimental-strip-types scripts/validate-production-handoff.ts && node --experimental-strip-types scripts/validate-execution-policy.ts && node --experimental-strip-types scripts/validate-revision-history.ts && node --experimental-strip-types scripts/validate-source-rights.ts && node --experimental-strip-types scripts/validate-retrieval.ts && node --experimental-strip-types scripts/validate-adjudication.ts && node --experimental-strip-types scripts/validate-workspace.ts && node --experimental-strip-types scripts/validate-brief.ts && node --experimental-strip-types scripts/validate-unified-interface.ts && node --experimental-strip-types scripts/validate-evidence-pipeline.ts && node --experimental-strip-types scripts/validate-research-expansion.ts && tsc --project tsconfig.server.json && tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}
