@@ -1,0 +1,24 @@
+{
+  "name": "night-1935",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check:data": "node scripts/validate-evidence.mjs",
+    "check": "npm run check:data && npm run build",
+    "render:film": "node scripts/render-film.mjs"
+  },
+  "dependencies": {
+    "hls.js": "^1.6.13",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "sharp": "^0.35.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}

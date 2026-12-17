@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-07-28T20:45:00+08:00",
+  "title": "上海剧场余响",
+  "subtitle": "897条后世戏单的数据边界",
+  "sourceRef": "src-playbill-scan",
+  "scan": {
+    "listedRecords": 897,
+    "detailRequestsSucceeded": 897,
+    "detailRequestsFailed": 0,
+    "coverage": {
+      "time": {
+        "present": 849,
+        "missing": 48,
+        "rate": 0.9464882943
+      },
+      "venue": {
+        "present": 579,
+        "missing": 318,
+        "rate": 0.6454849498
+      },
+      "address": {
+        "present": 277,
+        "missing": 620,
+        "rate": 0.3088071349
+      },
+      "ticketMentionInNote": {
+        "present": 200,
+        "missingOrNotMentioned": 697,
+        "rate": 0.2229654404,
+        "caveat": "只表示备注文字提及票价或票务信息，不代表存在结构化票价字段，更不代表1935年目标事件的票价。"
+      }
+    }
+  },
+  "chronology": {
+    "targetHistoricalWindow": {
+      "from": 1930,
+      "to": 1949,
+      "count": 0
+    },
+    "outsideTargetOrUndated": 897,
+    "detailedPeriodDistribution": {
+      "status": "not-computed",
+      "items": [],
+      "reason": "当前可信缓存仅保留总量、字段覆盖率和目标年代零命中结论；不依据“主要集中于某年代”的观察推测精确桶值。"
+    }
+  },
+  "genreDistribution": {
+    "status": "not-computed",
+    "items": [],
+    "reason": "尚未在可复核的缓存上完成剧种归一化；不从标题或演出名猜测剧种。"
+  },
+  "venueDistribution": {
+    "status": "not-computed",
+    "items": [],
+    "knownFieldCoverage": {
+      "present": 579,
+      "missing": 318
+    },
+    "reason": "尚未在可复核的缓存上完成场馆异名合并；不把同名场馆自动视为同一实体。"
+  },
+  "historicVenueAssociation": {
+    "targetTheaterUri": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp",
+    "targetHistoricName": "金城大戏院",
+    "targetPresentName": "黄浦剧场",
+    "status": "not-computed",
+    "confidenceCounts": {
+      "verified": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "notComputed": 897
+    },
+    "matchingRules": [
+      {
+        "level": "verified",
+        "rule": "戏单场馆URI与目标剧场URI完全一致。"
+      },
+      {
+        "level": "high",
+        "rule": "规范化名称与地址同时一致，并由机构或建筑实体交叉验证。"
+      },
+      {
+        "level": "medium",
+        "rule": "规范化名称一致，但地址或URI缺失。"
+      },
+      {
+        "level": "low",
+        "rule": "仅文本近似或关联场馆推导，不作为公开史实。"
+      }
+    ],
+    "reason": "本项目不需要用这些戏单证明1935年首映；在重新取得全量详情缓存前，不执行名称相似度猜测。"
+  },
+  "publicStatements": [
+    {
+      "id": "echo-statement-total",
+      "text": "上海图书馆戏单接口共核验897条记录。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-playbill-scan"
+      ]
+    },
+    {
+      "id": "echo-statement-zero",
+      "text": "1930—1949年记录为0。",
+      "evidenceLevel": "derived",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-playbill-scan"
+      ]
+    },
+    {
+      "id": "echo-statement-role",
+      "text": "这些戏单只作后世剧场余响，不作1935年史实证据。",
+      "evidenceLevel": "derived",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-playbill-scan"
+      ]
+    }
+  ],
+  "displayPolicy": {
+    "headline": "897条 · 未用于本夜复原",
+    "headlineMeaning": "全量核验897条后世戏单；因目标年代没有命中，全部降为研究方法附录",
+    "showUnknownAs": "尚未复算",
+    "forbiddenCopy": [
+      "897张1935年戏单",
+      "从897张戏单还原首映夜",
+      "戏单记录了1935年5月24日票价"
+    ],
+    "requiredCaveat": "897条戏单全部晚于目标年代或未能归入目标年代；它们只在结尾作为后世余响。"
+  }
+}

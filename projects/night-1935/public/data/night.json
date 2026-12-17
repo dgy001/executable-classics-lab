@@ -1,0 +1,929 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-07-28T20:45:00+08:00",
+  "project": {
+    "id": "night-1935",
+    "title": "1935·从银幕响起",
+    "subtitle": "1935年5月24日，一座戏院、一部电影、一首歌的城市记忆",
+    "primaryTrack": "让红色记忆焕发时代光芒",
+    "secondaryDirections": [
+      "海派电影",
+      "时空叙事",
+      "AIGC微电影"
+    ],
+    "evidenceLegend": {
+      "raw": "原始史料",
+      "derived": "关联推导",
+      "aigc": "AIGC情境重构"
+    }
+  },
+  "event": {
+    "date": "1935-05-24",
+    "timezone": "Asia/Shanghai",
+    "historicVenueName": "金城大戏院",
+    "presentVenueName": "黄浦剧场",
+    "address": "北京东路780号",
+    "coordinates": {
+      "latitude": 31.244332,
+      "longitude": 121.482049
+    },
+    "theaterUri": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp",
+    "architectureUri": "http://data.library.sh.cn/entity/architecture/7j13yn6seakvfsgu",
+    "movieUri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+    "musicUri": "http://data.library.sh.cn/dy/resource/music/iq6b3tuy85q25gip"
+  },
+  "editorialBoundaries": [
+    "897条戏单不作1935年史实证据，只在页尾作为研究方法附录。",
+    "目标事件票价显示“官方数据未见记录”，不补写数字。",
+    "无名观众是明确标注的虚构视角人物，不对应任何真实观众。",
+    "不虚构历史人物对白；AIGC画面始终带重构标识。",
+    "精确放映时刻未见官方记录，五幕时间标签是叙事顺序而非史实钟点。"
+  ],
+  "sources": [
+    {
+      "id": "src-theater-huangpu",
+      "dataset": "上海年华·影戏院",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/architecture/architectureDetail",
+      "uri": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp",
+      "fields": [
+        "foaf:name",
+        "shl:description",
+        "shl:architecture",
+        "shl:image",
+        "shl:event/prov:startedAtTime",
+        "shl:event/shl:description",
+        "shl:event/shl:image"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "theaterUri": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp"
+      },
+      "notes": "实体页和详情接口共同核验；1935.5.24 事件节点含首映、歌曲传播与海报关系。"
+    },
+    {
+      "id": "src-architecture-huangpu",
+      "dataset": "上海年华·影戏院建筑",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/architecture/architectureDetail",
+      "uri": "http://data.library.sh.cn/entity/architecture/7j13yn6seakvfsgu",
+      "fields": [
+        "foaf:name",
+        "shl:address",
+        "shl:houseNumber",
+        "geo:long",
+        "geo:lat"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "architectureUri": "http://data.library.sh.cn/entity/architecture/7j13yn6seakvfsgu"
+      },
+      "notes": "剧场实体通过 shl:architecture 显式关联至该建筑实体。"
+    },
+    {
+      "id": "src-movie-fengyun",
+      "dataset": "上海年华·电影",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/movie/movieDetail",
+      "uri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "fields": [
+        "foaf:name",
+        "dc:title",
+        "dc:date",
+        "dc:type",
+        "dc:contributor",
+        "shl:video"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "movieUri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie"
+      },
+      "notes": "记录年份、媒介/类型、主创及4条影片片段关系。"
+    },
+    {
+      "id": "src-music-yiyongjun",
+      "dataset": "上海年华·电影音乐",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/music/getMusicList",
+      "uri": "http://data.library.sh.cn/dy/resource/music/iq6b3tuy85q25gip",
+      "fields": [
+        "foaf:name",
+        "dc:title",
+        "shl:audio"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "musicUri": "http://data.library.sh.cn/dy/resource/music/iq6b3tuy85q25gip"
+      },
+      "notes": "歌曲记录显式关联音频资源 6q34hfow6ddeokg2。"
+    },
+    {
+      "id": "src-music-tieti",
+      "dataset": "上海年华·电影音乐",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/music/getMusicList",
+      "uri": "http://data.library.sh.cn/dy/resource/music/sgraidabuw2i8qvy",
+      "fields": [
+        "foaf:name",
+        "dc:title",
+        "shl:audio"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "musicUri": "http://data.library.sh.cn/dy/resource/music/sgraidabuw2i8qvy"
+      },
+      "notes": "《风云儿女》关联声音素材之一；前端不得把它写成首映事件主结论。"
+    },
+    {
+      "id": "src-photo-fengyun",
+      "dataset": "上海年华·电影照片",
+      "provider": "上海图书馆",
+      "interface": "rest-api",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/photo/getPhotoList",
+      "uri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "fields": [
+        "date",
+        "description",
+        "person",
+        "image"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "movieUri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+        "usedPhotos": 4
+      },
+      "notes": "项目使用4张返回照片；各自日期与人物以接口返回为准。"
+    },
+    {
+      "id": "src-playbill-scan",
+      "dataset": "戏单",
+      "provider": "上海图书馆",
+      "interface": "rest-api",
+      "endpoint": "https://data1.library.sh.cn/webapi/xd/list",
+      "uri": "urn:shlib:xd:full-scan:2026-07-27",
+      "fields": [
+        "list.total",
+        "detail.time",
+        "detail.venue",
+        "detail.address",
+        "detail.note"
+      ],
+      "accessedAt": "2026-07-27T23:30:00+08:00",
+      "recordSelector": {
+        "listedRecords": 897,
+        "detailEndpoint": "https://data1.library.sh.cn/webapi/xd/detail"
+      },
+      "notes": "897条逐条详情核验成功；1920—1949年代命中为0。该数据只作后世剧场余响，不作1935年史实证据。"
+    },
+    {
+      "id": "src-creative-protocol",
+      "dataset": "《1935·从银幕响起》创作标注协议",
+      "provider": "项目组",
+      "interface": "local-research",
+      "uri": "urn:night-1935:creative-protocol:v1",
+      "fields": [
+        "fictionalObserver",
+        "aigcDisclosure",
+        "noInventedDialogue",
+        "noInventedTicketPrice"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "version": "1.0.0"
+      },
+      "notes": "用于约束叙事边界，不作为历史事实来源。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-premiere-event",
+      "text": "1935年5月24日，《风云儿女》在金城大戏院首映。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-theater-huangpu",
+          "fields": [
+            "shl:event/prov:startedAtTime",
+            "shl:event/shl:description"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-theater-identity",
+      "text": "首映地金城大戏院即今天的黄浦剧场；剧场在1957年底正式改用现名。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-theater-huangpu",
+          "fields": [
+            "foaf:name",
+            "shl:description",
+            "shl:event/prov:startedAtTime",
+            "shl:event/shl:description"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-theater-address",
+      "text": "黄浦剧场位于上海市北京东路780号。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-architecture-huangpu"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-architecture-huangpu",
+          "fields": [
+            "shl:address",
+            "shl:houseNumber"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-theater-location",
+      "text": "上海图书馆建筑实体给出的黄浦剧场坐标为北纬31.244332、东经121.482049。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-architecture-huangpu"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-architecture-huangpu",
+          "fields": [
+            "geo:lat",
+            "geo:long"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-movie-record",
+      "text": "上海图书馆电影记录将《风云儿女》标为1935年作品，媒介为“有声；黑白”，类型为“艺术片”。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-movie-fengyun",
+          "fields": [
+            "dc:date",
+            "dc:type"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-movie-contributors",
+      "text": "馆藏电影记录列出夏衍、田汉为编剧，许幸之为导演，王人美、袁牧之为演员。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-movie-fengyun",
+          "fields": [
+            "dc:contributor"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-song-spread",
+      "text": "黄浦剧场事件记录称，片中主题歌《义勇军进行曲》由这次首映唱响并传播。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-music-yiyongjun"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-theater-huangpu",
+          "fields": [
+            "shl:event/shl:description"
+          ]
+        },
+        {
+          "sourceRef": "src-music-yiyongjun",
+          "fields": [
+            "dc:title",
+            "shl:audio"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-archive-media",
+      "text": "本项目从官方电影关系中选用4段影片片段、2条音乐记录和4张电影照片。",
+      "evidenceLevel": "raw",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun",
+        "src-music-yiyongjun",
+        "src-music-tieti",
+        "src-photo-fengyun"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-movie-fengyun",
+          "fields": [
+            "shl:video"
+          ]
+        },
+        {
+          "sourceRef": "src-photo-fengyun",
+          "fields": [
+            "image"
+          ]
+        }
+      ],
+      "displayLabel": "原始史料"
+    },
+    {
+      "id": "claim-ticket-unknown",
+      "text": "本项目已核验的官方目标事件、电影与建筑记录中，票价：官方数据未见记录。",
+      "evidenceLevel": "derived",
+      "confidence": "high",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-architecture-huangpu",
+        "src-movie-fengyun"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-theater-huangpu",
+          "fields": [
+            "reviewed record fields"
+          ]
+        },
+        {
+          "sourceRef": "src-movie-fengyun",
+          "fields": [
+            "reviewed record fields"
+          ]
+        }
+      ],
+      "caveat": "这是对本项目截至访问日所核验官方记录的缺失说明，不等于历史上没有票价。",
+      "displayLabel": "关联推导"
+    },
+    {
+      "id": "claim-playbill-not-1935",
+      "text": "897条戏单全量核验中，1930—1949年记录为0，因此它们不承担1935年首映夜的史实证明。",
+      "evidenceLevel": "derived",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-playbill-scan"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-playbill-scan",
+          "fields": [
+            "list.total",
+            "detail.time"
+          ]
+        }
+      ],
+      "displayLabel": "关联推导"
+    },
+    {
+      "id": "claim-playbill-echo",
+      "text": "897条后世戏单仅在页尾作为研究方法附录出现，不承担首映夜的视觉高潮。",
+      "evidenceLevel": "derived",
+      "confidence": "high",
+      "sourceRefs": [
+        "src-playbill-scan",
+        "src-creative-protocol"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-playbill-scan",
+          "fields": [
+            "list.total"
+          ]
+        }
+      ],
+      "caveat": "“余响”是项目的编辑性组织方式，并非原数据字段。",
+      "displayLabel": "关联推导"
+    },
+    {
+      "id": "claim-fictional-observer",
+      "text": "微电影与网站中的无名观众是虚构视角人物，用于串联史料，不对应任何已知真实观众。",
+      "evidenceLevel": "aigc",
+      "confidence": "not-applicable",
+      "sourceRefs": [
+        "src-creative-protocol"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-creative-protocol",
+          "fields": [
+            "fictionalObserver",
+            "aigcDisclosure"
+          ]
+        }
+      ],
+      "caveat": "该人物的所见所感属于创作，不可引用为史实。",
+      "displayLabel": "AIGC情境重构"
+    },
+    {
+      "id": "claim-time-labels-editorial",
+      "text": "五幕中的具体时段仅用于呈现“入夜—抵达—开场—歌声—灯亮”的叙事顺序，不宣称是1935年5月24日的精确放映时刻。",
+      "evidenceLevel": "aigc",
+      "confidence": "not-applicable",
+      "sourceRefs": [
+        "src-creative-protocol",
+        "src-theater-huangpu"
+      ],
+      "public": true,
+      "fieldEvidence": [
+        {
+          "sourceRef": "src-creative-protocol",
+          "fields": [
+            "aigcDisclosure"
+          ]
+        }
+      ],
+      "caveat": "官方事件记录给出日期，未给出精确放映时刻。",
+      "displayLabel": "AIGC情境重构"
+    }
+  ],
+  "media": [
+    {
+      "id": "asset-premiere-poster",
+      "kind": "image",
+      "title": "《风云儿女》首映事件海报",
+      "url": "https://img.library.sh.cn/whzk/img/31ls7llk6c86jepj.jpg",
+      "sourceRefs": [
+        "src-theater-huangpu"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "上海图书馆黄浦剧场事件节点关联图像"
+    },
+    {
+      "id": "asset-theater-building",
+      "kind": "image",
+      "title": "黄浦剧场建筑影像",
+      "url": "https://img.library.sh.cn/shmemory/architecture/img/6wbbki2xckrrtio5.jpg",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-architecture-huangpu"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "今天仍可辨认的黄浦剧场建筑"
+    },
+    {
+      "id": "asset-photo-yuan-tan",
+      "kind": "image",
+      "title": "《风云儿女》电影照片：袁牧之、谈瑛",
+      "url": "https://img.library.sh.cn/dy/img/ge1632lmlcc4e713.jpg",
+      "sourceRefs": [
+        "src-photo-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "接口日期：1935-06-15"
+    },
+    {
+      "id": "asset-photo-lu-wang",
+      "kind": "image",
+      "title": "《风云儿女》电影照片：陆露明、王人美",
+      "url": "https://img.library.sh.cn/dy/img/l4sscvasf28lzuoq.jpg",
+      "sourceRefs": [
+        "src-photo-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "接口日期：1935-03-15"
+    },
+    {
+      "id": "asset-photo-wang",
+      "kind": "image",
+      "title": "《风云儿女》电影照片：王人美",
+      "url": "https://img.library.sh.cn/dy/img/clbehb6d4l7rfavl.jpg",
+      "sourceRefs": [
+        "src-photo-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "接口日期：1935-06-01"
+    },
+    {
+      "id": "asset-photo-yuan-wang",
+      "kind": "image",
+      "title": "《风云儿女》电影照片：袁牧之、王人美",
+      "url": "https://img.library.sh.cn/dy/img/2onsbxurswrejtd2.jpg",
+      "sourceRefs": [
+        "src-photo-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "接口日期：1935-06-15"
+    },
+    {
+      "id": "asset-clip-afeng",
+      "kind": "video",
+      "title": "王人美在《风云儿女》中饰阿凤",
+      "url": "https://img.library.sh.cn/dy/video/mv2ctivyawltih5l/movie.m3u8",
+      "fallbackUrl": "/media/archive/fengyun-afeng-excerpt.mp4",
+      "mimeType": "application/vnd.apple.mpegurl",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "person": "王人美",
+      "caption": "网站播放65秒比赛技术副本；官方HLS保留为来源标识"
+    },
+    {
+      "id": "asset-clip-xinbaihua",
+      "kind": "video",
+      "title": "袁牧之在《风云儿女》中饰辛白华",
+      "url": "https://img.library.sh.cn/dy/video/okqyp245tnummrlo/movie.m3u8",
+      "mimeType": "application/vnd.apple.mpegurl",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "person": "袁牧之"
+    },
+    {
+      "id": "asset-clip-shifuren",
+      "kind": "video",
+      "title": "谈瑛在《风云儿女》中饰史夫人",
+      "url": "https://img.library.sh.cn/dy/video/q57vzl3e186fdwun/movie.m3u8",
+      "mimeType": "application/vnd.apple.mpegurl",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "person": "谈瑛"
+    },
+    {
+      "id": "asset-clip-xujiazhen",
+      "kind": "video",
+      "title": "陆露明在《风云儿女》中饰徐家珍",
+      "url": "https://img.library.sh.cn/dy/video/q5odw4s2y7brt01k/movie.m3u8",
+      "mimeType": "application/vnd.apple.mpegurl",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "person": "陆露明"
+    },
+    {
+      "id": "asset-audio-yiyongjun",
+      "kind": "audio",
+      "title": "《义勇军进行曲》官方数据音频",
+      "url": "https://img.library.sh.cn/dy/audio/6q34hfow6ddeokg2/audio.m3u8",
+      "fallbackUrl": "/media/archive/yiyongjun-official.mp3",
+      "mimeType": "application/vnd.apple.mpegurl",
+      "sourceRefs": [
+        "src-music-yiyongjun"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "必须由用户主动播放；网站使用比赛技术副本，官方HLS保留为来源标识"
+    },
+    {
+      "id": "asset-audio-tieti",
+      "kind": "audio",
+      "title": "《铁蹄下的歌女》官方数据音频",
+      "url": "https://img.library.sh.cn/dy/audio/2pngblnhj8epof8k/audio.m3u8",
+      "mimeType": "application/vnd.apple.mpegurl",
+      "sourceRefs": [
+        "src-music-tieti"
+      ],
+      "rightsStatus": "official-competition-data",
+      "disclosure": "原始史料",
+      "availability": "available",
+      "caption": "作为电影声音材料补充，不替代首映事件主结论"
+    },
+    {
+      "id": "asset-aigc-street",
+      "kind": "aigc-image",
+      "title": "1935年上海入夜情境画面",
+      "url": "/media/aigc/1935-night-street.jpg",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-architecture-huangpu",
+        "src-creative-protocol"
+      ],
+      "rightsStatus": "project-created",
+      "disclosure": "AIGC情境重构",
+      "availability": "available",
+      "caption": "依据场馆建筑与地址作艺术化重构；不是1935年5月24日现场照片"
+    },
+    {
+      "id": "asset-playbill-echo",
+      "kind": "visualization",
+      "title": "897条后世戏单的数据边界附录",
+      "url": "/data/playbill-echo.json",
+      "sourceRefs": [
+        "src-playbill-scan"
+      ],
+      "rightsStatus": "project-created",
+      "disclosure": "关联推导",
+      "availability": "available",
+      "caption": "只作为页尾方法附录；1930—1949命中为0；分布未复算的维度明确标为not-computed"
+    }
+  ],
+  "relations": [
+    {
+      "id": "edge-jincheng-huangpu",
+      "from": "place:金城大戏院",
+      "to": "place:黄浦剧场",
+      "relation": "historicNameOf",
+      "matchingMethod": "explicit-linked-data",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu"
+      ],
+      "validDuring": {
+        "from": "1934",
+        "to": "1957"
+      },
+      "note": "1957年底正式更名为黄浦剧场。"
+    },
+    {
+      "id": "edge-theater-architecture",
+      "from": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp",
+      "to": "http://data.library.sh.cn/entity/architecture/7j13yn6seakvfsgu",
+      "relation": "hasArchitecture",
+      "matchingMethod": "explicit-linked-data",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-architecture-huangpu"
+      ]
+    },
+    {
+      "id": "edge-movie-premiered-at",
+      "from": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "to": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp",
+      "relation": "premieredAt",
+      "matchingMethod": "explicit-linked-data",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-movie-fengyun"
+      ],
+      "validDuring": {
+        "from": "1935-05-24",
+        "to": "1935-05-24"
+      }
+    },
+    {
+      "id": "edge-song-theme-of",
+      "from": "http://data.library.sh.cn/dy/resource/music/iq6b3tuy85q25gip",
+      "to": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "relation": "themeSongOf",
+      "matchingMethod": "official-field-match",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-theater-huangpu",
+        "src-music-yiyongjun",
+        "src-movie-fengyun"
+      ]
+    },
+    {
+      "id": "edge-xuxingzhi-director",
+      "from": "person:许幸之",
+      "to": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "relation": "directorOf",
+      "matchingMethod": "official-field-match",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ]
+    },
+    {
+      "id": "edge-xiayan-writer",
+      "from": "person:夏衍",
+      "to": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "relation": "writerOf",
+      "matchingMethod": "official-field-match",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ]
+    },
+    {
+      "id": "edge-tianhan-writer",
+      "from": "person:田汉",
+      "to": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "relation": "writerOf",
+      "matchingMethod": "official-field-match",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ]
+    },
+    {
+      "id": "edge-wangrenmei-actor",
+      "from": "http://data.library.sh.cn/entity/person/ifco1rew50xd4fxd",
+      "to": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "relation": "actorIn",
+      "matchingMethod": "explicit-linked-data",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ]
+    },
+    {
+      "id": "edge-yuanmuzhi-actor",
+      "from": "http://data.library.sh.cn/entity/person/3apy7z9e2fiqcofk",
+      "to": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "relation": "actorIn",
+      "matchingMethod": "explicit-linked-data",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-movie-fengyun"
+      ]
+    },
+    {
+      "id": "edge-fictional-observer-context",
+      "from": "fictional:无名观众",
+      "to": "event:1935-05-24-premiere",
+      "relation": "editorialViewpointFor",
+      "matchingMethod": "editorial-context",
+      "confidence": "verified",
+      "sourceRefs": [
+        "src-creative-protocol"
+      ],
+      "note": "这是创作关系，不是历史实体关系。"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-1",
+      "act": 1,
+      "title": "上海入夜",
+      "timeLabel": "第一幕 · 入夜",
+      "narrative": "日期被钉在1935年5月24日。一个明确标注为虚构的无名观众，沿北京东路走向金城大戏院。",
+      "mediaRefs": [
+        "asset-aigc-street"
+      ],
+      "interaction": {
+        "type": "enter-night",
+        "instructions": "通过滚轮、方向键或“入夜”按钮进入五幕叙事。",
+        "requiresUserGesture": true
+      },
+      "claimRefs": [
+        "claim-premiere-event",
+        "claim-theater-address",
+        "claim-fictional-observer",
+        "claim-time-labels-editorial"
+      ]
+    },
+    {
+      "id": "scene-2",
+      "act": 2,
+      "title": "抵达金城",
+      "timeLabel": "第二幕 · 抵达",
+      "narrative": "海报与建筑在同一块银幕上重叠：那时叫金城大戏院，今天叫黄浦剧场。票价一栏保持空白。",
+      "mediaRefs": [
+        "asset-premiere-poster",
+        "asset-theater-building"
+      ],
+      "interaction": {
+        "type": "parallax-arrival",
+        "instructions": "移动指针或键盘焦点，比较首映事件图像与今日建筑。",
+        "requiresUserGesture": false
+      },
+      "claimRefs": [
+        "claim-premiere-event",
+        "claim-theater-identity",
+        "claim-theater-address",
+        "claim-theater-location",
+        "claim-ticket-unknown"
+      ]
+    },
+    {
+      "id": "scene-3",
+      "act": 3,
+      "title": "《风云儿女》开场",
+      "timeLabel": "第三幕 · 开场",
+      "narrative": "馆藏电影记录、剧照与四段片段组成一台可查证的放映机：作品、主创与角色关系逐一显影。",
+      "mediaRefs": [
+        "asset-photo-lu-wang",
+        "asset-photo-yuan-wang",
+        "asset-clip-afeng",
+        "asset-clip-xinbaihua",
+        "asset-clip-shifuren",
+        "asset-clip-xujiazhen"
+      ],
+      "interaction": {
+        "type": "archive-projector",
+        "instructions": "用户主动选择片段；浏览器支持HLS时加载官方媒体，否则显示剧照和来源。",
+        "requiresUserGesture": true
+      },
+      "claimRefs": [
+        "claim-movie-record",
+        "claim-movie-contributors",
+        "claim-archive-media"
+      ]
+    },
+    {
+      "id": "scene-4",
+      "act": 4,
+      "title": "歌声响起",
+      "timeLabel": "第四幕 · 歌声",
+      "narrative": "用户按下播放后，声音才从银幕中出现。事件记录把《义勇军进行曲》与这次首映的传播明确相连。",
+      "mediaRefs": [
+        "asset-audio-yiyongjun",
+        "asset-audio-tieti",
+        "asset-photo-wang"
+      ],
+      "interaction": {
+        "type": "user-initiated-audio",
+        "instructions": "音频默认静音且不自动播放；用户主动触发后加载官方HLS。",
+        "requiresUserGesture": true
+      },
+      "claimRefs": [
+        "claim-song-spread",
+        "claim-archive-media"
+      ]
+    },
+    {
+      "id": "scene-5",
+      "act": 5,
+      "title": "灯亮之后",
+      "timeLabel": "第五幕 · 余响",
+      "narrative": "灯亮，黄浦剧场留在北京东路780号。首映夜以剧场今日收束；897条更晚的戏单降为页尾方法附录，不承担叙事高潮。",
+      "mediaRefs": [
+        "asset-theater-building",
+        "asset-playbill-echo",
+        "asset-photo-yuan-tan"
+      ],
+      "interaction": {
+        "type": "evidence-wall",
+        "instructions": "切换字段覆盖率、缺失项与来源；未复算的分布明确显示not-computed。",
+        "requiresUserGesture": false
+      },
+      "claimRefs": [
+        "claim-theater-identity",
+        "claim-theater-address",
+        "claim-playbill-not-1935",
+        "claim-playbill-echo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-07-28T20:45:00+08:00",
+  "policy": {
+    "runtimeApiKeys": false,
+    "frontEndUsesGeneratedJsonOnly": true,
+    "negativeEvidenceWording": "官方数据未见记录",
+    "note": "接口密钥仅允许通过构建环境注入；本清单和前端数据不保存密钥。"
+  },
+  "sources": [
+    {
+      "id": "src-theater-huangpu",
+      "dataset": "上海年华·影戏院",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/architecture/architectureDetail",
+      "uri": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp",
+      "fields": [
+        "foaf:name",
+        "shl:description",
+        "shl:architecture",
+        "shl:image",
+        "shl:event/prov:startedAtTime",
+        "shl:event/shl:description",
+        "shl:event/shl:image"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "theaterUri": "http://data.library.sh.cn/entity/theater/ndyxyk107xfx2ulp"
+      },
+      "notes": "实体页和详情接口共同核验；1935.5.24 事件节点含首映、歌曲传播与海报关系。"
+    },
+    {
+      "id": "src-architecture-huangpu",
+      "dataset": "上海年华·影戏院建筑",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/architecture/architectureDetail",
+      "uri": "http://data.library.sh.cn/entity/architecture/7j13yn6seakvfsgu",
+      "fields": [
+        "foaf:name",
+        "shl:address",
+        "shl:houseNumber",
+        "shl:description",
+        "geo:long",
+        "geo:lat",
+        "shl:image"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "architectureUri": "http://data.library.sh.cn/entity/architecture/7j13yn6seakvfsgu"
+      },
+      "notes": "剧场实体通过 shl:architecture 显式关联至该建筑实体。"
+    },
+    {
+      "id": "src-movie-fengyun",
+      "dataset": "上海年华·电影",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/movie/movieDetail",
+      "uri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "fields": [
+        "foaf:name",
+        "dc:title",
+        "dc:date",
+        "dc:type",
+        "dc:contributor",
+        "shl:video"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "movieUri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie"
+      },
+      "notes": "记录年份、媒介/类型、主创及4条影片片段关系。"
+    },
+    {
+      "id": "src-music-yiyongjun",
+      "dataset": "上海年华·电影音乐",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/music/getMusicList",
+      "uri": "http://data.library.sh.cn/dy/resource/music/iq6b3tuy85q25gip",
+      "fields": [
+        "foaf:name",
+        "dc:title",
+        "shl:audio"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "musicUri": "http://data.library.sh.cn/dy/resource/music/iq6b3tuy85q25gip"
+      },
+      "notes": "歌曲记录显式关联音频资源 6q34hfow6ddeokg2。"
+    },
+    {
+      "id": "src-music-tieti",
+      "dataset": "上海年华·电影音乐",
+      "provider": "上海图书馆",
+      "interface": "linked-data",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/music/getMusicList",
+      "uri": "http://data.library.sh.cn/dy/resource/music/sgraidabuw2i8qvy",
+      "fields": [
+        "foaf:name",
+        "dc:title",
+        "shl:audio"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "musicUri": "http://data.library.sh.cn/dy/resource/music/sgraidabuw2i8qvy"
+      },
+      "notes": "《风云儿女》关联声音素材之一；前端不得把它写成首映事件主结论。"
+    },
+    {
+      "id": "src-photo-fengyun",
+      "dataset": "上海年华·电影照片",
+      "provider": "上海图书馆",
+      "interface": "rest-api",
+      "endpoint": "https://data1.library.sh.cn/shnh/dydata/webapi/photo/getPhotoList",
+      "uri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+      "fields": [
+        "date",
+        "description",
+        "person",
+        "image"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "movieUri": "http://data.library.sh.cn/dy/resource/movie/futcughzte0332ie",
+        "usedPhotos": 4
+      },
+      "notes": "项目使用4张返回照片；各自日期与人物以接口返回为准。"
+    },
+    {
+      "id": "src-playbill-scan",
+      "dataset": "戏单",
+      "provider": "上海图书馆",
+      "interface": "rest-api",
+      "endpoint": "https://data1.library.sh.cn/webapi/xd/list",
+      "uri": "urn:shlib:xd:full-scan:2026-07-27",
+      "fields": [
+        "list.total",
+        "detail.time",
+        "detail.venue",
+        "detail.address",
+        "detail.note"
+      ],
+      "accessedAt": "2026-07-27T23:30:00+08:00",
+      "recordSelector": {
+        "listedRecords": 897,
+        "detailEndpoint": "https://data1.library.sh.cn/webapi/xd/detail"
+      },
+      "notes": "897条逐条详情核验成功；1920—1949年代命中为0。该数据只作后世剧场余响，不作1935年史实证据。"
+    },
+    {
+      "id": "src-creative-protocol",
+      "dataset": "《1935·从银幕响起》创作标注协议",
+      "provider": "项目组",
+      "interface": "local-research",
+      "uri": "urn:night-1935:creative-protocol:v1",
+      "fields": [
+        "fictionalObserver",
+        "aigcDisclosure",
+        "noInventedDialogue",
+        "noInventedTicketPrice"
+      ],
+      "accessedAt": "2026-07-28T20:45:00+08:00",
+      "recordSelector": {
+        "version": "1.0.0"
+      },
+      "notes": "用于约束叙事边界，不作为历史事实来源。"
+    }
+  ],
+  "usage": {
+    "sourceCount": 8,
+    "officialSourceCount": 7,
+    "localProtocolCount": 1,
+    "actualUsedRecords": {
+      "theater": 1,
+      "architecture": 1,
+      "movie": 1,
+      "music": 2,
+      "photos": 4,
+      "videoClips": 4,
+      "playbillsScanned": 897,
+      "playbillsUsedAs1935Evidence": 0
+    }
+  },
+  "mediaPolicy": {
+    "images": "可保存官方比赛数据的本地降级副本；保留原始URL与来源字段。",
+    "audioVideo": "优先播放上海图书馆官方HLS；必须由用户主动触发，并提供静态降级说明。",
+    "aigc": "所有生成画面必须持续可见地标注“AIGC情境重构”。",
+    "externalReuse": "竞赛之外的公开传播须再次核对授权范围。"
+  }
+}
