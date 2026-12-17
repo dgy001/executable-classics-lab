@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <style id="experience-critical-entrance">
+      :root { color-scheme: dark; background: #14120d; }
+      html, body { min-height: 100%; margin: 0; background: #14120d; }
+      html.experience-revealing,
+      html.experience-revealing body { background: #020202 !important; }
+      html.experience-revealing::before {
+        content: "";
+        position: fixed;
+        z-index: 2147483645;
+        inset: 0;
+        background: #020202;
+        pointer-events: none;
+      }
+      html.experience-revealing.experience-ready::before {
+        animation: experience-critical-reveal 3s cubic-bezier(.22,.62,.18,1) both;
+      }
+      html.experience-revealing.experience-ready .experience-reveal { display: none; }
+      @keyframes experience-critical-reveal {
+        0%, 22% { opacity: 1; visibility: visible; }
+        100% { opacity: 0; visibility: hidden; }
+      }
+      #experience-transition-skip {
+        display: none;
+        position: fixed;
+        z-index: 2147483647;
+        top: 18px;
+        right: 22px;
+        border: 0;
+        border-bottom: 1px solid rgba(238, 218, 182, .34);
+        padding: 7px 1px;
+        color: rgba(244, 225, 190, .72);
+        background: transparent;
+        cursor: pointer;
+        font: 9px/1.2 system-ui, -apple-system, sans-serif;
+        letter-spacing: .16em;
+        text-shadow: 0 2px 12px #000;
+      }
+      html.experience-revealing #experience-transition-skip { display: block; }
+      #experience-transition-skip:hover { border-color: #c36b57; color: #fff0d2; }
+    </style>
+    <script>
+      if (new URLSearchParams(window.location.search).get("entrance") === "1") {
+        document.documentElement.classList.add("experience-revealing");
+        let entranceReleased = false;
+        window.__BOOK2WORLD_SKIP_REVEAL__ = () => {
+          entranceReleased = true;
+          document.documentElement.classList.remove("experience-revealing", "experience-ready");
+          document.querySelector("#experience-transition-skip")?.remove();
+        };
+        window.__BOOK2WORLD_REVEAL_READY__ = () => {
+          if (entranceReleased) return;
+          entranceReleased = true;
+          requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("experience-ready")));
+          window.setTimeout(() => document.querySelector("#experience-transition-skip")?.remove(), 3200);
+        };
+        window.setTimeout(() => window.__BOOK2WORLD_REVEAL_READY__(), 600);
+      }
+      if (window.location.protocol === "file:") {
+        const localQuery = new URLSearchParams(window.location.search);
+        const target = new URL("http://127.0.0.1:4173/play");
+        target.searchParams.set("run", localQuery.get("run") || "latest");
+        target.searchParams.set("returnTo", "http://127.0.0.1:8799/");
+        window.location.replace(target.href);
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#14120d" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/styles.css?v=universal-14" />
+    <link rel="stylesheet" href="/src/play-viewport.css" />
+    <title>运行典籍 · 像素世界</title>
+  </head>
+  <body class="play-page game-ready">
+    <button id="experience-transition-skip" type="button" onclick="window.__BOOK2WORLD_SKIP_REVEAL__?.()">跳过转场</button>
+    <div class="experience-reveal" aria-hidden="true"></div>
+    <main class="app-shell game-shell universal-game">
+      <header class="masthead game-topbar">
+        <div class="brand" aria-label="当前像素境">
+          <span class="brand-seal" aria-hidden="true">游</span>
+          <span><strong id="game-title">典籍世界</strong><small id="game-subtitle">正在载入原文…</small></span>
+        </div>
+        <div class="quest-title"><small>本轮任务</small><strong id="game-quest">走进原文，把事情亲手做一遍</strong></div>
+        <div class="header-actions">
+          <span class="game-time">方向键 / WASD 移动 · E 互动</span>
+          <button class="utility-button game-back-button" id="back-button" type="button">← 返回三境</button>
+          <button class="utility-button" id="sound-toggle" type="button" aria-pressed="true" aria-label="切换声音">◖</button>
+          <button class="utility-button" id="reset-button" type="button" aria-label="重新开始">↺</button>
+        </div>
+      </header>
+
+      <section class="world-workbench" aria-label="典籍小游戏场景">
+        <div class="world-frame">
+          <div class="world" id="world" data-testid="world">
+            <img style="visibility:hidden" decoding="async" class="world-art" id="world-art" alt="根据典籍生成的像素世界" />
+            <div class="world-wash" aria-hidden="true"></div>
+            <img class="process-sprite" id="process-sprite" alt="当前故事动作" hidden />
+            <div style="visibility:hidden" class="player-sprite-sheet" id="player" role="img" aria-label="玩家操控的角色"></div>
+
+            <div class="map-objective">
+              <small>现在要做</small>
+              <strong id="hud-phase">先听听故事</strong>
+              <p class="dock-hint" id="dock-hint">别着急，我们先看一遍。</p>
+            </div>
+
+            <ol class="phase-track game-phase-track dynamic-phase-track" id="phase-track" aria-label="故事顺序"></ol>
+            <div class="dynamic-stations" id="stations"></div>
+            <button class="interaction-prompt" id="interaction-prompt" type="button" hidden><kbd>E</kbd><span>开始这一小步</span></button>
+
+            <section class="story-onboarding" id="story-onboarding" aria-labelledby="story-title">
+              <div class="story-scroll">
+                <div class="story-reading">
+                <header class="story-heading"><span class="story-kicker">开始之前 · 先把来龙去脉听明白</span><strong id="story-total">共伍步</strong></header>
+                <div class="story-briefing">
+                  <small id="story-source">正在找到原典</small>
+                  <h2 id="story-title">这件事是怎么发生的？</h2>
+                  <p id="story-copy">我们先把故事从头听一遍。</p>
+                </div>
+                <ol class="story-route" id="story-route" aria-label="原文事件顺序"></ol>
+                <aside class="story-goal"><small>等会儿你要做什么</small><p id="story-goal">沿着故事顺序，把每件事亲手做一遍。</p></aside>
+                </div>
+                <footer class="story-actions"><button class="story-next" id="story-next" type="button" disabled>正在载入故事…</button></footer>
+              </div>
+            </section>
+
+            <section class="experiment-panel game-action-panel universal-action-panel" id="game-action-panel" aria-labelledby="experiment-title">
+              <div class="panel-heading"><span>轮到你啦</span><em id="experiment-code">1 / 5</em></div>
+              <h2 id="experiment-title">来帮故事继续吧</h2>
+              <div id="controls"></div>
+            </section>
+
+            <div class="process-curtain" id="process-curtain" aria-live="polite"><span class="process-runes" aria-hidden="true">走 · 看 · 想 · 做</span><strong id="process-label">故事正在继续</strong><span class="process-meter"><i></i></span></div>
+
+            <section class="memory-review" id="memory-review" hidden aria-labelledby="review-title">
+              <div class="memory-review-card">
+                <button class="review-close" id="review-close" type="button" aria-label="先回到场景走走" title="先回到场景走走">×</button>
+                <small>最后一关 · 把故事讲回来</small>
+                <h2 id="review-title">刚才先发生什么，后来又发生什么？</h2>
+                <p>按正确顺序点下面的卡片。排错没关系，我们再来一次。</p>
+                <div class="review-slots" id="review-slots" aria-live="polite" aria-label="已经排好的故事顺序"></div>
+                <div class="review-cards" id="review-cards" aria-label="等待排序的故事卡片"></div>
+                <button class="review-clear" id="review-clear" type="button">重新排</button>
+              </div>
+            </section>
+
+            <section class="universal-result" id="result-card" hidden aria-live="assertive">
+              <div class="result-scroll">
+                <small id="result-kicker">你真的把这段古文运行完了</small>
+                <h2 id="result-title">完成！</h2>
+                <p id="result-summary"></p>
+                <ol class="result-route" id="result-route" aria-label="通关后的故事顺序"></ol>
+                <section class="result-takeaway"><small>这段原文真正想说</small><blockquote id="result-lesson"></blockquote></section>
+              </div>
+              <div class="result-actions"><button id="result-back-button" type="button">让三个世界合回原典　→</button></div>
+            </section>
+          </div>
+        </div>
+
+        <aside class="memory-ribbon" aria-label="已经记住的步骤">
+          <span>我已经记住</span><ol id="memory-ribbon"></ol>
+        </aside>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/play.js?v=universal-14"></script>
+  </body>
+</html>

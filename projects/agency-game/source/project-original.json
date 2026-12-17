@@ -1,0 +1,4615 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {
+        "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+          "my variable",
+          0
+        ],
+        "o3*L/_Dox;Ru7`.rRMZ,": [
+          "enemy_speed",
+          "0"
+        ],
+        "X$!3P;n=zmR=Z)PWA9,[": [
+          "score",
+          4
+        ],
+        "veQbT17Shb$F$!wT^%D)": [
+          "health",
+          0
+        ],
+        "gP_r2S@SE:wl*EDfs+ge": [
+          "damage",
+          "1"
+        ],
+        "f?tV%{xYBsEg^sbB2V@y": [
+          "Level",
+          "1000"
+        ],
+        "}M`DUyqvvAMPA{EM7.2h": [
+          "weapon_level",
+          "1"
+        ],
+        "DjTa[,|r9Uy3d}rFi=Do": [
+          "weapon_alive",
+          "0"
+        ],
+        "tO^XIBFW_|Ncn(T_nX[p": [
+          "number",
+          "1"
+        ]
+      },
+      "lists": {
+        "yevVR9{=McYVDt3BSk,/": [
+          "healthem",
+          []
+        ],
+        "D^}k%T@D^:#e(I?EJNeX": [
+          "number",
+          []
+        ]
+      },
+      "broadcasts": {
+        ";YfZLN#p+TKqwl^-Ahcl": "damage",
+        "zMl/Z~B;lFd]S`vjIP5}": "kill",
+        "pO]7ivY$aHYk73mD-_|(": "die",
+        "~/,7HmcNCdD%+cPFuxG%": "T2",
+        ".DcgbXXFrERSij$u(t_1": "T1"
+      },
+      "blocks": {
+        "0Z2*pH6],8s$8|X/aI7l": {
+          "opcode": "event_whenflagclicked",
+          "next": "H`^W!kQ+={-4Cw7$STsj",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 134,
+          "y": 248
+        },
+        "rMw3hq/|W3@PqqvW*k%{": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "QaOfy]i03[mlo~)WSbEo",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "T1",
+              ".DcgbXXFrERSij$u(t_1"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 505,
+          "y": 376
+        },
+        "U=,9$^VVb-d8=@Z[EgN6": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "1]oT$yyB2y9L=jAqK4wB",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "T2",
+              "~/,7HmcNCdD%+cPFuxG%"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 28,
+          "y": 593
+        },
+        "64l8ew%L~qBmLFbW%SA4": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": "-#erl3dhp(~4vObDXTT*",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "die",
+              "pO]7ivY$aHYk73mD-_|("
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 421,
+          "y": 1383
+        },
+        "QaOfy]i03[mlo~)WSbEo": {
+          "opcode": "looks_switchbackdropto",
+          "next": "p2{iHKwB2L%2.nUuN?MN",
+          "parent": "rMw3hq/|W3@PqqvW*k%{",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              "G3./*ZC*6!Fj,7zO;$9!"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "G3./*ZC*6!Fj,7zO;$9!": {
+          "opcode": "looks_backdrops",
+          "next": null,
+          "parent": "QaOfy]i03[mlo~)WSbEo",
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "School2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "1]oT$yyB2y9L=jAqK4wB": {
+          "opcode": "looks_switchbackdropto",
+          "next": "JKjw^G(}lz5|)o7eDq#U",
+          "parent": "U=,9$^VVb-d8=@Z[EgN6",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              "%rQ+u@dZOK_/j|oXyy_R"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "%rQ+u@dZOK_/j|oXyy_R": {
+          "opcode": "looks_backdrops",
+          "next": null,
+          "parent": "1]oT$yyB2y9L=jAqK4wB",
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "School2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "H`^W!kQ+={-4Cw7$STsj": {
+          "opcode": "looks_switchbackdropto",
+          "next": "6f_s7S{b=ltZMQzb$?P)",
+          "parent": "0Z2*pH6],8s$8|X/aI7l",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              "_ki!(M)FjIV/`fpbL|mA"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "_ki!(M)FjIV/`fpbL|mA": {
+          "opcode": "looks_backdrops",
+          "next": null,
+          "parent": "H`^W!kQ+={-4Cw7$STsj",
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "School",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "p2{iHKwB2L%2.nUuN?MN": {
+          "opcode": "looks_changeeffectby",
+          "next": "7V]y4eXij?%mm6-gu|s/",
+          "parent": "QaOfy]i03[mlo~)WSbEo",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "20"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "COLOR",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "J`xAQ-aWPxR?HxdGa`a!": {
+          "opcode": "looks_changeeffectby",
+          "next": null,
+          "parent": "G[`O0Up3-?WaIqSee;w[",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "WHIRL",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "6f_s7S{b=ltZMQzb$?P)": {
+          "opcode": "looks_cleargraphiceffects",
+          "next": null,
+          "parent": "H`^W!kQ+={-4Cw7$STsj",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Fo2,9|Z]00Xa5pPz;dPU": {
+          "opcode": "looks_changeeffectby",
+          "next": "G[`O0Up3-?WaIqSee;w[",
+          "parent": "mC.~*C[z5NhqVlIyI0cM",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "30"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "PIXELATE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "G[`O0Up3-?WaIqSee;w[": {
+          "opcode": "looks_changeeffectby",
+          "next": "J`xAQ-aWPxR?HxdGa`a!",
+          "parent": "Fo2,9|Z]00Xa5pPz;dPU",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "20"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "MOSAIC",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "um8e_Obx8Hghc9x#(8NW": {
+          "opcode": "control_repeat",
+          "next": "rSMqqZwuFludtCDc-n?2",
+          "parent": "Os06p}=},W0*hLv5/|v0",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                6,
+                "7"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "mC.~*C[z5NhqVlIyI0cM"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "mC.~*C[z5NhqVlIyI0cM": {
+          "opcode": "control_wait",
+          "next": "Fo2,9|Z]00Xa5pPz;dPU",
+          "parent": "um8e_Obx8Hghc9x#(8NW",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "r8u$mR@k9%;t[)NXc[8W": {
+          "opcode": "looks_switchbackdropto",
+          "next": ".T1uc-=2VtLdlT0jF~V7",
+          "parent": "0t5NtY0/I.z=sU`:Zs?G",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              "/eU!{qlAM,VKV`Df9j,~"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "/eU!{qlAM,VKV`Df9j,~": {
+          "opcode": "looks_backdrops",
+          "next": null,
+          "parent": "r8u$mR@k9%;t[)NXc[8W",
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "backdrop1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "O@`;]Otj?9Dx$vk]02yT": {
+          "opcode": "looks_cleargraphiceffects",
+          "next": "0t5NtY0/I.z=sU`:Zs?G",
+          "parent": "rSMqqZwuFludtCDc-n?2",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "rSMqqZwuFludtCDc-n?2": {
+          "opcode": "control_wait",
+          "next": "O@`;]Otj?9Dx$vk]02yT",
+          "parent": "um8e_Obx8Hghc9x#(8NW",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "tOUj?{L`VT8?4oL9NI^n": {
+          "opcode": "looks_changeeffectby",
+          "next": "*w/q?PREy5~y|1/dk?yW",
+          "parent": "GH:-VSZj;x([!X0a%:o2",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "3"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "WHIRL",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "GH:-VSZj;x([!X0a%:o2": {
+          "opcode": "looks_switchbackdropto",
+          "next": "tOUj?{L`VT8?4oL9NI^n",
+          "parent": "WSUwmv|oZj~N%k/z!V=$",
+          "inputs": {
+            "BACKDROP": [
+              1,
+              "wckyTnjM!jwVQhI*VFjz"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "wckyTnjM!jwVQhI*VFjz": {
+          "opcode": "looks_backdrops",
+          "next": null,
+          "parent": "GH:-VSZj;x([!X0a%:o2",
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "School4",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "-#erl3dhp(~4vObDXTT*": {
+          "opcode": "looks_cleargraphiceffects",
+          "next": "WSUwmv|oZj~N%k/z!V=$",
+          "parent": "64l8ew%L~qBmLFbW%SA4",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "WSUwmv|oZj~N%k/z!V=$": {
+          "opcode": "control_wait",
+          "next": "GH:-VSZj;x([!X0a%:o2",
+          "parent": "-#erl3dhp(~4vObDXTT*",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "*w/q?PREy5~y|1/dk?yW": {
+          "opcode": "control_wait",
+          "next": "scb/azBQ/hb9/P!YCD1g",
+          "parent": "tOUj?{L`VT8?4oL9NI^n",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "scb/azBQ/hb9/P!YCD1g": {
+          "opcode": "looks_changeeffectby",
+          "next": "(whT7FFv3ue{]){B:fKT",
+          "parent": "*w/q?PREy5~y|1/dk?yW",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "WHIRL",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "5*isYvLfpC]Do_{7Cr0f": {
+          "opcode": "looks_changeeffectby",
+          "next": "Jv^BnYJ9^hkgmPOTeh;a",
+          "parent": "7V]y4eXij?%mm6-gu|s/",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "-100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "MOSAIC",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "7V]y4eXij?%mm6-gu|s/": {
+          "opcode": "control_wait",
+          "next": "5*isYvLfpC]Do_{7Cr0f",
+          "parent": "p2{iHKwB2L%2.nUuN?MN",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "CxYVQH?DLZ.:NpraFTpg": {
+          "opcode": "looks_changeeffectby",
+          "next": "#5QYK?Ga`8]4,L#F-:AZ",
+          "parent": "Jv^BnYJ9^hkgmPOTeh;a",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "MOSAIC",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Jv^BnYJ9^hkgmPOTeh;a": {
+          "opcode": "control_wait",
+          "next": "CxYVQH?DLZ.:NpraFTpg",
+          "parent": "5*isYvLfpC]Do_{7Cr0f",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "m,K[Y@e+U[(3m#}2N^6T": {
+          "opcode": "looks_changeeffectby",
+          "next": null,
+          "parent": "w[YnRgk$avVHLj[%{p`X",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "-15"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "COLOR",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Ci]!@YChGJk0ikv%rjEt": {
+          "opcode": "looks_changeeffectby",
+          "next": "Vb@T.5?l%22;Sn~OH}p,",
+          "parent": "#5QYK?Ga`8]4,L#F-:AZ",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "-100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "MOSAIC",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Vb@T.5?l%22;Sn~OH}p,": {
+          "opcode": "control_wait",
+          "next": "w[YnRgk$avVHLj[%{p`X",
+          "parent": "Ci]!@YChGJk0ikv%rjEt",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "w[YnRgk$avVHLj[%{p`X": {
+          "opcode": "looks_changeeffectby",
+          "next": "m,K[Y@e+U[(3m#}2N^6T",
+          "parent": "Vb@T.5?l%22;Sn~OH}p,",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "MOSAIC",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "#5QYK?Ga`8]4,L#F-:AZ": {
+          "opcode": "control_wait",
+          "next": "Ci]!@YChGJk0ikv%rjEt",
+          "parent": "CxYVQH?DLZ.:NpraFTpg",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "(whT7FFv3ue{]){B:fKT": {
+          "opcode": "looks_changeeffectby",
+          "next": "Os06p}=},W0*hLv5/|v0",
+          "parent": "scb/azBQ/hb9/P!YCD1g",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "130"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "FISHEYE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Os06p}=},W0*hLv5/|v0": {
+          "opcode": "looks_changeeffectby",
+          "next": "um8e_Obx8Hghc9x#(8NW",
+          "parent": "(whT7FFv3ue{]){B:fKT",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "PIXELATE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        ".T1uc-=2VtLdlT0jF~V7": {
+          "opcode": "control_wait",
+          "next": "PNbntZjFlZ5r/GvlB?uV",
+          "parent": "r8u$mR@k9%;t[)NXc[8W",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "0t5NtY0/I.z=sU`:Zs?G": {
+          "opcode": "looks_changeeffectby",
+          "next": "r8u$mR@k9%;t[)NXc[8W",
+          "parent": "O@`;]Otj?9Dx$vk]02yT",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "13"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "PIXELATE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "PNbntZjFlZ5r/GvlB?uV": {
+          "opcode": "looks_changeeffectby",
+          "next": "Pq{1Evu{spnS]-HFD{Oj",
+          "parent": ".T1uc-=2VtLdlT0jF~V7",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "50"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "PIXELATE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Pq{1Evu{spnS]-HFD{Oj": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "PNbntZjFlZ5r/GvlB?uV",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "tQ6~6CT^~}G~aG}IB9[V": {
+          "opcode": "control_wait",
+          "next": "!!yNqM}kq|RG@1QXBBF8",
+          "parent": "tMwc,Ii=:aBPZLSdkK]q",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "JKjw^G(}lz5|)o7eDq#U": {
+          "opcode": "control_wait",
+          "next": "kTI{*AOn`uPt``m0iCyk",
+          "parent": "1]oT$yyB2y9L=jAqK4wB",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "kTI{*AOn`uPt``m0iCyk": {
+          "opcode": "looks_changeeffectby",
+          "next": "tMwc,Ii=:aBPZLSdkK]q",
+          "parent": "JKjw^G(}lz5|)o7eDq#U",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "25"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "PIXELATE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "QFCp)-?^vGJ@x?db$n6N": {
+          "opcode": "looks_changeeffectby",
+          "next": null,
+          "parent": "tMwc,Ii=:aBPZLSdkK]q",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "FISHEYE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "ng~]pkmmSw/e))}`-x,%": {
+          "opcode": "looks_changeeffectby",
+          "next": null,
+          "parent": "mM8/8ZFIvTlwJfebFU(W",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "13.5"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "FISHEYE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "mM8/8ZFIvTlwJfebFU(W": {
+          "opcode": "looks_changeeffectby",
+          "next": "ng~]pkmmSw/e))}`-x,%",
+          "parent": "bZ:,KJr1%l%+]Vm8Wd5e",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "13.5"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "PIXELATE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "3HJ!/F)A0|?O@Q|kG=4;": {
+          "opcode": "looks_changeeffectby",
+          "next": null,
+          "parent": "!!yNqM}kq|RG@1QXBBF8",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "17"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "FISHEYE",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "tMwc,Ii=:aBPZLSdkK]q": {
+          "opcode": "control_repeat",
+          "next": "tQ6~6CT^~}G~aG}IB9[V",
+          "parent": "kTI{*AOn`uPt``m0iCyk",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                6,
+                "3"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "QFCp)-?^vGJ@x?db$n6N"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "!!yNqM}kq|RG@1QXBBF8": {
+          "opcode": "control_repeat",
+          "next": "bZ:,KJr1%l%+]Vm8Wd5e",
+          "parent": "tQ6~6CT^~}G~aG}IB9[V",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                6,
+                "3"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "3HJ!/F)A0|?O@Q|kG=4;"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "bZ:,KJr1%l%+]Vm8Wd5e": {
+          "opcode": "control_repeat",
+          "next": null,
+          "parent": "!!yNqM}kq|RG@1QXBBF8",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                6,
+                "4"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "mM8/8ZFIvTlwJfebFU(W"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "School",
+          "bitmapResolution": 2,
+          "dataFormat": "png",
+          "assetId": "1dea69ac0f62cf538d368a7bde1372ac",
+          "md5ext": "1dea69ac0f62cf538d368a7bde1372ac.png",
+          "rotationCenterX": 480,
+          "rotationCenterY": 360
+        },
+        {
+          "name": "School2",
+          "bitmapResolution": 2,
+          "dataFormat": "png",
+          "assetId": "03f92b6a2829fd5a3553a83db6f1ee36",
+          "md5ext": "03f92b6a2829fd5a3553a83db6f1ee36.png",
+          "rotationCenterX": 480,
+          "rotationCenterY": 360
+        },
+        {
+          "name": "School4",
+          "bitmapResolution": 2,
+          "dataFormat": "png",
+          "assetId": "1dea69ac0f62cf538d368a7bde1372ac",
+          "md5ext": "1dea69ac0f62cf538d368a7bde1372ac.png",
+          "rotationCenterX": 480,
+          "rotationCenterY": 360
+        },
+        {
+          "name": "backdrop1",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "71d22d92cff7ee9dd011a00465d9b4ff",
+          "md5ext": "71d22d92cff7ee9dd011a00465d9b4ff.svg",
+          "rotationCenterX": 271.5,
+          "rotationCenterY": 210
+        }
+      ],
+      "sounds": [
+        {
+          "name": "pop",
+          "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+          "dataFormat": "wav",
+          "format": "",
+          "rate": 44100,
+          "sampleCount": 1032,
+          "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "isStage": false,
+      "name": "Sprite1",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "`Z+CC-F5.7|WZQWiApeD": {
+          "opcode": "motion_changexby",
+          "next": null,
+          "parent": "t{[W#uf-rVr/]mNyk:VX",
+          "inputs": {
+            "DX": [
+              1,
+              [
+                4,
+                "5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "z|SXEk^tc`8fbUF@.`wc": {
+          "opcode": "motion_changexby",
+          "next": null,
+          "parent": "imJDxk%2t|@UKZO/Mi|{",
+          "inputs": {
+            "DX": [
+              1,
+              [
+                4,
+                "-5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "0%GUc*xsD,Z;WRx}G)}`": {
+          "opcode": "motion_changeyby",
+          "next": null,
+          "parent": "+I:Or4D@@v@DJbJCf?-I",
+          "inputs": {
+            "DY": [
+              1,
+              [
+                4,
+                "5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "eWm:ZWLnY=1~eIWIO~wV": {
+          "opcode": "motion_changeyby",
+          "next": null,
+          "parent": "0Ho6mjyl82yB028;W|1o",
+          "inputs": {
+            "DY": [
+              1,
+              [
+                4,
+                "-5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "{gD_H,Q/r#s2hTWu1jbm": {
+          "opcode": "motion_ifonedgebounce",
+          "next": "(}F9k_afCZjPj?k4pSGe",
+          "parent": "imJDxk%2t|@UKZO/Mi|{",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "lY/Yd+~:uPrY`h3msN8^": {
+          "opcode": "event_whenflagclicked",
+          "next": null,
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 0,
+          "y": 332
+        },
+        "Gs!Oj]d%U|7kWf{cW]Hd": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "*b-ahS@!wT49A=s})1aD",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "+I:Or4D@@v@DJbJCf?-I"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "*b-ahS@!wT49A=s})1aD": {
+          "opcode": "motion_gotoxy",
+          "next": "Gs!Oj]d%U|7kWf{cW]Hd",
+          "parent": "W?W1uUBUYyAwa#kNy=$:",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "D%i,P+8/]xb]seTQhwDM": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": "+I:Or4D@@v@DJbJCf?-I",
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              "qqnFLrG;zacVV+7C1`),"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "qqnFLrG;zacVV+7C1`),": {
+          "opcode": "sensing_keyoptions",
+          "next": null,
+          "parent": "D%i,P+8/]xb]seTQhwDM",
+          "inputs": {},
+          "fields": {
+            "KEY_OPTION": [
+              "up arrow",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "+I:Or4D@@v@DJbJCf?-I": {
+          "opcode": "control_if",
+          "next": "0Ho6mjyl82yB028;W|1o",
+          "parent": "Gs!Oj]d%U|7kWf{cW]Hd",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "D%i,P+8/]xb]seTQhwDM"
+            ],
+            "SUBSTACK": [
+              2,
+              "0%GUc*xsD,Z;WRx}G)}`"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "0Ho6mjyl82yB028;W|1o": {
+          "opcode": "control_if",
+          "next": "t{[W#uf-rVr/]mNyk:VX",
+          "parent": "+I:Or4D@@v@DJbJCf?-I",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "6H?K{Ut|;NyqtwM/H?m."
+            ],
+            "SUBSTACK": [
+              2,
+              "eWm:ZWLnY=1~eIWIO~wV"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "6H?K{Ut|;NyqtwM/H?m.": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": "0Ho6mjyl82yB028;W|1o",
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              "a2f?Z1n4^)[,Vl^0Q*cX"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "a2f?Z1n4^)[,Vl^0Q*cX": {
+          "opcode": "sensing_keyoptions",
+          "next": null,
+          "parent": "6H?K{Ut|;NyqtwM/H?m.",
+          "inputs": {},
+          "fields": {
+            "KEY_OPTION": [
+              "down arrow",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "t{[W#uf-rVr/]mNyk:VX": {
+          "opcode": "control_if",
+          "next": "imJDxk%2t|@UKZO/Mi|{",
+          "parent": "0Ho6mjyl82yB028;W|1o",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "6M]Qo?M{cb/19xTrS(.Z"
+            ],
+            "SUBSTACK": [
+              2,
+              "`Z+CC-F5.7|WZQWiApeD"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "6M]Qo?M{cb/19xTrS(.Z": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": "t{[W#uf-rVr/]mNyk:VX",
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              "v;Bn_d|vjw-z?31Ae,E-"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "v;Bn_d|vjw-z?31Ae,E-": {
+          "opcode": "sensing_keyoptions",
+          "next": null,
+          "parent": "6M]Qo?M{cb/19xTrS(.Z",
+          "inputs": {},
+          "fields": {
+            "KEY_OPTION": [
+              "right arrow",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "imJDxk%2t|@UKZO/Mi|{": {
+          "opcode": "control_if",
+          "next": "{gD_H,Q/r#s2hTWu1jbm",
+          "parent": "t{[W#uf-rVr/]mNyk:VX",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "|/,fVHS#!Z_yp~T/VzuR"
+            ],
+            "SUBSTACK": [
+              2,
+              "z|SXEk^tc`8fbUF@.`wc"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "|/,fVHS#!Z_yp~T/VzuR": {
+          "opcode": "sensing_keypressed",
+          "next": null,
+          "parent": "imJDxk%2t|@UKZO/Mi|{",
+          "inputs": {
+            "KEY_OPTION": [
+              1,
+              "Q1K8n{j0Db5y]v8p[RDj"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Q1K8n{j0Db5y]v8p[RDj": {
+          "opcode": "sensing_keyoptions",
+          "next": null,
+          "parent": "|/,fVHS#!Z_yp~T/VzuR",
+          "inputs": {},
+          "fields": {
+            "KEY_OPTION": [
+              "left arrow",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "]2d#IQ1fBl77XL}d]O?[": {
+          "opcode": "data_setvariableto",
+          "next": "W?W1uUBUYyAwa#kNy=$:",
+          "parent": "g-22-M:H0T://9,9/w+@",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "health",
+              "veQbT17Shb$F$!wT^%D)"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "W?W1uUBUYyAwa#kNy=$:": {
+          "opcode": "data_setvariableto",
+          "next": "*b-ahS@!wT49A=s})1aD",
+          "parent": "]2d#IQ1fBl77XL}d]O?[",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "score",
+              "X$!3P;n=zmR=Z)PWA9,["
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "(}F9k_afCZjPj?k4pSGe": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "{gD_H,Q/r#s2hTWu1jbm",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "H:XuJ3:`OhwyzEB9iu0;"
+            ],
+            "SUBSTACK": [
+              2,
+              "ju~ty942$MynVedZKjFs"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ju~ty942$MynVedZKjFs": {
+          "opcode": "control_stop",
+          "next": null,
+          "parent": "(}F9k_afCZjPj?k4pSGe",
+          "inputs": {},
+          "fields": {
+            "STOP_OPTION": [
+              "all",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "-~F0SPv:irw5v8J.IGYJ": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "Wt:w}HLIkRHyb52(^Z;3"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 0,
+          "y": 1738
+        },
+        "Wt:w}HLIkRHyb52(^Z;3": {
+          "opcode": "control_wait",
+          "next": "lgJ$Qn}Ls}wbjvQCW`!O",
+          "parent": "-~F0SPv:irw5v8J.IGYJ",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "c^3YM^8]LyW1yBAaS{4o": {
+          "opcode": "event_whenflagclicked",
+          "next": "=rB|~3V4hRWxh}MMqY}.",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": -69,
+          "y": 2099
+        },
+        "lgJ$Qn}Ls}wbjvQCW`!O": {
+          "opcode": "data_changevariableby",
+          "next": "D,}Oc%vxtQArsjr2^opE",
+          "parent": "Wt:w}HLIkRHyb52(^Z;3",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "score",
+              "X$!3P;n=zmR=Z)PWA9,["
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "tEzh2W0Ev9AOz8QGQ]Kn": {
+          "opcode": "event_whenbroadcastreceived",
+          "next": ",5E|C^[whBCf(A$MLnSp",
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BROADCAST_OPTION": [
+              "damage",
+              ";YfZLN#p+TKqwl^-Ahcl"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 0,
+          "y": 453
+        },
+        "q$CVW4Riy^[ac:Eg5jyn": {
+          "opcode": "procedures_definition",
+          "next": "{~cE^p2+r;8q|P7vWj:!",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              2,
+              "|N@+:ei=zK]923uAbx`c"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 0,
+          "y": 0
+        },
+        "|N@+:ei=zK]923uAbx`c": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "q$CVW4Riy^[ac:Eg5jyn",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "damage_effect",
+            "argumentids": "[]",
+            "argumentnames": "[]",
+            "argumentdefaults": "[]",
+            "warp": "false"
+          }
+        },
+        ",5E|C^[whBCf(A$MLnSp": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "tEzh2W0Ev9AOz8QGQ]Kn",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "damage_effect",
+            "argumentids": "[]",
+            "warp": "false"
+          }
+        },
+        "4Vr8i(yr-QOjZnWhp{Ba": {
+          "opcode": "looks_setsizeto",
+          "next": "NcVl85Wz8_fE^@oGpm6,",
+          "parent": null,
+          "inputs": {
+            "SIZE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 0,
+          "y": 622
+        },
+        "6!$HAFUo;@H61gXGqDlD": {
+          "opcode": "looks_switchcostumeto",
+          "next": "di,OxnZaNyTJnrnvF623",
+          "parent": "{~cE^p2+r;8q|P7vWj:!",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "wV0wx.,N5tx9AQ7V=pXe"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "wV0wx.,N5tx9AQ7V=pXe": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "6!$HAFUo;@H61gXGqDlD",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "costume2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "CEG(7EKR!9Y?={5hOUE]": {
+          "opcode": "looks_switchcostumeto",
+          "next": null,
+          "parent": "di,OxnZaNyTJnrnvF623",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "af#Y3j7Lz3Av`DfMs~io"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "af#Y3j7Lz3Av`DfMs~io": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "CEG(7EKR!9Y?={5hOUE]",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "costume1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "di,OxnZaNyTJnrnvF623": {
+          "opcode": "control_wait",
+          "next": "CEG(7EKR!9Y?={5hOUE]",
+          "parent": "6!$HAFUo;@H61gXGqDlD",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "{~cE^p2+r;8q|P7vWj:!": {
+          "opcode": "sound_play",
+          "next": "6!$HAFUo;@H61gXGqDlD",
+          "parent": "q$CVW4Riy^[ac:Eg5jyn",
+          "inputs": {
+            "SOUND_MENU": [
+              1,
+              "1Q)(dHns#M?T0Vzhr8TJ"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "1Q)(dHns#M?T0Vzhr8TJ": {
+          "opcode": "sound_sounds_menu",
+          "next": null,
+          "parent": "{~cE^p2+r;8q|P7vWj:!",
+          "inputs": {},
+          "fields": {
+            "SOUND_MENU": [
+              "pop",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "NcVl85Wz8_fE^@oGpm6,": {
+          "opcode": "looks_switchcostumeto",
+          "next": "g-22-M:H0T://9,9/w+@",
+          "parent": "4Vr8i(yr-QOjZnWhp{Ba",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "{XvFu[(T=,e(H_{5V`my"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "{XvFu[(T=,e(H_{5V`my": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "NcVl85Wz8_fE^@oGpm6,",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "costume1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "g-22-M:H0T://9,9/w+@": {
+          "opcode": "data_setvariableto",
+          "next": "]2d#IQ1fBl77XL}d]O?[",
+          "parent": "NcVl85Wz8_fE^@oGpm6,",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "weapon_level",
+              "}M`DUyqvvAMPA{EM7.2h"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "w)4X5)5h0v*y2)Mk5{O=": {
+          "opcode": "data_changevariableby",
+          "next": null,
+          "parent": "D,}Oc%vxtQArsjr2^opE",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "weapon_level",
+              "}M`DUyqvvAMPA{EM7.2h"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "D,}Oc%vxtQArsjr2^opE": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "lgJ$Qn}Ls}wbjvQCW`!O",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "w)4X5)5h0v*y2)Mk5{O="
+            ],
+            "CONDITION": [
+              2,
+              "Mfq,(Nu8491DgVB(G*WA"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "ycW^3Zd8{,P:^.cwvyfb": {
+          "opcode": "operator_mod",
+          "next": null,
+          "parent": "Mfq,(Nu8491DgVB(G*WA",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "score",
+                "X$!3P;n=zmR=Z)PWA9,["
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Mfq,(Nu8491DgVB(G*WA": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "D,}Oc%vxtQArsjr2^opE",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "ycW^3Zd8{,P:^.cwvyfb",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "H:XuJ3:`OhwyzEB9iu0;": {
+          "opcode": "operator_lt",
+          "next": null,
+          "parent": "(}F9k_afCZjPj?k4pSGe",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "health",
+                "veQbT17Shb$F$!wT^%D)"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "A9(J*vjS;J-hw%=3.Hub": {
+          "opcode": "data_hidevariable",
+          "next": "mIt.@(WexLGXW*P7ga~D",
+          "parent": "E[bLQw$Y|ADHV7B!`14}",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "health",
+              "veQbT17Shb$F$!wT^%D)"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "=rB|~3V4hRWxh}MMqY}.": {
+          "opcode": "data_hidevariable",
+          "next": "E[bLQw$Y|ADHV7B!`14}",
+          "parent": "c^3YM^8]LyW1yBAaS{4o",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "Level",
+              "f?tV%{xYBsEg^sbB2V@y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "E[bLQw$Y|ADHV7B!`14}": {
+          "opcode": "data_hidevariable",
+          "next": "A9(J*vjS;J-hw%=3.Hub",
+          "parent": "=rB|~3V4hRWxh}MMqY}.",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "score",
+              "X$!3P;n=zmR=Z)PWA9,["
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "mIt.@(WexLGXW*P7ga~D": {
+          "opcode": "looks_hide",
+          "next": null,
+          "parent": "A9(J*vjS;J-hw%=3.Hub",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "z%zyH19zk?t0R:8UWS{t": {
+          "opcode": "event_whenbackdropswitchesto",
+          "next": null,
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "backdrop1",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": -92,
+          "y": 2431
+        },
+        "x|%-B%w)w4[/Mtn;I?OQ": {
+          "opcode": "event_whenbackdropswitchesto",
+          "next": null,
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "backdrop1",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": -91,
+          "y": 2689
+        },
+        "i=5+yp!6X-h#k6ibbhLX": {
+          "opcode": "event_whenbackdropswitchesto",
+          "next": null,
+          "parent": null,
+          "inputs": {},
+          "fields": {
+            "BACKDROP": [
+              "backdrop1",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": -82,
+          "y": 2948
+        }
+      },
+      "comments": {
+        ",.D}A1FY.!~q*6(D7NuK": {
+          "blockId": null,
+          "x": 273.6531044288919,
+          "y": 2135.309027777778,
+          "width": 206.09603881835938,
+          "height": 200,
+          "minimized": false,
+          "text": "第一幕之AI好伙伴陪我大杀四方\n"
+        },
+        "D3eONA][7^zADUG.vW=k": {
+          "blockId": null,
+          "x": 271.42509516963264,
+          "y": 2408.439814814815,
+          "width": 206.09603881835938,
+          "height": 200,
+          "minimized": false,
+          "text": "第二幕之进入AI班失去AI变回初级\n"
+        },
+        "[Bl;*Bzx1F}i-,Mv4Lsc": {
+          "blockId": null,
+          "x": 270.6843544288919,
+          "y": 2677.409722222222,
+          "width": 224.22406005859375,
+          "height": 200,
+          "minimized": false,
+          "text": "第三幕之不断打怪随机事件\n"
+        },
+        ")V3L%e:RInfCLks%/aC9": {
+          "blockId": null,
+          "x": 271.72602109555856,
+          "y": 2954.7824074074074,
+          "width": 200,
+          "height": 200,
+          "minimized": false,
+          "text": "第四幕之被开除"
+        }
+      },
+      "currentCostume": 2,
+      "costumes": [
+        {
+          "name": "costume3",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "da7ceb967e3826c96bd4f53d28025b33",
+          "md5ext": "da7ceb967e3826c96bd4f53d28025b33.svg",
+          "rotationCenterX": 14.191159712407227,
+          "rotationCenterY": 33.07428044130751
+        },
+        {
+          "name": "costume1",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "4f321158aa6d1a5c05148804081486ff",
+          "md5ext": "4f321158aa6d1a5c05148804081486ff.svg",
+          "rotationCenterX": 16,
+          "rotationCenterY": 16
+        },
+        {
+          "name": "costume2",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "0a2950e4e57d09db1f6dbf6c85b6986f",
+          "md5ext": "0a2950e4e57d09db1f6dbf6c85b6986f.svg",
+          "rotationCenterX": 17,
+          "rotationCenterY": 17
+        }
+      ],
+      "sounds": [
+        {
+          "name": "pop",
+          "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+          "dataFormat": "wav",
+          "format": "",
+          "rate": 44100,
+          "sampleCount": 1032,
+          "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": false,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 30.00000000000012,
+      "draggable": false,
+      "rotationStyle": "all around"
+    },
+    {
+      "isStage": false,
+      "name": "Sprite2",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "jm%;djU3H(=p5^W*j4pN": {
+          "opcode": "event_whenflagclicked",
+          "next": "oC!a[%pvg2sL:?9}[HxK",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 139,
+          "y": 553
+        },
+        "0kf=LWQJec`vk(9h!j+d": {
+          "opcode": "data_setvariableto",
+          "next": "{NV18%/^Mm^Db#]s1aq(",
+          "parent": "bz=_8kqqK.gbZs!WJBS/",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "{NV18%/^Mm^Db#]s1aq(": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "0kf=LWQJec`vk(9h!j+d",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "D]pO3B9mMpc*Lm9iZuc`": {
+          "opcode": "procedures_definition",
+          "next": "bz=_8kqqK.gbZs!WJBS/",
+          "parent": null,
+          "inputs": {
+            "custom_block": [
+              2,
+              "m@O-p$$u_nt?@z?x18R)"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": -264,
+          "y": 517
+        },
+        "m@O-p$$u_nt?@z?x18R)": {
+          "opcode": "procedures_prototype",
+          "next": null,
+          "parent": "D]pO3B9mMpc*Lm9iZuc`",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "damage %s",
+            "argumentids": "[\"@A6X`Vs5VJ45kQzLv:J8\"]",
+            "argumentnames": "[\"number or text\"]",
+            "argumentdefaults": "[\"\"]",
+            "warp": "false"
+          }
+        },
+        "bz=_8kqqK.gbZs!WJBS/": {
+          "opcode": "data_changevariableby",
+          "next": "0kf=LWQJec`vk(9h!j+d",
+          "parent": "D]pO3B9mMpc*Lm9iZuc`",
+          "inputs": {
+            "VALUE": [
+              3,
+              "0Cs}l2_:+Ne:ciw5xlC7",
+              [
+                4,
+                "-"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "health",
+              "veQbT17Shb$F$!wT^%D)"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "fH+@=oX?*?H}C4F|C?]=": {
+          "opcode": "argument_reporter_string_number",
+          "next": null,
+          "parent": "0Cs}l2_:+Ne:ciw5xlC7",
+          "inputs": {},
+          "fields": {
+            "VALUE": [
+              "number or text",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "0Cs}l2_:+Ne:ciw5xlC7": {
+          "opcode": "operator_multiply",
+          "next": null,
+          "parent": "bz=_8kqqK.gbZs!WJBS/",
+          "inputs": {
+            "NUM1": [
+              3,
+              "fH+@=oX?*?H}C4F|C?]=",
+              [
+                4,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                4,
+                "-1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "1O7-8gPd_3TF0_RylxlC": {
+          "opcode": "control_create_clone_of",
+          "next": null,
+          "parent": "B|cy=wHsT:0:I+,,N)}Y",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "L.K:OX4J)-A.f1vKBrMM"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "L.K:OX4J)-A.f1vKBrMM": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "1O7-8gPd_3TF0_RylxlC",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "$3$!BAni]zk2cs5pB[C.": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "5{d@,}5%3;XjO:=B0tvn",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "B|cy=wHsT:0:I+,,N)}Y"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Uhp6dz[N7@+(5|TF*ta7": {
+          "opcode": "event_whenflagclicked",
+          "next": null,
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 93,
+          "y": 1743
+        },
+        "B|cy=wHsT:0:I+,,N)}Y": {
+          "opcode": "control_wait",
+          "next": "1O7-8gPd_3TF0_RylxlC",
+          "parent": "$3$!BAni]zk2cs5pB[C.",
+          "inputs": {
+            "DURATION": [
+              3,
+              "3lrbVrMj1(t*jNI^u4PE",
+              [
+                5,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "s}3}C3=s5VhTA}ON#Tk8": {
+          "opcode": "data_setvariableto",
+          "next": "5{d@,}5%3;XjO:=B0tvn",
+          "parent": null,
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1000"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "Level",
+              "f?tV%{xYBsEg^sbB2V@y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 484,
+          "y": 1760
+        },
+        "3lrbVrMj1(t*jNI^u4PE": {
+          "opcode": "operator_divide",
+          "next": null,
+          "parent": "B|cy=wHsT:0:I+,,N)}Y",
+          "inputs": {
+            "NUM1": [
+              3,
+              [
+                12,
+                "Level",
+                "f?tV%{xYBsEg^sbB2V@y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "NUM2": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "V/;IUIXC1jK)?9q-NRq(": {
+          "opcode": "control_start_as_clone",
+          "next": "kj@,Em=gVu-thEW-;lSC",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 821,
+          "y": 1496
+        },
+        "a3-PzP}]MF~PPcpn$ev4": {
+          "opcode": "data_setvariableto",
+          "next": ".6^;)E%GLobp(D-=uz_S",
+          "parent": "kj@,Em=gVu-thEW-;lSC",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "4"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        ".6^;)E%GLobp(D-=uz_S": {
+          "opcode": "data_setvariableto",
+          "next": "p||5JK5@?SAnYQ*BH2r%",
+          "parent": "a3-PzP}]MF~PPcpn$ev4",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "damage",
+              "gP_r2S@SE:wl*EDfs+ge"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "p||5JK5@?SAnYQ*BH2r%": {
+          "opcode": "data_hidevariable",
+          "next": "pA)y%[1S)3=H[NEBmntZ",
+          "parent": ".6^;)E%GLobp(D-=uz_S",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "damage",
+              "gP_r2S@SE:wl*EDfs+ge"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "pA)y%[1S)3=H[NEBmntZ": {
+          "opcode": "data_hidevariable",
+          "next": "Q?3tD#-U1B+gDwkp[3:D",
+          "parent": "p||5JK5@?SAnYQ*BH2r%",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Q?3tD#-U1B+gDwkp[3:D": {
+          "opcode": "motion_gotoxy",
+          "next": "Gz[JrEFC%Z}F~l(vNMAb",
+          "parent": "pA)y%[1S)3=H[NEBmntZ",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                "-250"
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                "-150"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Gz[JrEFC%Z}F~l(vNMAb": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "Q?3tD#-U1B+gDwkp[3:D",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "7x]?N%M]g*r{?:y+7}dn"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "7x]?N%M]g*r{?:y+7}dn": {
+          "opcode": "motion_pointtowards",
+          "next": "^vAYrSQFQoMi8en;Ev$!",
+          "parent": "Gz[JrEFC%Z}F~l(vNMAb",
+          "inputs": {
+            "TOWARDS": [
+              1,
+              "A:?,?ehXt25/3DRAn.,7"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "A:?,?ehXt25/3DRAn.,7": {
+          "opcode": "motion_pointtowards_menu",
+          "next": null,
+          "parent": "7x]?N%M]g*r{?:y+7}dn",
+          "inputs": {},
+          "fields": {
+            "TOWARDS": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "^vAYrSQFQoMi8en;Ev$!": {
+          "opcode": "motion_movesteps",
+          "next": "n4%#Bwli4vE(|cgdcDz]",
+          "parent": "7x]?N%M]g*r{?:y+7}dn",
+          "inputs": {
+            "STEPS": [
+              3,
+              [
+                12,
+                "enemy_speed",
+                "o3*L/_Dox;Ru7`.rRMZ,"
+              ],
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "n4%#Bwli4vE(|cgdcDz]": {
+          "opcode": "control_if_else",
+          "next": "[cP4iM7#hS(;kx[iXDdF",
+          "parent": "^vAYrSQFQoMi8en;Ev$!",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "r(K?.Ex8ej34sR1xI4`+"
+            ],
+            "SUBSTACK": [
+              2,
+              "jakO!#bl.MTa+kF3m|#B"
+            ],
+            "SUBSTACK2": [
+              2,
+              "UuCS]i5@NmGB?%^xa$p#"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "r(K?.Ex8ej34sR1xI4`+": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "n4%#Bwli4vE(|cgdcDz]",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "^/j$-:PoHo_12x-5mX1K",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "20"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "^/j$-:PoHo_12x-5mX1K": {
+          "opcode": "sensing_distanceto",
+          "next": null,
+          "parent": "r(K?.Ex8ej34sR1xI4`+",
+          "inputs": {
+            "DISTANCETOMENU": [
+              1,
+              "o`CfY:y_B=5k6ZlvV2}^"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "o`CfY:y_B=5k6ZlvV2}^": {
+          "opcode": "sensing_distancetomenu",
+          "next": null,
+          "parent": "^/j$-:PoHo_12x-5mX1K",
+          "inputs": {},
+          "fields": {
+            "DISTANCETOMENU": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "jakO!#bl.MTa+kF3m|#B": {
+          "opcode": "control_if",
+          "next": "o-QdyN$?06VuA4GeZn/r",
+          "parent": "n4%#Bwli4vE(|cgdcDz]",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "7~$aG~?Ec]7=mk8v#]{T"
+            ],
+            "SUBSTACK": [
+              2,
+              "^cf0q*es8{uYGO;QeD`#"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "7~$aG~?Ec]7=mk8v#]{T": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "jakO!#bl.MTa+kF3m|#B",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "$}q0)re=JJ^$2s2y+]+:",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "40"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "$}q0)re=JJ^$2s2y+]+:": {
+          "opcode": "sensing_distanceto",
+          "next": null,
+          "parent": "7~$aG~?Ec]7=mk8v#]{T",
+          "inputs": {
+            "DISTANCETOMENU": [
+              1,
+              "0fcCZm8.+b4sF^jEdzw7"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "0fcCZm8.+b4sF^jEdzw7": {
+          "opcode": "sensing_distancetomenu",
+          "next": null,
+          "parent": "$}q0)re=JJ^$2s2y+]+:",
+          "inputs": {},
+          "fields": {
+            "DISTANCETOMENU": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "^cf0q*es8{uYGO;QeD`#": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "jakO!#bl.MTa+kF3m|#B",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "5"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "o-QdyN$?06VuA4GeZn/r": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "jakO!#bl.MTa+kF3m|#B",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "UuCS]i5@NmGB?%^xa$p#": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "n4%#Bwli4vE(|cgdcDz]",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "[cP4iM7#hS(;kx[iXDdF": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "n4%#Bwli4vE(|cgdcDz]",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "AbOeM:I6fQ*~]0M{erQ%"
+            ],
+            "SUBSTACK": [
+              2,
+              "b.GXcTpM%t?b?u-p==(+"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "AbOeM:I6fQ*~]0M{erQ%": {
+          "opcode": "sensing_touchingobject",
+          "next": null,
+          "parent": "[cP4iM7#hS(;kx[iXDdF",
+          "inputs": {
+            "TOUCHINGOBJECTMENU": [
+              1,
+              "Em-/f0)2U#*+hozc$kIe"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Em-/f0)2U#*+hozc$kIe": {
+          "opcode": "sensing_touchingobjectmenu",
+          "next": null,
+          "parent": "AbOeM:I6fQ*~]0M{erQ%",
+          "inputs": {},
+          "fields": {
+            "TOUCHINGOBJECTMENU": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "b.GXcTpM%t?b?u-p==(+": {
+          "opcode": "event_broadcast",
+          "next": "xl.myMpP5]K@MLtm4@EZ",
+          "parent": "[cP4iM7#hS(;kx[iXDdF",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "damage",
+                ";YfZLN#p+TKqwl^-Ahcl"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "xl.myMpP5]K@MLtm4@EZ": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "b.GXcTpM%t?b?u-p==(+",
+          "inputs": {
+            "@A6X`Vs5VJ45kQzLv:J8": [
+              3,
+              [
+                12,
+                "damage",
+                "gP_r2S@SE:wl*EDfs+ge"
+              ],
+              [
+                10,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "damage %s",
+            "argumentids": "[\"@A6X`Vs5VJ45kQzLv:J8\"]",
+            "warp": "false"
+          }
+        },
+        "kj@,Em=gVu-thEW-;lSC": {
+          "opcode": "looks_setsizeto",
+          "next": "a3-PzP}]MF~PPcpn$ev4",
+          "parent": "V/;IUIXC1jK)?9q-NRq(",
+          "inputs": {
+            "SIZE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "5{d@,}5%3;XjO:=B0tvn": {
+          "opcode": "data_setvariableto",
+          "next": "$3$!BAni]zk2cs5pB[C.",
+          "parent": "s}3}C3=s5VhTA}ON#Tk8",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "number",
+              "tO^XIBFW_|Ncn(T_nX[p"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "Fa/4.mhqWJ#8)me3GUoZ": {
+          "opcode": "sensing_touchingobject",
+          "next": null,
+          "parent": "SS#ZV)3bXas+`2{R]Zcr",
+          "inputs": {
+            "TOUCHINGOBJECTMENU": [
+              1,
+              "YZ0F]rYrqLuRP,?q/B_!"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "YZ0F]rYrqLuRP,?q/B_!": {
+          "opcode": "sensing_touchingobjectmenu",
+          "next": null,
+          "parent": "Fa/4.mhqWJ#8)me3GUoZ",
+          "inputs": {},
+          "fields": {
+            "TOUCHINGOBJECTMENU": [
+              "Sprite3",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "SS#ZV)3bXas+`2{R]Zcr": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "CONDITION": [
+              2,
+              "Fa/4.mhqWJ#8)me3GUoZ"
+            ],
+            "SUBSTACK": [
+              2,
+              "x^/[U]KM-!#.g7zL]QG0"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 280,
+          "y": 2538
+        },
+        "x^/[U]KM-!#.g7zL]QG0": {
+          "opcode": "data_changevariableby",
+          "next": null,
+          "parent": "SS#ZV)3bXas+`2{R]Zcr",
+          "inputs": {
+            "VALUE": [
+              3,
+              [
+                12,
+                "weapon_level",
+                "}M`DUyqvvAMPA{EM7.2h"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "Level",
+              "f?tV%{xYBsEg^sbB2V@y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "N05}-:V^FMi/t6fw%Jd7": {
+          "opcode": "looks_setsizeto",
+          "next": "olMn]TqEck/!6ei2`-|1",
+          "parent": null,
+          "inputs": {
+            "SIZE": [
+              1,
+              [
+                4,
+                "100"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 753,
+          "y": 587
+        },
+        "olMn]TqEck/!6ei2`-|1": {
+          "opcode": "data_setvariableto",
+          "next": "l{grrU4?RXlMO2?P;~t]",
+          "parent": "N05}-:V^FMi/t6fw%Jd7",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "4"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "l{grrU4?RXlMO2?P;~t]": {
+          "opcode": "data_setvariableto",
+          "next": "emj6_Ha0^41L?EeG*!w@",
+          "parent": "olMn]TqEck/!6ei2`-|1",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "damage",
+              "gP_r2S@SE:wl*EDfs+ge"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "emj6_Ha0^41L?EeG*!w@": {
+          "opcode": "data_hidevariable",
+          "next": "{c6YDF9p}94Af`v6r7a7",
+          "parent": "l{grrU4?RXlMO2?P;~t]",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "damage",
+              "gP_r2S@SE:wl*EDfs+ge"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "{c6YDF9p}94Af`v6r7a7": {
+          "opcode": "data_hidevariable",
+          "next": "2dxG#mTnHYbF[okJP~)!",
+          "parent": "emj6_Ha0^41L?EeG*!w@",
+          "inputs": {},
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "2dxG#mTnHYbF[okJP~)!": {
+          "opcode": "motion_gotoxy",
+          "next": "^4URfpb5isx6_)Xzog}k",
+          "parent": "{c6YDF9p}94Af`v6r7a7",
+          "inputs": {
+            "X": [
+              1,
+              [
+                4,
+                "-250"
+              ]
+            ],
+            "Y": [
+              1,
+              [
+                4,
+                "-150"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "^4URfpb5isx6_)Xzog}k": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "2dxG#mTnHYbF[okJP~)!",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "cwtVyhhq;Ah7_.3]QdR["
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "cwtVyhhq;Ah7_.3]QdR[": {
+          "opcode": "motion_pointtowards",
+          "next": "2*=/0r~iRP.t`+4fofwQ",
+          "parent": "^4URfpb5isx6_)Xzog}k",
+          "inputs": {
+            "TOWARDS": [
+              1,
+              "6$1RV@N(TK60iCdOQJlr"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "6$1RV@N(TK60iCdOQJlr": {
+          "opcode": "motion_pointtowards_menu",
+          "next": null,
+          "parent": "cwtVyhhq;Ah7_.3]QdR[",
+          "inputs": {},
+          "fields": {
+            "TOWARDS": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "2*=/0r~iRP.t`+4fofwQ": {
+          "opcode": "motion_movesteps",
+          "next": "}u0Fj,oTa.ONjXT=_:?g",
+          "parent": "cwtVyhhq;Ah7_.3]QdR[",
+          "inputs": {
+            "STEPS": [
+              3,
+              [
+                12,
+                "enemy_speed",
+                "o3*L/_Dox;Ru7`.rRMZ,"
+              ],
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "}u0Fj,oTa.ONjXT=_:?g": {
+          "opcode": "control_if_else",
+          "next": ":wkde[(S$x`BU3~?6_sD",
+          "parent": "2*=/0r~iRP.t`+4fofwQ",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "AOBqIu7*cNU-lw0jYl[("
+            ],
+            "SUBSTACK": [
+              2,
+              "H;uZRm[/!hS[iAM~F2*X"
+            ],
+            "SUBSTACK2": [
+              2,
+              "a1E*66=2OOF6e0q#~S-J"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "AOBqIu7*cNU-lw0jYl[(": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "}u0Fj,oTa.ONjXT=_:?g",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "TwvrCyl)V?RX.qAmLvKU",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "20"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "TwvrCyl)V?RX.qAmLvKU": {
+          "opcode": "sensing_distanceto",
+          "next": null,
+          "parent": "AOBqIu7*cNU-lw0jYl[(",
+          "inputs": {
+            "DISTANCETOMENU": [
+              1,
+              "K|:1}ePX`@c1,Uc}:rzG"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "K|:1}ePX`@c1,Uc}:rzG": {
+          "opcode": "sensing_distancetomenu",
+          "next": null,
+          "parent": "TwvrCyl)V?RX.qAmLvKU",
+          "inputs": {},
+          "fields": {
+            "DISTANCETOMENU": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "H;uZRm[/!hS[iAM~F2*X": {
+          "opcode": "control_if",
+          "next": "o_[1dKR{CZ4|pX2E=_YF",
+          "parent": "}u0Fj,oTa.ONjXT=_:?g",
+          "inputs": {
+            "CONDITION": [
+              2,
+              ",0klWs7KN8j1.ooe5DSC"
+            ],
+            "SUBSTACK": [
+              2,
+              "OwXjchHzY;k^p}+pVRW*"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        ",0klWs7KN8j1.ooe5DSC": {
+          "opcode": "operator_gt",
+          "next": null,
+          "parent": "H;uZRm[/!hS[iAM~F2*X",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              "SWwHSn_C:DEkW[AyG{1@",
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "40"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "SWwHSn_C:DEkW[AyG{1@": {
+          "opcode": "sensing_distanceto",
+          "next": null,
+          "parent": ",0klWs7KN8j1.ooe5DSC",
+          "inputs": {
+            "DISTANCETOMENU": [
+              1,
+              "UL$u4MA+C.^/Bp81bPFQ"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "UL$u4MA+C.^/Bp81bPFQ": {
+          "opcode": "sensing_distancetomenu",
+          "next": null,
+          "parent": "SWwHSn_C:DEkW[AyG{1@",
+          "inputs": {},
+          "fields": {
+            "DISTANCETOMENU": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "OwXjchHzY;k^p}+pVRW*": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "H;uZRm[/!hS[iAM~F2*X",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "5"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "o_[1dKR{CZ4|pX2E=_YF": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "H;uZRm[/!hS[iAM~F2*X",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "3"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "a1E*66=2OOF6e0q#~S-J": {
+          "opcode": "data_setvariableto",
+          "next": null,
+          "parent": "}u0Fj,oTa.ONjXT=_:?g",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "enemy_speed",
+              "o3*L/_Dox;Ru7`.rRMZ,"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        ":wkde[(S$x`BU3~?6_sD": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "}u0Fj,oTa.ONjXT=_:?g",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "p:Z$J+y$cxpnxh;b=fl-"
+            ],
+            "SUBSTACK": [
+              2,
+              "7LFLf@N%?0/FbOWl3Rm+"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "p:Z$J+y$cxpnxh;b=fl-": {
+          "opcode": "sensing_touchingobject",
+          "next": null,
+          "parent": ":wkde[(S$x`BU3~?6_sD",
+          "inputs": {
+            "TOUCHINGOBJECTMENU": [
+              1,
+              "Oc`#87!#o_!jg?w*@sW%"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Oc`#87!#o_!jg?w*@sW%": {
+          "opcode": "sensing_touchingobjectmenu",
+          "next": null,
+          "parent": "p:Z$J+y$cxpnxh;b=fl-",
+          "inputs": {},
+          "fields": {
+            "TOUCHINGOBJECTMENU": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "7LFLf@N%?0/FbOWl3Rm+": {
+          "opcode": "event_broadcast",
+          "next": "I1sedLBanA.LDwAY6=s2",
+          "parent": ":wkde[(S$x`BU3~?6_sD",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "damage",
+                ";YfZLN#p+TKqwl^-Ahcl"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "I1sedLBanA.LDwAY6=s2": {
+          "opcode": "procedures_call",
+          "next": null,
+          "parent": "7LFLf@N%?0/FbOWl3Rm+",
+          "inputs": {
+            "@A6X`Vs5VJ45kQzLv:J8": [
+              3,
+              [
+                12,
+                "damage",
+                "gP_r2S@SE:wl*EDfs+ge"
+              ],
+              [
+                10,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false,
+          "mutation": {
+            "tagName": "mutation",
+            "children": [],
+            "proccode": "damage %s",
+            "argumentids": "[\"@A6X`Vs5VJ45kQzLv:J8\"]",
+            "warp": "false"
+          }
+        },
+        ")h?Bqu37oO3HzxOZ-mXl": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": null,
+          "inputs": {
+            "CONDITION": [
+              2,
+              "v`DK=#6dHzCVvjyOr9F!"
+            ],
+            "SUBSTACK": [
+              2,
+              "FkiD8j`OFzE|h#`wu7+%"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 169,
+          "y": 2284
+        },
+        "v`DK=#6dHzCVvjyOr9F!": {
+          "opcode": "sensing_touchingobject",
+          "next": null,
+          "parent": ")h?Bqu37oO3HzxOZ-mXl",
+          "inputs": {
+            "TOUCHINGOBJECTMENU": [
+              1,
+              "xWXwSPT6VkIqf38WF)e~"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "xWXwSPT6VkIqf38WF)e~": {
+          "opcode": "sensing_touchingobjectmenu",
+          "next": null,
+          "parent": "v`DK=#6dHzCVvjyOr9F!",
+          "inputs": {},
+          "fields": {
+            "TOUCHINGOBJECTMENU": [
+              "Sprite3",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "FkiD8j`OFzE|h#`wu7+%": {
+          "opcode": "data_changevariableby",
+          "next": null,
+          "parent": ")h?Bqu37oO3HzxOZ-mXl",
+          "inputs": {
+            "VALUE": [
+              3,
+              [
+                12,
+                "weapon_level",
+                "}M`DUyqvvAMPA{EM7.2h"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "Level",
+              "f?tV%{xYBsEg^sbB2V@y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "oC!a[%pvg2sL:?9}[HxK": {
+          "opcode": "looks_hide",
+          "next": null,
+          "parent": "jm%;djU3H(=p5^W*j4pN",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "costume1",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "d2405c9f88da7fd056d98978e6e7c3e1",
+          "md5ext": "d2405c9f88da7fd056d98978e6e7c3e1.svg",
+          "rotationCenterX": 33.16715603707726,
+          "rotationCenterY": 27.50705657151599
+        }
+      ],
+      "sounds": [
+        {
+          "name": "pop",
+          "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+          "dataFormat": "wav",
+          "format": "",
+          "rate": 44100,
+          "sampleCount": 1032,
+          "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 3,
+      "visible": false,
+      "x": -38.19058594127552,
+      "y": -23.022651422700427,
+      "size": 100,
+      "direction": 58.916923901813334,
+      "draggable": false,
+      "rotationStyle": "all around"
+    },
+    {
+      "isStage": false,
+      "name": "Sprite3",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "{2)Oe+WD5j*2[@vI{Q)*": {
+          "opcode": "event_whenflagclicked",
+          "next": "U(3L%T!A0H0?XUz|=#a.",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 171,
+          "y": 463
+        },
+        "3}YT1Xiwot@6oA|!21(J": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "y.!XtkexPq`M!KA^6X^8",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "YXJ:aG=%R/A5?*Mmgvs^"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "YXJ:aG=%R/A5?*Mmgvs^": {
+          "opcode": "control_if_else",
+          "next": null,
+          "parent": "3}YT1Xiwot@6oA|!21(J",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "MR;`x7FFLKv/j9#P]rtA"
+            ],
+            "SUBSTACK": [
+              2,
+              "cu((zm$xcFr8AHYC=a@="
+            ],
+            "SUBSTACK2": [
+              2,
+              "`,|h`S(@N/Aj{z!-/AyX"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "MR;`x7FFLKv/j9#P]rtA": {
+          "opcode": "sensing_mousedown",
+          "next": null,
+          "parent": "YXJ:aG=%R/A5?*Mmgvs^",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "1;@1H1Z_Z$t.=QVeYtV0": {
+          "opcode": "motion_movesteps",
+          "next": "mb^wyKj$W};x80m0~d*!",
+          "parent": "S45e`@v!wRw[.AVrbIp]",
+          "inputs": {
+            "STEPS": [
+              1,
+              [
+                4,
+                "5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "S45e`@v!wRw[.AVrbIp]": {
+          "opcode": "motion_pointtowards",
+          "next": "1;@1H1Z_Z$t.=QVeYtV0",
+          "parent": "cu((zm$xcFr8AHYC=a@=",
+          "inputs": {
+            "TOWARDS": [
+              1,
+              "prK/wio=Vpc-|D;pL^@i"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "prK/wio=Vpc-|D;pL^@i": {
+          "opcode": "motion_pointtowards_menu",
+          "next": null,
+          "parent": "S45e`@v!wRw[.AVrbIp]",
+          "inputs": {},
+          "fields": {
+            "TOWARDS": [
+              "Sprite2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "cu((zm$xcFr8AHYC=a@=": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "YXJ:aG=%R/A5?*Mmgvs^",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "S45e`@v!wRw[.AVrbIp]"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "mb^wyKj$W};x80m0~d*!": {
+          "opcode": "control_if",
+          "next": "C[V2%r^+mWT=_-*M3r;V",
+          "parent": "1;@1H1Z_Z$t.=QVeYtV0",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "9`7Iqbc6ejJ1g|.JXGvv"
+            ],
+            "SUBSTACK": [
+              2,
+              "K86R}A|y{.wu~,^+f,Sl"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "9`7Iqbc6ejJ1g|.JXGvv": {
+          "opcode": "sensing_touchingobject",
+          "next": null,
+          "parent": "mb^wyKj$W};x80m0~d*!",
+          "inputs": {
+            "TOUCHINGOBJECTMENU": [
+              1,
+              "296AyC;k31~mR6LHqWit"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "296AyC;k31~mR6LHqWit": {
+          "opcode": "sensing_touchingobjectmenu",
+          "next": null,
+          "parent": "9`7Iqbc6ejJ1g|.JXGvv",
+          "inputs": {},
+          "fields": {
+            "TOUCHINGOBJECTMENU": [
+              "_edge_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "K86R}A|y{.wu~,^+f,Sl": {
+          "opcode": "control_delete_this_clone",
+          "next": null,
+          "parent": "mb^wyKj$W};x80m0~d*!",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "U*j7Ooc3i_N*x@_T,$0(": {
+          "opcode": "motion_pointtowards",
+          "next": null,
+          "parent": "`,|h`S(@N/Aj{z!-/AyX",
+          "inputs": {
+            "TOWARDS": [
+              1,
+              "7DXHm`CoitJLo00H=LFT"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "7DXHm`CoitJLo00H=LFT": {
+          "opcode": "motion_pointtowards_menu",
+          "next": null,
+          "parent": "U*j7Ooc3i_N*x@_T,$0(",
+          "inputs": {},
+          "fields": {
+            "TOWARDS": [
+              "Sprite2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "`,|h`S(@N/Aj{z!-/AyX": {
+          "opcode": "motion_goto",
+          "next": "U*j7Ooc3i_N*x@_T,$0(",
+          "parent": "YXJ:aG=%R/A5?*Mmgvs^",
+          "inputs": {
+            "TO": [
+              1,
+              "3)_{5ZJlAIg|tC[I(/PO"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "3)_{5ZJlAIg|tC[I(/PO": {
+          "opcode": "motion_goto_menu",
+          "next": null,
+          "parent": "`,|h`S(@N/Aj{z!-/AyX",
+          "inputs": {},
+          "fields": {
+            "TO": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "C[V2%r^+mWT=_-*M3r;V": {
+          "opcode": "control_if",
+          "next": null,
+          "parent": "mb^wyKj$W};x80m0~d*!",
+          "inputs": {
+            "CONDITION": [
+              2,
+              "Ss;QT#;r!^_g)U%gG{Cd"
+            ],
+            "SUBSTACK": [
+              2,
+              "s5W2]9O[OOqdPs[.gHNR"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Ss;QT#;r!^_g)U%gG{Cd": {
+          "opcode": "sensing_touchingobject",
+          "next": null,
+          "parent": "C[V2%r^+mWT=_-*M3r;V",
+          "inputs": {
+            "TOUCHINGOBJECTMENU": [
+              1,
+              "hvo`PjeMpT5I];=fB%(S"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "hvo`PjeMpT5I];=fB%(S": {
+          "opcode": "sensing_touchingobjectmenu",
+          "next": null,
+          "parent": "Ss;QT#;r!^_g)U%gG{Cd",
+          "inputs": {},
+          "fields": {
+            "TOUCHINGOBJECTMENU": [
+              "Sprite2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "qF5{CV,HNUos,/$w|=Vu": {
+          "opcode": "control_delete_this_clone",
+          "next": null,
+          "parent": "G46FAuK}A].V{Aiguck+",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "y.!XtkexPq`M!KA^6X^8": {
+          "opcode": "control_start_as_clone",
+          "next": "3}YT1Xiwot@6oA|!21(J",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 558,
+          "y": 484
+        },
+        "%`~*!7d*aG!77k=#r39y": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "*=g#8!f#LlVh5ndNB8~N",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "Yov.n2_[Z:G*PyhdJ2RS"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Yov.n2_[Z:G*PyhdJ2RS": {
+          "opcode": "control_if",
+          "next": ":M#E+XqF?yH0sMIn+z_P",
+          "parent": "%`~*!7d*aG!77k=#r39y",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "mGqQHeynwiN}GL7{h!_o"
+            ],
+            "CONDITION": [
+              2,
+              "+wCnp^DZ:iP~iys6=HNn"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "mGqQHeynwiN}GL7{h!_o": {
+          "opcode": "control_create_clone_of",
+          "next": "I#=v?vQ0(C[SP*86)Ju/",
+          "parent": "Yov.n2_[Z:G*PyhdJ2RS",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "+HCRhx;$L-r@]}le:6U{"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "+HCRhx;$L-r@]}le:6U{": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "mGqQHeynwiN}GL7{h!_o",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "I#=v?vQ0(C[SP*86)Ju/": {
+          "opcode": "motion_goto",
+          "next": "q:6!zn$cnypW#,Bp0ZNd",
+          "parent": "mGqQHeynwiN}GL7{h!_o",
+          "inputs": {
+            "TO": [
+              1,
+              "Dg2oo1rG.=@2:+qM!ewE"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "Dg2oo1rG.=@2:+qM!ewE": {
+          "opcode": "motion_goto_menu",
+          "next": null,
+          "parent": "I#=v?vQ0(C[SP*86)Ju/",
+          "inputs": {},
+          "fields": {
+            "TO": [
+              "Sprite1",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "q:6!zn$cnypW#,Bp0ZNd": {
+          "opcode": "motion_pointtowards",
+          "next": null,
+          "parent": "I#=v?vQ0(C[SP*86)Ju/",
+          "inputs": {
+            "TOWARDS": [
+              1,
+              "eS:xA8Tf+UPd5d-b1OwJ"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "eS:xA8Tf+UPd5d-b1OwJ": {
+          "opcode": "motion_pointtowards_menu",
+          "next": null,
+          "parent": "q:6!zn$cnypW#,Bp0ZNd",
+          "inputs": {},
+          "fields": {
+            "TOWARDS": [
+              "Sprite2",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "+wCnp^DZ:iP~iys6=HNn": {
+          "opcode": "operator_equals",
+          "next": null,
+          "parent": "Yov.n2_[Z:G*PyhdJ2RS",
+          "inputs": {
+            "OPERAND1": [
+              3,
+              [
+                12,
+                "weapon_alive",
+                "DjTa[,|r9Uy3d}rFi=Do"
+              ],
+              [
+                10,
+                ""
+              ]
+            ],
+            "OPERAND2": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "zG8@C(U6Z7v}?1i_[HWL": {
+          "opcode": "data_setvariableto",
+          "next": "9IOi6u`4D{z?@f5kM,t[",
+          "parent": null,
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "weapon_alive",
+              "DjTa[,|r9Uy3d}rFi=Do"
+            ]
+          },
+          "shadow": false,
+          "topLevel": true,
+          "x": 169,
+          "y": 770
+        },
+        ":M#E+XqF?yH0sMIn+z_P": {
+          "opcode": "looks_switchcostumeto",
+          "next": null,
+          "parent": "Yov.n2_[Z:G*PyhdJ2RS",
+          "inputs": {
+            "COSTUME": [
+              3,
+              [
+                12,
+                "weapon_level",
+                "}M`DUyqvvAMPA{EM7.2h"
+              ],
+              "x||Lp5(3R6NML!x0IBLO"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "x||Lp5(3R6NML!x0IBLO": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": ":M#E+XqF?yH0sMIn+z_P",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "9",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "s5W2]9O[OOqdPs[.gHNR": {
+          "opcode": "event_broadcast",
+          "next": "E7-j^DXZ8[:{t3n?g9aS",
+          "parent": "C[V2%r^+mWT=_-*M3r;V",
+          "inputs": {
+            "BROADCAST_INPUT": [
+              1,
+              [
+                11,
+                "kill",
+                "zMl/Z~B;lFd]S`vjIP5}"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "E7-j^DXZ8[:{t3n?g9aS": {
+          "opcode": "looks_changesizeby",
+          "next": "G46FAuK}A].V{Aiguck+",
+          "parent": "s5W2]9O[OOqdPs[.gHNR",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "*=g#8!f#LlVh5ndNB8~N": {
+          "opcode": "looks_switchcostumeto",
+          "next": "%`~*!7d*aG!77k=#r39y",
+          "parent": "9IOi6u`4D{z?@f5kM,t[",
+          "inputs": {
+            "COSTUME": [
+              3,
+              [
+                12,
+                "weapon_level",
+                "}M`DUyqvvAMPA{EM7.2h"
+              ],
+              "$akihIKQO6ny9m:E0~j5"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "$akihIKQO6ny9m:E0~j5": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "*=g#8!f#LlVh5ndNB8~N",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "9",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "9IOi6u`4D{z?@f5kM,t[": {
+          "opcode": "data_setvariableto",
+          "next": "*=g#8!f#LlVh5ndNB8~N",
+          "parent": "zG8@C(U6Z7v}?1i_[HWL",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                10,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "weapon_level",
+              "}M`DUyqvvAMPA{EM7.2h"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "G46FAuK}A].V{Aiguck+": {
+          "opcode": "data_changevariableby",
+          "next": "qF5{CV,HNUos,/$w|=Vu",
+          "parent": "E7-j^DXZ8[:{t3n?g9aS",
+          "inputs": {
+            "VALUE": [
+              3,
+              [
+                12,
+                "weapon_level",
+                "}M`DUyqvvAMPA{EM7.2h"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "Level",
+              "f?tV%{xYBsEg^sbB2V@y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "U(3L%T!A0H0?XUz|=#a.": {
+          "opcode": "looks_hide",
+          "next": null,
+          "parent": "{2)Oe+WD5j*2[@vI{Q)*",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "name": "1",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "bde4abde022fed511063525564a49c21",
+          "md5ext": "bde4abde022fed511063525564a49c21.svg",
+          "rotationCenterX": 8.99997765073951,
+          "rotationCenterY": 15.81676259479957
+        },
+        {
+          "name": "2",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "5c87f9e61f73c94dcdd64f9d92acc225",
+          "md5ext": "5c87f9e61f73c94dcdd64f9d92acc225.svg",
+          "rotationCenterX": 10.109540569433534,
+          "rotationCenterY": 27.06269677139767
+        },
+        {
+          "name": "3",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "2fcc7014694d90a8f1c5b107bd61d9cb",
+          "md5ext": "2fcc7014694d90a8f1c5b107bd61d9cb.svg",
+          "rotationCenterX": 5.969997406005859,
+          "rotationCenterY": 15.981249999999989
+        },
+        {
+          "name": "4",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "58fb0d867a37066e3b9d0d8ad37b0e18",
+          "md5ext": "58fb0d867a37066e3b9d0d8ad37b0e18.svg",
+          "rotationCenterX": 5.969997406005859,
+          "rotationCenterY": 17.366407096424695
+        },
+        {
+          "name": "5",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "e19c2fa22c8e5cb1583cd01f48c4383e",
+          "md5ext": "e19c2fa22c8e5cb1583cd01f48c4383e.svg",
+          "rotationCenterX": 5.969997406005859,
+          "rotationCenterY": 15.981249999999989
+        },
+        {
+          "name": "6",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "4a997d3ded3ec8b3538fa2818a6d0423",
+          "md5ext": "4a997d3ded3ec8b3538fa2818a6d0423.svg",
+          "rotationCenterX": 5.969997406005859,
+          "rotationCenterY": 15.981249999999989
+        },
+        {
+          "name": "7",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "5a23b87a1a44c9dd0f82ff7ebf77cfef",
+          "md5ext": "5a23b87a1a44c9dd0f82ff7ebf77cfef.svg",
+          "rotationCenterX": 5.969997406005859,
+          "rotationCenterY": 15.981249999999989
+        },
+        {
+          "name": "8",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "2707105425d8116be094497c9aae315e",
+          "md5ext": "2707105425d8116be094497c9aae315e.svg",
+          "rotationCenterX": 47.21166343439276,
+          "rotationCenterY": 58.22854144095342
+        },
+        {
+          "name": "9",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "91cf74e4a02881a39d12571ae22adb32",
+          "md5ext": "91cf74e4a02881a39d12571ae22adb32.svg",
+          "rotationCenterX": 11.442495028177888,
+          "rotationCenterY": 30.630729166666697
+        },
+        {
+          "name": "costume2",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "efa1619ec67239448c717a57422130f3",
+          "md5ext": "efa1619ec67239448c717a57422130f3.svg",
+          "rotationCenterX": 0,
+          "rotationCenterY": 0
+        }
+      ],
+      "sounds": [
+        {
+          "name": "pop",
+          "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+          "dataFormat": "wav",
+          "format": "",
+          "rate": 44100,
+          "sampleCount": 1032,
+          "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 2,
+      "visible": false,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": -121.08307609818664,
+      "draggable": false,
+      "rotationStyle": "all around"
+    },
+    {
+      "isStage": false,
+      "name": "Robot",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "HDLBD9;U!{:U]/0Lg%2w": {
+          "opcode": "event_whenflagclicked",
+          "next": "wu_be?w75Q#|:~Ig%#-g",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 612,
+          "y": 191
+        },
+        "wu_be?w75Q#|:~Ig%#-g": {
+          "opcode": "looks_hide",
+          "next": "mxaOrPT^xC`TJ=0i{2Cd",
+          "parent": "HDLBD9;U!{:U]/0Lg%2w",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "mxaOrPT^xC`TJ=0i{2Cd": {
+          "opcode": "looks_setsizeto",
+          "next": null,
+          "parent": "wu_be?w75Q#|:~Ig%#-g",
+          "inputs": {
+            "SIZE": [
+              1,
+              [
+                4,
+                "40"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 3,
+      "costumes": [
+        {
+          "name": "Robot-a",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "36f8292b942f57120a910c0cec1f318e",
+          "md5ext": "36f8292b942f57120a910c0cec1f318e.svg",
+          "rotationCenterX": 58.44040786180267,
+          "rotationCenterY": 95.79979917361628
+        },
+        {
+          "name": "Robot-b",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "e422b196ee732f28c3c942356eba11cc",
+          "md5ext": "e422b196ee732f28c3c942356eba11cc.svg",
+          "rotationCenterX": 55.442543885282845,
+          "rotationCenterY": 96.58879942566811
+        },
+        {
+          "name": "Robot-c",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "321ba95d591b1bddbbe7ad7baea2b34b",
+          "md5ext": "321ba95d591b1bddbbe7ad7baea2b34b.svg",
+          "rotationCenterX": 62.61885234361475,
+          "rotationCenterY": 96.97427621034126
+        },
+        {
+          "name": "Robot-d",
+          "bitmapResolution": 1,
+          "dataFormat": "svg",
+          "assetId": "0ca160fae445c305172fce82897e9a76",
+          "md5ext": "0ca160fae445c305172fce82897e9a76.svg",
+          "rotationCenterX": 59,
+          "rotationCenterY": 95
+        }
+      ],
+      "sounds": [
+        {
+          "name": "Computer Beep",
+          "assetId": "28c76b6bebd04be1383fe9ba4933d263",
+          "dataFormat": "wav",
+          "rate": 44100,
+          "sampleCount": 38144,
+          "md5ext": "28c76b6bebd04be1383fe9ba4933d263.wav"
+        },
+        {
+          "name": "Collect",
+          "assetId": "32514c51e03db680e9c63857b840ae78",
+          "dataFormat": "wav",
+          "rate": 22050,
+          "sampleCount": 14225,
+          "md5ext": "32514c51e03db680e9c63857b840ae78.wav"
+        },
+        {
+          "name": "Buzz Whir",
+          "assetId": "d4f76ded6bccd765958d15b63804de55",
+          "dataFormat": "wav",
+          "rate": 44100,
+          "sampleCount": 36148,
+          "md5ext": "d4f76ded6bccd765958d15b63804de55.wav"
+        }
+      ],
+      "volume": 100,
+      "layerOrder": 4,
+      "visible": false,
+      "x": 7,
+      "y": 19,
+      "size": 40,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [
+    {
+      "id": "o3*L/_Dox;Ru7`.rRMZ,",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "enemy_speed"
+      },
+      "spriteName": null,
+      "value": "0",
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 5,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "X$!3P;n=zmR=Z)PWA9,[",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "score"
+      },
+      "spriteName": null,
+      "value": 4,
+      "width": 0,
+      "height": 0,
+      "x": 4,
+      "y": 2,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "veQbT17Shb$F$!wT^%D)",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "health"
+      },
+      "spriteName": null,
+      "value": 0,
+      "width": 0,
+      "height": 0,
+      "x": 2,
+      "y": 29,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "gP_r2S@SE:wl*EDfs+ge",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "damage"
+      },
+      "spriteName": null,
+      "value": "3",
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 57,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "f?tV%{xYBsEg^sbB2V@y",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "Level"
+      },
+      "spriteName": null,
+      "value": "1000",
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 57,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "E|}jv?f*QH-|]xlgc/?q_xposition",
+      "mode": "default",
+      "opcode": "motion_xposition",
+      "params": {},
+      "spriteName": "Sprite2",
+      "value": 93.15958470746986,
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 85,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "}M`DUyqvvAMPA{EM7.2h",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "weapon_level"
+      },
+      "spriteName": null,
+      "value": 0,
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 85,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "DjTa[,|r9Uy3d}rFi=Do",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "weapon_alive"
+      },
+      "spriteName": null,
+      "value": 0,
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 85,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "tO^XIBFW_|Ncn(T_nX[p",
+      "mode": "default",
+      "opcode": "data_variable",
+      "params": {
+        "VARIABLE": "number"
+      },
+      "spriteName": null,
+      "value": "1",
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 85,
+      "visible": false,
+      "sliderMin": 0,
+      "sliderMax": 100,
+      "isDiscrete": true
+    },
+    {
+      "id": "yevVR9{=McYVDt3BSk,/",
+      "mode": "list",
+      "opcode": "data_listcontents",
+      "params": {
+        "LIST": "healthem"
+      },
+      "spriteName": null,
+      "value": [],
+      "width": 0,
+      "height": 0,
+      "x": 155,
+      "y": 5,
+      "visible": false
+    },
+    {
+      "id": "D^}k%T@D^:#e(I?EJNeX",
+      "mode": "list",
+      "opcode": "data_listcontents",
+      "params": {
+        "LIST": "number"
+      },
+      "spriteName": null,
+      "value": [],
+      "width": 0,
+      "height": 0,
+      "x": 5,
+      "y": 113,
+      "visible": false
+    }
+  ],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "15.0.2-revert-react-context-menu-static-init.1",
+    "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+  }
+}

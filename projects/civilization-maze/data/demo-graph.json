@@ -1,0 +1,198 @@
+{
+  "title": "文明迷宫",
+  "subtitle": "真实关系生成的可玩文明图谱",
+  "source": "lu-xun",
+  "target": "su-shi",
+  "maxGraphSteps": 6,
+  "verifiedAt": "2026-08-23",
+  "stats": {
+    "persons": "135万+",
+    "resources": "数百万",
+    "relations": "实时图计算",
+    "providers": 28
+  },
+  "people": [
+    {
+      "id": "lu-xun",
+      "name": "鲁迅",
+      "aliases": ["周树人", "豫才"],
+      "era": "近现代",
+      "years": "1881—1936",
+      "roomCode": "MR·1881·X5XI",
+      "description": "作家、翻译家与古籍辑佚者。这间房通往他笔述、辑录或共同编纂的真实馆藏。",
+      "uri": "http://data.library.sh.cn/entity/person/x5xiy94zid7u351t"
+    },
+    {
+      "id": "yu-yu",
+      "name": "虞预",
+      "aliases": ["虞預"],
+      "era": "西晋",
+      "years": "生卒年未详",
+      "roomCode": "MR·JIN·FFAO",
+      "description": "西晋史学家。他所撰的《会稽典录》在后世不断被辑佚、重刊，成为这座迷宫的时间竖井。",
+      "uri": "http://data.library.sh.cn/entity/person/ffaoafslar46apzt"
+    },
+    {
+      "id": "tao-zongyi",
+      "name": "陶宗仪",
+      "aliases": ["陶宗儀"],
+      "era": "元末明初",
+      "years": "1329—约1412",
+      "roomCode": "MR·YUAN·REB5",
+      "description": "学者、藏书家与文献编纂者。他编纂的丛书把相隔数百年的著者放进同一座书库。",
+      "uri": "http://data.library.sh.cn/entity/person/reb5qozhwa0wwrxm"
+    },
+    {
+      "id": "su-shi",
+      "name": "苏轼",
+      "aliases": ["苏东坡", "子瞻"],
+      "era": "北宋",
+      "years": "1037—1101",
+      "roomCode": "MR·SONG·FIA6",
+      "description": "文学家、书法家、画家。《志林》中的文字穿过丛书、版本与馆藏，成为本局终点。",
+      "uri": "http://data.library.sh.cn/entity/person/fia6wo2nwkdcrjll"
+    },
+    {
+      "id": "zhou-zuoren",
+      "name": "周作人",
+      "aliases": ["知堂", "周遐寿"],
+      "era": "近现代",
+      "years": "1885—1967",
+      "roomCode": "MR·1885·GNNS",
+      "description": "作家、翻译家。他口译、鲁迅笔述的《红星佚史》形成了一条真实的旁支。",
+      "uri": "http://data.library.sh.cn/entity/person/gnns75ump2l2m73z"
+    },
+    {
+      "id": "zheng-zhenduo",
+      "name": "郑振铎",
+      "aliases": ["西谛", "郑振鐸"],
+      "era": "近现代",
+      "years": "1898—1958",
+      "roomCode": "MR·1898·R8N2",
+      "description": "作家、文献学家与藏书家。他与鲁迅共编的《北京笺谱》是一道有精确索书号的门。",
+      "uri": "http://data.library.sh.cn/entity/person/r8n229a1cconzsxh"
+    }
+  ],
+  "doors": [
+    {
+      "id": "huiji-codex",
+      "title": "会稽典录二卷存疑一卷",
+      "titleTraditional": "會稽典錄二卷存疑一卷",
+      "kind": "book",
+      "date": "古籍辑佚本",
+      "edition": "会稽郡故书杂集本",
+      "creators": "晋虞预撰；鲁迅（周树人）辑",
+      "note": "鲁迅辑录虞预所撰的会稽地方文献，一道门同时连接近代与西晋。",
+      "connects": ["lu-xun", "yu-yu"],
+      "evidence": {
+        "level": "instance",
+        "status": "已核验古籍实例与责任者",
+        "instanceUri": "http://data.library.sh.cn/gj/resource/instance/yat3nphtyybgm48i",
+        "itemUri": null,
+        "holding": "上海图书馆古籍知识库",
+        "holdingUri": null,
+        "shelfMark": "史20908054",
+        "identifier": "史20908054",
+        "sourceGraph": "http://gj.library.sh.cn/graph/instance",
+        "personGraph": "http://mr.library.sh.cn/graph/person",
+        "retrievedAt": "2026-08-23"
+      }
+    },
+    {
+      "id": "huiji-shunzhi",
+      "title": "会稽典录",
+      "titleTraditional": "會稽典錄",
+      "kind": "book",
+      "date": "顺治三年",
+      "edition": "顺治三年本·6册",
+      "creators": "虞预撰；陶宗仪编；陶珽重辑",
+      "note": "虞预撰述的《会稽典录》经陶宗仪编入丛书，在顺治本中保留下来。",
+      "connects": ["yu-yu", "tao-zongyi"],
+      "evidence": {
+        "level": "item",
+        "status": "已核验馆藏单件",
+        "instanceUri": "http://data.library.sh.cn/gj/resource/instance/7s1ox6jblmsgm7ga",
+        "itemUri": "http://data.library.sh.cn/gj/resource/item/xlzpeu2ab5l3plop",
+        "holding": "美国哈佛大学燕京图书馆",
+        "holdingUri": "http://data.library.sh.cn/entity/organization/cd28iznz1h25z0ef",
+        "shelfMark": "T/9100/0122/(061)",
+        "identifier": "urn-3:FHCL:22928965",
+        "sourceGraph": "http://gj.library.sh.cn/graph/instance + /graph/item",
+        "personGraph": "http://mr.library.sh.cn/graph/person",
+        "retrievedAt": "2026-08-23"
+      }
+    },
+    {
+      "id": "zhilin",
+      "title": "志林",
+      "titleTraditional": "志林",
+      "kind": "book",
+      "date": "顺治三年",
+      "edition": "顺治三年本·丛部",
+      "creators": "苏轼撰；陶宗仪编；陶珽重辑",
+      "note": "陶宗仪把苏轼所撰《志林》编入丛书，使一位元末明初编者与北宋作者在馆藏实例中相连。",
+      "connects": ["tao-zongyi", "su-shi"],
+      "evidence": {
+        "level": "item",
+        "status": "已核验馆藏单件",
+        "instanceUri": "http://data.library.sh.cn/gj/resource/instance/bbx2vwij2ipi6th6",
+        "itemUri": "http://data.library.sh.cn/gj/resource/item/yi7e30kwpexywaod",
+        "holding": "美国哈佛大学燕京图书馆",
+        "holdingUri": "http://data.library.sh.cn/entity/organization/cd28iznz1h25z0ef",
+        "shelfMark": "T/9100/0122/(027)",
+        "identifier": "urn-3:FHCL:22928940",
+        "sourceGraph": "http://gj.library.sh.cn/graph/instance + /graph/item",
+        "personGraph": "http://mr.library.sh.cn/graph/person",
+        "retrievedAt": "2026-08-23"
+      }
+    },
+    {
+      "id": "red-star",
+      "title": "红星佚史",
+      "titleTraditional": "紅星佚史",
+      "kind": "book",
+      "date": "光绪",
+      "edition": "说部丛书本",
+      "creators": "英国哈葛德撰；周作人口译；鲁迅笔述",
+      "note": "这是鲁迅与周作人在翻译实践中形成的一条可核验协作关系。",
+      "connects": ["lu-xun", "zhou-zuoren"],
+      "evidence": {
+        "level": "instance",
+        "status": "已核验古籍实例与责任者",
+        "instanceUri": "http://data.library.sh.cn/gj/resource/instance/2c7w5flwq3jssj8a",
+        "itemUri": "http://data.library.sh.cn/gj/resource/item/td3mxqul8mrgw6c8",
+        "holding": "上海图书馆古籍知识库",
+        "holdingUri": null,
+        "shelfMark": "子71738202",
+        "identifier": "子71738202",
+        "sourceGraph": "http://gj.library.sh.cn/graph/instance + /graph/item",
+        "personGraph": "http://mr.library.sh.cn/graph/person",
+        "retrievedAt": "2026-08-23"
+      }
+    },
+    {
+      "id": "beijing-letter-paper",
+      "title": "北京笺谱",
+      "titleTraditional": "北京箋譜",
+      "kind": "book",
+      "date": "1958年",
+      "edition": "1958年刻本·6册",
+      "creators": "周树人、郑振铎编",
+      "note": "一道保留了 DOI、索书号与馆藏机构的上图古籍之门。",
+      "connects": ["lu-xun", "zheng-zhenduo"],
+      "evidence": {
+        "level": "item",
+        "status": "已核验馆藏单件",
+        "instanceUri": "http://data.library.sh.cn/gj/resource/instance/bm4pngzf2hax8vvm",
+        "itemUri": "http://data.library.sh.cn/gj/resource/item/sdv11h6dfxos8cwe",
+        "holding": "上海图书馆",
+        "holdingUri": "http://data.library.sh.cn/entity/organization/brvqlrg8y55v1b5q",
+        "shelfMark": "線普493721-26；線普493727-32",
+        "identifier": "STGJ014534",
+        "sourceGraph": "http://gj.library.sh.cn/graph/instance + /graph/item",
+        "personGraph": "http://mr.library.sh.cn/graph/person",
+        "retrievedAt": "2026-08-23"
+      }
+    }
+  ]
+}

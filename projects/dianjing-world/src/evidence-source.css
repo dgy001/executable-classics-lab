@@ -1,0 +1,53 @@
+/* The dossier starts with the text and one catalogue citation. */
+.evidence-document.evidence-document-compact { padding-top: 26px; }
+.evidence-source-overview { min-width: 0; }
+.evidence-source-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 28px; }
+.evidence-source-heading > div { min-width: 0; }
+.evidence-source-heading p { margin: 0 0 12px; color: #c37d60; font-size: 11px; letter-spacing: .2em; }
+.evidence-source-heading h1 { margin: 0 0 12px; color: #f0dfbd; font: 400 clamp(32px, 3.4vw, 48px)/1.15 "FZKai-Z03", "Kaiti SC", serif; overflow-wrap: anywhere; }
+.evidence-source-heading span { color: #c3ae8a; font-size: 14px; line-height: 1.6; }
+.evidence-source-heading > button, .evidence-source-text > button { border: 0; border-bottom: 1px solid #ba896045; padding: 8px 0; color: #d1aa7b; background: transparent; font: inherit; font-size: 12px; cursor: pointer; }
+.evidence-source-heading > button { flex: none; }
+.evidence-source-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, .38fr); gap: clamp(24px, 4vw, 56px); }
+.evidence-source-text { min-width: 0; }
+.evidence-source-text > header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.evidence-source-text h2, .evidence-source-citation h2 { margin: 0; color: #d5b78a; font-size: 12px; font-weight: 400; letter-spacing: .14em; }
+.evidence-source-text > header > span { color: #a89374; font-size: 11px; }
+.evidence-source-text blockquote { max-height: clamp(210px, 32vh, 320px); margin: 0; padding-right: 16px; overflow: auto; color: #e5d5b7; font: 400 17px/2 "Songti SC", "STSong", serif; white-space: pre-wrap; overflow-wrap: anywhere; scrollbar-width: thin; scrollbar-color: #a5694270 transparent; }
+.evidence-source-text.is-expanded blockquote { max-height: none; overflow: visible; }
+.evidence-source-text > button { margin-top: 12px; }
+.evidence-source-text > button[hidden] { display: none; }
+.evidence-source-citation { min-width: 0; border-left: 1px solid #bd946640; padding-left: 26px; }
+.evidence-source-citation h2 { margin-bottom: 20px; }
+.evidence-source-citation h3 { margin: 12px 0 10px; color: #e8d6b5; font: 400 24px/1.4 "Songti SC", "STSong", serif; overflow-wrap: anywhere; }
+.evidence-source-citation p { margin: 0 0 14px; color: #b7a281; font-size: 12px; line-height: 1.8; overflow-wrap: anywhere; }
+.evidence-source-citation .evidence-citation-provider { color: #ceb084; }
+.evidence-source-citation a { display: inline-block; margin: 0 0 16px; color: #d49a71; font-size: 12px; text-decoration: none; border-bottom: 1px solid #ba896045; padding-bottom: 5px; }
+.evidence-source-citation small { display: block; color: #a38e70; font-size: 11px; line-height: 1.8; }
+.evidence-source-citation .evidence-citation-note { margin: 14px 0 0; font-size: 11px; color: #a38e70; }
+.evidence-audit-drawer { margin-top: 28px; border-top: 1px solid #bd946630; border-bottom: 1px solid #bd946630; }
+.evidence-audit-drawer > summary { position: relative; display: flex; align-items: center; gap: 20px; padding: 18px 30px 18px 0; cursor: pointer; list-style: none; }
+.evidence-audit-drawer > summary::-webkit-details-marker { display: none; }
+.evidence-audit-drawer > summary::after { content: "+"; position: absolute; right: 0; color: #bc8c63; font-size: 20px; }
+.evidence-audit-drawer[open] > summary::after { content: "−"; }
+.evidence-audit-drawer > summary > span { color: #c6b08c; font-size: 12px; }
+.evidence-audit-drawer > summary > small { color: #988368; font-size: 11px; }
+.evidence-audit-meta { color: #a38e70; font-size: 11px; line-height: 2; overflow-wrap: anywhere; }
+.evidence-audit-drawer .evidence-chain { width: 100%; padding-bottom: 20px; }
+.evidence-document-compact > .evidence-unseal { margin-top: 48px; }
+.evidence-source-heading > button:focus-visible, .evidence-source-text > button:focus-visible,
+.evidence-source-text blockquote:focus-visible, .evidence-source-citation a:focus-visible,
+.evidence-audit-drawer > summary:focus-visible { outline: 1px solid #d49a71; outline-offset: 5px; }
+@media (max-width: 700px) {
+ .evidence-document.evidence-document-compact { padding-top: 24px; }
+ .evidence-source-heading { gap: 16px; margin-bottom: 26px; align-items: flex-start; }
+ .evidence-source-heading > button { font-size: 11px; }
+ .evidence-source-heading span { font-size: 13px; }
+ .evidence-source-columns { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+ .evidence-source-text blockquote { font-size: 16px; max-height: 300px; padding-right: 8px; }
+ .evidence-source-text.is-expanded blockquote { max-height: none; }
+ .evidence-source-citation { border-left: 0; border-top: 1px solid #bd946630; padding: 22px 0 0; }
+ .evidence-source-citation h2 { margin-bottom: 14px; }
+ .evidence-audit-drawer > summary { display: grid; gap: 8px; }
+ .evidence-document-compact > .evidence-unseal { margin-top: 36px; }
+}

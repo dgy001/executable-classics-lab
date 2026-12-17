@@ -1,0 +1,283 @@
+.gallery {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.editBtn {
+  font: inherit;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: background 120ms;
+}
+
+.editBtn:hover { background: var(--bg); }
+
+.deleteBtn {
+  font: inherit;
+  font-size: 13px;
+  color: #fff;
+  background: #c0392b;
+  border: 1px solid #a93226;
+  border-radius: 8px;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: opacity 120ms;
+}
+
+.deleteBtn:disabled { opacity: 0.45; cursor: not-allowed; }
+.deleteBtn:not(:disabled):hover { background: #a93226; }
+
+.title {
+  font-size: 22px;
+  margin: 0;
+  color: var(--ink);
+}
+
+.count {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Orientation filter — small segmented chips (全部 / 横屏 / 竖屏). */
+.orientFilter {
+  display: inline-flex;
+  align-self: center;
+  gap: 2px;
+  padding: 2px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.orientChip {
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.orientChip:hover { color: var(--ink); }
+
+.orientChipOn {
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 480px) {
+  .orientChip { font-size: 11px; padding: 4px 8px; }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 120ms, box-shadow 120ms;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  padding: 0;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.cardSelected {
+  border-color: #c0392b;
+  /* Use outline rather than an inset box-shadow: the card has
+     overflow:hidden + rounded corners, which clips an inset shadow
+     unevenly (the bottom edge renders thicker/cut). outline sits
+     outside the border box, follows the radius, and isn't clipped. */
+  outline: 2px solid #c0392b;
+  outline-offset: -1px;
+}
+
+.checkbox {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.checkboxOn {
+  background: #c0392b;
+  border-color: #a93226;
+}
+
+.cover {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg);
+  object-fit: cover;
+  display: block;
+}
+
+.coverPlaceholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, var(--bg) 0%, var(--pill) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.body {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  /* Fill the card's stretched height (grid stretches all cards to the
+     tallest in the row) so the meta row can pin to the bottom edge. */
+  flex: 1;
+}
+
+.cardTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  width: 100%;
+  /* Long root titles wrap to at most two lines, then ellipsize. */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.cardMeta {
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  align-items: baseline;
+  width: 100%;
+  gap: 10px;
+  white-space: nowrap;
+  margin-top: auto;
+}
+
+/* Node count sits at the row head; let it shrink/ellipsize if very long. */
+.cardMeta > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+/* Time is pushed to the row tail via auto left margin — robust regardless
+   of how the flex container sizes (doesn't rely on justify-content +
+   full-width quirks). flex-shrink:0 keeps it whole. */
+.cardMeta > span:last-child {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: var(--muted);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .gallery { padding: 4px; gap: 12px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+  .body { padding: 8px 10px; }
+  .cardTitle { font-size: 13px; }
+  .cardMeta { font-size: 11px; }
+  .title { font-size: 18px; }
+  /* Header can wrap so the edit-mode action buttons don't overflow on a
+     narrow screen; the buttons themselves shrink to a compact size. */
+  .header { flex-wrap: wrap; gap: 8px; }
+  .headerActions { gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .editBtn { font-size: 12px; padding: 4px 9px; border-radius: 7px; }
+  .deleteBtn { font-size: 12px; padding: 4px 9px; border-radius: 7px; }
+  /* Smaller selection checkbox on cards. */
+  .checkbox { width: 19px; height: 19px; font-size: 11px; top: 6px; left: 6px; }
+}
+
+@media (max-width: 420px) {
+  .editBtn, .deleteBtn { font-size: 11px; padding: 3px 8px; }
+  .headerActions { gap: 5px; }
+}
+
+/* Infinite-scroll sentinel: a thin strip below the grid that
+   IntersectionObserver watches; renders the loader text when fetching the
+   next page. */
+.sentinel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  color: var(--muted);
+  font-size: 12px;
+}

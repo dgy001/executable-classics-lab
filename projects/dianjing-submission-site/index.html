@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#15120f" />
+    <meta name="description" content="典境：让古籍里的动作真正发生。" />
+    <title>典境｜古籍可运行体验</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">典境</a>
+      <nav aria-label="主导航">
+        <a href="#experience">体验</a>
+        <a href="#data">数据</a>
+        <a href="#about">说明</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">上海图书馆开放数据竞赛｜应用开发与智能体</p>
+          <h1 id="hero-title">古籍不是只能被阅读，<br />它也可以被进入。</h1>
+          <p class="lead">输入一则典故或一段古文，《典境》从原典中读出人物、动作与因果，把沉睡的文字转译成可见、可感、可参与的文化现场。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">进入三段体验</a>
+            <a class="button button-ghost" href="#data">查看数据证据</a>
+          </div>
+          <p class="hero-note">从原典出发 · 生成可以进入的文化现场</p>
+        </div>
+        <figure class="hero-visual">
+          <img src="./assets/hongmen-wide.png" alt="鸿门宴场景，人物处于宴席与舞剑的紧张现场" />
+          <figcaption><span>《鸿门宴》</span><span>同一秒，五种处境</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="thesis" aria-label="作品主张">
+        <p>我们真正要生成的，不是一张图或一个答案，而是典籍发生的“现场”。</p>
+        <p>经过多轮形式探索，我们最终选择三种最适合古籍内容的现场：可操作的像素关卡、可切换的多角色叙事、可观看的皮影微剧。</p>
+        <p><strong>版本说明：</strong>提交版将三种文化现场固化为打开即用的范例；完整生成模式需要后端实时理解原典、生成素材并装配交互，运行时间更长，因此采用独立测试入口。</p>
+      </section>
+
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">同一条转译链路｜三种文化现场</p>
+          <h2 id="experience-title">让古籍从文字，重新成为一次发生</h2>
+          <p>三种体验不是三件做好的成品，而是《典境》选定的三套现场生成范式。系统先识别原典，再抽取人物、物件、时序与因果，最后按内容特征生成适合操作、探索或观看的现场；换一篇古文，现场也会随之重新生长。</p>
+        </div>
+
+        <article class="module module-featured">
+          <div class="module-copy">
+            <span class="module-index">01 / COMPILE</span>
+            <h3>先找到原典，再长出玩法</h3>
+            <p>识别典故名、白话线索或原文片段，抽取人物、物件、动作与顺序，再转化为点击、选择、计时与排序。</p>
+            <p class="boundary">现场范式一：把原典中的步骤与因果变成可操作的关卡。《负荆请罪》是本次生成实例；更换原文后，场景、素材与玩法规则都会重新生成。</p>
+            <a class="text-link" href="./compiler/">进入古籍运行编译器 <span>↗</span></a>
+          </div>
+          <img src="./assets/compiler.png" alt="古籍运行编译器界面" />
+        </article>
+
+        <div class="module-grid">
+          <article class="module">
+            <div class="module-copy">
+              <span class="module-index">02 / PERSPECTIVE</span>
+              <h3>同一幅画，切换不同角色</h3>
+              <p>刘邦看见危险却不懂暗号；范增知道计划却不能替项羽决定。角色一换，可见信息与判断随之改变。</p>
+              <p class="boundary">现场范式二：让读者站进不同人物的位置。《鸿门宴》是本次生成实例；人物、信息边界与关键时刻均由输入文本重新组织。</p>
+              <a class="text-link" href="./scene/">进入多角色现场 <span>↗</span></a>
+            </div>
+            <img src="./assets/world.png" alt="鸿门宴多角色现场界面" />
+          </article>
+
+          <article class="module">
+            <div class="module-copy">
+              <span class="module-index">03 / MOTION</span>
+              <h3>十五秒，让古画开始呼吸</h3>
+              <p>不用生成视频，由 SVG、Web Animations 与 Web Audio 在浏览器中实时驱动人物、镜头和环境声。</p>
+              <p class="boundary">现场范式三：把叙事节奏变成可观看的皮影表演。《鸿门宴》是本次生成实例；演员、场景、动作与节奏都可由另一篇原典重新编排。</p>
+              <a class="text-link" href="./motion/">观看微动画样片 <span>↗</span></a>
+            </div>
+            <img src="./assets/microplay.png" alt="鸿门宴浏览器微动画界面" />
+          </article>
+        </div>
+      </section>
+
+      <section class="data-section" id="data" aria-labelledby="data-title">
+        <div class="data-intro">
+          <p class="eyebrow">官方开放数据接入</p>
+          <h2 id="data-title">创意可以生成，事实必须有锚点</h2>
+          <p>统一入口接入上海图书馆古籍知识库的作品目录记录，为《史记》相关体验建立可核对的书目 URI。当前只用于目录身份与来源约束，不声称这些记录提供《鸿门宴》全文或完成版本校勘。</p>
+          <div class="data-status" aria-live="polite">
+            <span class="status-dot"></span>
+            <span id="data-status-text">正在读取本地官方数据快照…</span>
+          </div>
+        </div>
+        <div class="record-list" id="record-list">
+          <article class="record-card">
+            <span>上海图书馆古籍知识库</span>
+            <h3>唐荆川先生批点史记</h3>
+            <code>work/h34xp7fjqaxgy3ri</code>
+          </article>
+          <article class="record-card">
+            <span>上海图书馆古籍知识库</span>
+            <h3>唐荆川批选史记</h3>
+            <code>work/zu5jdpokmq74r2ov</code>
+          </article>
+          <article class="record-card">
+            <span>上海图书馆古籍知识库</span>
+            <h3>史记榷参</h3>
+            <code>work/gb12ev653tnz6qq5</code>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow">事实与演绎边界</p>
+        <div class="about-grid">
+          <h2>让每一次发生，<br />都能回到原文。</h2>
+          <div>
+            <p><strong>原文层：</strong>《史记·项羽本纪》《梦溪笔谈·活板》节选用于原型演示。</p>
+            <p><strong>数据层：</strong>上海图书馆古籍知识库作品题名与 URI 用于来源锚定。</p>
+            <p><strong>演绎层：</strong>画面、光线、停顿、声音和交互规则属于数字化重构。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>典境</span>
+      <span>匿名评审版 · 2026</span>
+    </footer>
+    <script src="./script.js" defer></script>
+  </body>
+</html>

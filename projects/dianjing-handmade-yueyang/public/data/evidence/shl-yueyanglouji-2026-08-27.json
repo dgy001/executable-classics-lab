@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "provider": "上海图书馆开放数据",
+  "dataset": "古籍知识库 · 古籍普查目录",
+  "retrievedDate": "2026-08-27",
+  "work": {
+    "title": "岳陽樓記",
+    "uri": "http://data.library.sh.cn/gj/resource/work/wougskzd677nbvqa",
+    "matchStatus": "normalized_exact_unique",
+    "acceptedVariants": ["岳阳楼记", "岳陽樓記"]
+  },
+  "instances": [
+    {
+      "title": "岳陽樓記",
+      "uri": "http://data.library.sh.cn/gj/resource/instance/a0qenpw8say26rth",
+      "edition": "清乾隆八年（1743）刻石清道光拓本",
+      "temporalValue": "清乾隆八年(1743),清道光",
+      "extent": "1册",
+      "responsibility": [
+        { "person": "范仲淹", "dynasty": "宋", "role": "撰", "uri": "http://data.library.sh.cn/entity/person/d91t839bpzovnjcf" },
+        { "person": "張照", "dynasty": "清", "role": "書", "uri": "http://data.library.sh.cn/entity/person/n0vsh4l7ibxblp4d" }
+      ],
+      "source": "古籍普查目錄",
+      "item": {
+        "uri": "http://data.library.sh.cn/gj/resource/item/tuns2cg4id2yow7m",
+        "shelfMark": "391.1/159",
+        "heldBy": "湖南省圖書館",
+        "heldByUri": "http://data.library.sh.cn/entity/organization/md2zkvoe3np0o238"
+      }
+    },
+    {
+      "title": "岳陽樓記",
+      "uri": "http://data.library.sh.cn/gj/resource/instance/nh83of3njmg5i380",
+      "edition": "清乾隆八年（1743）刻石清道光拓本",
+      "temporalValue": "清乾隆八年(1743),清道光",
+      "extent": "1册",
+      "responsibility": [
+        { "person": "范仲淹", "dynasty": "宋", "role": "撰", "uri": "http://data.library.sh.cn/entity/person/d91t839bpzovnjcf" },
+        { "person": "張照", "dynasty": "清", "role": "書", "uri": "http://data.library.sh.cn/entity/person/n0vsh4l7ibxblp4d" }
+      ],
+      "source": "古籍普查目錄",
+      "item": {
+        "uri": "http://data.library.sh.cn/gj/resource/item/fvmnf2wejp1rynhg",
+        "shelfMark": "391.1/159",
+        "heldBy": "湖南省圖書館",
+        "heldByUri": "http://data.library.sh.cn/entity/organization/md2zkvoe3np0o238"
+      }
+    }
+  ],
+  "claimBoundary": "作品与版本目录记录不等于逐句页级见证。PDF 资源接口按简繁题名查询均返回 total=0，因此当前不展示古籍原页。",
+  "provenance": {
+    "workEndpoint": "https://data1.library.sh.cn/gj/webapi/works",
+    "workInfoEndpoint": "https://data1.library.sh.cn/gj/webapi/workInfo",
+    "instanceEndpoint": "https://data1.library.sh.cn/gj/webapi/instances",
+    "instanceInfoEndpoint": "https://data1.library.sh.cn/gj/webapi/instanceInfo",
+    "itemsEndpoint": "https://data1.library.sh.cn/gj/webapi/items",
+    "rawCatalogSha256": "a610a8c9b8c71392d1356f2832188f2cbb4e6c3831d6f2c60cec0a5ea3de9ac3",
+    "workInfoSha256": "b73bc4fd18b24f669068376ed4ffc7dfcbabc20677e6980a88935dbdeab52858",
+    "credentialPersisted": false
+  }
+}

@@ -1,0 +1,106 @@
+/* Keep the map proportional; size the surrounding UI from the real viewport. */
+.play-page {
+  --play-height: 100vh;
+  --panel-height: calc(var(--play-height) - 90px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  height: var(--play-height);
+  min-height: 0;
+  overflow: hidden;
+}
+@supports (height: 100dvh) {
+  .play-page { --play-height: 100dvh; }
+}
+.play-page .game-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.play-page .game-topbar {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) auto;
+  gap: 12px;
+  height: auto;
+  min-height: 58px;
+}
+.play-page .game-topbar .brand,
+.play-page .game-topbar .brand > span:last-child { min-width: 0; }
+.play-page .game-topbar .brand { width: auto; }
+.play-page .game-topbar .brand-seal { flex-shrink: 0; }
+.play-page .game-topbar .brand small,
+.play-page .game-topbar .brand strong,
+.play-page .quest-title strong { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.play-page .header-actions { align-items: center; white-space: nowrap; }
+.play-page .game-shell .world-workbench {
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 8px;
+  height: auto;
+  min-width: 0;
+  padding: 0 8px 8px;
+}
+.play-page .game-shell .world-frame {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+.play-page .game-shell .world { flex: none; }
+.play-page .map-objective { flex-shrink: 0; }
+.play-page .memory-ribbon {
+  position: static;
+  transform: none;
+  max-width: 100%;
+}
+.play-page .story-onboarding,
+.play-page .memory-review {
+  position: fixed;
+  z-index: 40;
+  inset: calc(58px + env(safe-area-inset-top)) 0 0;
+  padding: 12px max(12px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+}
+.play-page .story-onboarding .story-scroll {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  width: min(860px, 100%);
+  max-height: var(--panel-height);
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.play-page .story-reading { min-height: 0; padding: 22px 25px 12px; overflow: auto; overscroll-behavior: contain; }
+.play-page .story-actions { justify-content: flex-end; padding: 12px 25px 18px; border-top: 1px solid rgba(97, 62, 27, .22); }
+.play-page .memory-review-card { max-height: var(--panel-height); }
+.play-page .universal-result {
+  position: fixed;
+  z-index: 40;
+  max-height: var(--panel-height);
+}
+.play-page .universal-result .result-scroll { display: block; overflow: auto; }
+.play-page .game-action-panel {
+  position: fixed;
+  z-index: 35;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: calc(64px + env(safe-area-inset-bottom));
+  max-height: calc(var(--play-height) - 140px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+}
+@media (max-width: 1200px) {
+  .play-page .game-time { display: none; }
+}
+@media (max-width: 1000px) {
+  .play-page .game-topbar { grid-template-columns: minmax(0, 1fr) auto; }
+  .play-page .quest-title { display: none; }
+  .play-page .map-objective { position: static; width: calc(100% - 16px); margin: 8px; padding: 8px 11px; box-shadow: none; }
+  .play-page .map-objective strong { font-size: 16px; }
+  .play-page .map-objective .dock-hint { font-size: 11px; }
+  .play-page .game-phase-track { top: 8px; right: auto; bottom: auto; left: 50%; width: min(390px, calc(100% - 16px)); transform: translateX(-50%); }
+}
+@media (max-width: 760px) {
+  .play-page .game-topbar { gap: 8px; padding: 7px 12px; }
+  .play-page .story-reading { padding: 18px 16px 10px; }
+  .play-page .story-actions { padding: 12px 16px 16px; }
+  .play-page .story-actions .story-next { width: 100%; min-width: 0; }
+  .play-page .story-goal { grid-template-columns: 1fr; gap: 6px; }
+  .play-page .game-action-panel { right: 12px; width: calc(100% - 24px); }
+  .play-page .memory-ribbon { width: 100%; }
+  .play-page .memory-ribbon li { justify-content: center; flex-wrap: wrap; }
+}

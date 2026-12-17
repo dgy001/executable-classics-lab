@@ -1,0 +1,525 @@
+/* Wrapper that consumes available height in fullscreen mode and centres the
+   stage. In normal mode it just lets the stage take full width. The wrapper
+   provides a *bounded* box (both width and height in fullscreen, only width
+   in normal mode) that the stage fits into via aspect-ratio. */
+.stageWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
+  /* Critical: the stage uses aspect-ratio with both max-width:100% and
+     max-height:100%; for that browsers need the wrapper to NOT stretch the
+     stage. align/justify center already prevents stretching. */
+}
+
+.stage {
+  position: relative;
+  /* Take the smaller of (wrapper width, wrapper height × 16/9) — done by
+     declaring both dimension caps and letting aspect-ratio mediate. */
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  max-width: 100%;
+  max-height: 100%;
+  /* Without min-width:0, flex children sometimes refuse to shrink below
+     content size. */
+  min-width: 0;
+  min-height: 0;
+  background: var(--bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Portrait canvases: 9:16 instead of the default 16:9. The wrapper's
+   max-width/max-height caps still mediate so the stage fits its box. */
+.stagePortrait {
+  aspect-ratio: 9 / 16;
+}
+
+/* Marker class added to stageWrap in fullscreen so mobile portrait rules can
+   exclude the fullscreen case (where the stage must still fit the screen). */
+.fullscreenWrap {}
+
+/* Mobile: on an INTERACTIVE stage, long-press is our drilldown gesture, so
+   suppress iOS Safari's long-press text-selection / copy callout across the
+   whole stage surface (the image + any text near the press). Read-only /
+   preview stages keep selection so viewers can still copy + save. The
+   `:not(.stageReadOnly)` guard scopes this to interactive canvases. */
+@media (max-width: 720px) {
+  .stage:not(.stageReadOnly) {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  /* Mobile portrait: let the 9:16 stage fill the available WIDTH and take its
+     natural tall height instead of being capped by viewport height (which
+     shrinks it and leaves pillarbox whitespace on the sides). The window now
+     scrolls, so a tall stage is fine. Fullscreen keeps the height cap so the
+     whole page still fits the screen. */
+  .stageWrap:not(.fullscreenWrap) .stagePortrait {
+    max-height: none;
+  }
+}
+
+/* Scene transitions — driven by `key={node.hash}` on the stage so each new
+   node is a fresh DOM element with the entrance animation re-applied. */
+.stage.enterDrill {
+  animation: drillIn 560ms cubic-bezier(0.16, 0.84, 0.28, 1) both;
+}
+
+.stage.enterUp {
+  animation: drillOut 380ms cubic-bezier(0.22, 0.8, 0.32, 1) both;
+}
+
+.stage.enterFade {
+  animation: fadeIn 260ms ease-out both;
+}
+
+@keyframes drillIn {
+  /* Zoom into the click point: start as a tiny bright pinhole at
+     (originX,originY), rush outward to fill the stage with a slight
+     overshoot so the "diving in" reads with impact. transform-origin is set
+     inline to the click point. */
+  0% {
+    opacity: 0;
+    transform: scale(0.02);
+    filter: blur(10px) brightness(1.25);
+  }
+  55% {
+    opacity: 1;
+    filter: blur(0) brightness(1.06);
+  }
+  82% {
+    transform: scale(1.035);
+    filter: none;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: none;
+  }
+}
+
+@keyframes drillOut {
+  /* Coming back up the breadcrumb: pull out from a slight zoom-in. */
+  0% { opacity: 0; transform: scale(1.16); filter: blur(3px); }
+  100% { opacity: 1; transform: scale(1); filter: none; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.stageClickable { cursor: crosshair; }
+.stageBusy      { cursor: wait; }
+.stageReadOnly  { cursor: default; }
+
+.image, .imageSvg {
+  width: 100%;
+  height: 100%;
+  /* contain: never crop the diagram — even if the stage's aspect ratio drifts
+     from the actual image's, we want the user to see all the in-image text
+     annotations. The stage already enforces 16:9 so contain == cover for the
+     usual case. */
+  object-fit: contain;
+  display: block;
+  /* user-select stays default so the TextLayer overlay above can be
+     selected. The image itself can't be dragged or selected as an image. */
+  -webkit-user-drag: none;
+  /* Suppress iOS Safari's long-press "save image / copy" callout overlay.
+     On the canvas, long-press is OUR drilldown gesture — the native callout
+     overlaps it and makes the interaction feel broken. Re-enabled in
+     read-only / preview mode below, where long-press has no drilldown role
+     and users legitimately want to save the picture. */
+  -webkit-touch-callout: none;
+}
+
+/* Preview / read-only: restore the native long-press callout so viewers can
+   save the image (no drilldown gesture to conflict with here). */
+.stageReadOnly .image,
+.stageReadOnly .imageSvg {
+  -webkit-touch-callout: default;
+}
+
+.shimmer {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(110deg, transparent 30%, var(--shimmer-highlight) 50%, transparent 70%),
+    var(--bg);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Image-placeholder "drafting the scene" overlay: shows the (streaming)
+   image_prompt over the shimmer while the picture generates. Sits above the
+   shimmer (z 1) but below leader lines / hotspots. */
+.draftingOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 7% 9%;
+  overflow: hidden;
+  pointer-events: none;
+  /* Fade the bottom so long prompts dissolve instead of hard-clipping. */
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+}
+
+.draftingLabel {
+  flex-shrink: 0;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+.draftingText {
+  font-size: clamp(12px, 1.6vw, 15px);
+  line-height: 1.7;
+  color: var(--muted);
+  opacity: 0.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  /* A subtle caret-like trailing shimmer could go here; kept simple. */
+}
+
+@media (max-width: 720px) {
+  .draftingText { font-size: 11px; line-height: 1.5; }
+  .draftingLabel { font-size: 10px; }
+}
+
+.leaderSvg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.leaderSvg line { stroke: var(--accent); stroke-width: 0.2; opacity: 0.7; }
+.leaderSvg circle { fill: var(--accent); }
+
+/* Leader-line endpoint dot. Rendered as a fixed-size HTML circle (not an SVG
+   circle inside the stretched preserveAspectRatio="none" viewBox, which would
+   squash it into an ellipse). Positioned in stage % and centred on the
+   endpoint via translate. */
+.leaderDot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 19;
+}
+
+@media (max-width: 720px) {
+  .leaderDot { width: 5px; height: 5px; }
+}
+@media (max-width: 480px) {
+  .leaderDot { width: 4px; height: 4px; }
+}
+
+.hotspots { position: absolute; inset: 0; pointer-events: none; z-index: 20; }
+
+.title {
+  text-align: center;
+  margin: 8px 0 4px;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Narration play/stop button next to the title. */
+.narrateBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  margin-right: 8px;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--muted);
+  background: rgba(31, 31, 31, 0.06);
+  transition: background 0.15s, color 0.15s;
+}
+.narrateBtn:hover {
+  color: var(--ink);
+  background: rgba(31, 31, 31, 0.12);
+}
+
+/* "生成中" chip shown before a generating node's (streaming) title. */
+.genChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  vertical-align: middle;
+  margin-right: 8px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  background: rgba(31, 31, 31, 0.06);
+}
+.genDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e0344f;
+  animation: pulse 1.6s ease-out infinite;
+}
+/* On small screens, drop the "generating" text and keep just the pulsing dot
+   so the title bar doesn't wrap / get crowded. */
+@media (max-width: 720px) {
+  .genChip {
+    gap: 0;
+    padding: 4px;
+    margin-right: 6px;
+  }
+  .genChipText {
+    display: none;
+  }
+}
+/* Blinking typewriter caret after the streaming title. */
+.genCaret {
+  display: inline-block;
+  width: 2px;
+  height: 0.9em;
+  margin-left: 3px;
+  vertical-align: text-bottom;
+  background: currentColor;
+  opacity: 0.6;
+  animation: genBlink 1s steps(2, start) infinite;
+}
+@keyframes genBlink {
+  0%, 50% { opacity: 0.6; }
+  50.01%, 100% { opacity: 0; }
+}
+
+.caption {
+  text-align: center;
+  color: var(--muted);
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 920px;
+  align-self: center;
+}
+
+/* Inline markdown marks rendered inside a caption. */
+.caption strong { font-weight: 700; color: var(--ink); }
+.caption em { font-style: italic; }
+.caption del { opacity: 0.7; }
+.caption a { color: var(--accent); text-decoration: underline; }
+.caption code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: rgba(31, 31, 31, 0.06);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.hint {
+  text-align: center;
+  color: #B4A793;
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+/* In-flight click bubble: shows where the user clicked + which stage of
+   generation. The wrapper is positioned exactly at the click coordinate
+   (the parent's `left/top` inline style); the DOT sits centred ON that
+   point and the LABEL pill sits to the right of the dot. We don't put
+   transform:translate(-50%,-50%) on the wrapper because that would also
+   shift the label and pull the dot off the user's actual cursor position. */
+.pendingClick {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 5;
+  /* Vertically centre the row at the click y; horizontally leave the
+     wrapper's left edge AT the click x — the dot's own translate centres
+     it on the wrapper's left edge, putting the dot exactly on the click
+     point. */
+  transform: translateY(-50%);
+}
+
+/* Navigable pending bubble (planner_done assigned a hash): clickable to jump
+   into the still-generating node's placeholder page. */
+.pendingClickNav {
+  pointer-events: auto;
+  cursor: pointer;
+}
+.pendingClickNav:hover .pendingLabel { color: var(--ink); }
+
+.pendingDot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(31, 31, 31, 0.85);
+  box-shadow: 0 0 0 6px rgba(31, 31, 31, 0.18);
+  animation: pulse 1.6s ease-out infinite;
+  flex-shrink: 0;
+  /* Centre the dot on the wrapper's left edge — combined with the
+     wrapper's translateY(-50%), this puts the dot exactly on the click
+     point (image-relative xy) regardless of how wide the label is. */
+  transform: translateX(-50%);
+}
+
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(31,31,31,0.4); }
+  100% { box-shadow: 0 0 0 16px rgba(31,31,31,0); }
+}
+
+.pendingLabel {
+  background: rgba(31, 31, 31, 0.88);
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.pendingLabel span:first-child { font-weight: 600; }
+.pendingLabel span:last-child  { opacity: 0.7; font-size: 10px; }
+
+.capacityBadge,
+.readOnlyBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(31, 31, 31, 0.9);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.readOnlyBadge {
+  background: rgba(0, 102, 204, 0.92);
+  /* Compact icon-only chip — 28×28 circle, no surrounding text. Used as a
+     visual marker that the canvas is in read-only / preview mode. Inline
+     style sets `top` / `right` (in % of the stage) to track the painted-
+     image rect (see Canvas.tsx); the translate() insets the chip from
+     the corner so it sits inside the picture instead of straddling the
+     edge. The translate values shrink in mobile media queries below. */
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  justify-content: center;
+  transform: translate(-10px, 10px);
+}
+
+.readOnlyBadge svg { display: block; margin: auto; }
+
+/* Mobile enlarge / view-image button — bottom-right of the stage, away from
+   the top-right capacity / read-only badges. Sized to match .readOnlyBadge
+   (28px circle, shrinking on small screens) for visual consistency. */
+.enlargeBtn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  z-index: 6;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(31, 31, 31, 0.78);
+  color: #fff;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  backdrop-filter: blur(2px);
+}
+
+.enlargeBtn:hover { background: rgba(31, 31, 31, 0.92); }
+.enlargeBtn:active { background: rgba(31, 31, 31, 0.92); }
+.enlargeBtn svg { display: block; width: 15px; height: 15px; }
+
+/* Mobile-friendly tweaks */
+@media (max-width: 720px) {
+  .title { font-size: 18px; margin: 6px 0 2px; }
+  .caption { font-size: 13px; line-height: 1.45; padding: 0 4px; }
+  /* Pending bubble on phones: shrink the chip, allow the streamed phase
+     line to wrap up to two short rows. We previously hid the first span
+     to keep the EN line off small screens — but the bubble now renders
+     a single child carrying the localised phase message, so hiding it
+     made the label disappear entirely. */
+  .pendingLabel {
+    font-size: 10px;
+    padding: 3px 8px;
+    max-width: min(60vw, 220px);
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-height: 1.3;
+  }
+  /* Read-only chip shrinks proportionally on small screens — the inline
+     style sets the corner anchoring; the translate() inset tightens so
+     the chip stays inside the painted image. */
+  .readOnlyBadge { width: 22px; height: 22px; transform: translate(-6px, 6px); }
+  .readOnlyBadge svg { width: 11px; height: 11px; }
+  .enlargeBtn { width: 26px; height: 26px; bottom: 10px; right: 10px; }
+  .enlargeBtn svg { width: 14px; height: 14px; }
+  /* Inference dot is oversized on a phone — shrink the dot, its static halo
+     and the pulse expansion so it reads as a neat marker, not a blob. */
+  .pendingDot {
+    width: 9px;
+    height: 9px;
+    box-shadow: 0 0 0 4px rgba(31, 31, 31, 0.18);
+    animation: pulseMobile 1.6s ease-out infinite;
+  }
+}
+
+@keyframes pulseMobile {
+  0%   { box-shadow: 0 0 0 0 rgba(31,31,31,0.4); }
+  100% { box-shadow: 0 0 0 10px rgba(31,31,31,0); }
+}
+
+@media (max-width: 480px) {
+  .pendingLabel {
+    max-width: min(58vw, 180px);
+    font-size: 9.5px;
+    padding: 2px 7px;
+  }
+  .readOnlyBadge { width: 20px; height: 20px; transform: translate(-4px, 4px); }
+  .readOnlyBadge svg { width: 10px; height: 10px; }
+  .enlargeBtn { width: 24px; height: 24px; bottom: 8px; right: 8px; }
+  .enlargeBtn svg { width: 13px; height: 13px; }
+}

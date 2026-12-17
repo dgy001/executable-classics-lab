@@ -1,0 +1,3803 @@
+{
+  "surnames": [
+    {
+      "surname": "陈",
+      "pinyin": "Chen",
+      "blurb": "陈为江南大姓。颍川郡望南迁后，支系遍布杭嘉湖与徽州，晚清民初随商帮、军政与文教大量入沪。",
+      "junwang": [
+        "颍川",
+        "汝南",
+        "下邳"
+      ],
+      "hall_names": [
+        "德星堂",
+        "颍川堂",
+        "三恪堂"
+      ],
+      "sources": [
+        "上图家谱知识库",
+        "浙图谱目",
+        "皖图徽州文献"
+      ],
+      "branches": [
+        {
+          "id": "chen-huzhou-sh",
+          "name": "湖州德星堂支",
+          "junwang": "颍川",
+          "hall": "德星堂",
+          "arrived_shanghai": true,
+          "story": "宋元间自颍川迁湖州，清末民初一支入沪经营丝业与报业。",
+          "path": [
+            {
+              "place": "颍川",
+              "place_id": "yingchuan",
+              "era": "汉魏",
+              "year": 200,
+              "lat": 34.04,
+              "lng": 113.85,
+              "event": "郡望形成",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "湖州",
+              "place_id": "huzhou",
+              "era": "南宋",
+              "year": 1130,
+              "lat": 30.87,
+              "lng": 120.09,
+              "event": "南渡定居吴兴",
+              "aliases": [
+                "吴兴",
+                "吳興"
+              ],
+              "migration_type": "战乱"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末民初",
+              "year": 1905,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪开埠谋生",
+              "migration_type": "经商"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "陈氏宗谱·德星堂",
+              "uri": "http://data.library.sh.cn/jp/resource/work/demo-chen-1"
+            },
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "吴兴陈氏家乘",
+              "uri": ""
+            },
+            {
+              "library": "人名规范库",
+              "type": "人名",
+              "label": "陈其美等关联人物",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "chen-hangzhou-sh",
+          "name": "杭州颍川堂支",
+          "junwang": "颍川",
+          "hall": "颍川堂",
+          "arrived_shanghai": true,
+          "story": "临安陈氏明清繁衍，近代随杭沪铁路与钱业迁居上海。",
+          "path": [
+            {
+              "place": "颍川",
+              "place_id": "yingchuan",
+              "era": "汉魏",
+              "year": 200,
+              "lat": 34.04,
+              "lng": 113.85,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "杭州",
+              "place_id": "hangzhou",
+              "era": "南宋",
+              "year": 1140,
+              "lat": 30.27,
+              "lng": 120.15,
+              "event": "迁临安",
+              "migration_type": "战乱"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "颍川陈氏支谱",
+              "uri": ""
+            },
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "钱塘陈氏宗谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "chen-cixi-sh",
+          "name": "慈溪德星堂支",
+          "junwang": "颍川",
+          "hall": "德星堂",
+          "arrived_shanghai": true,
+          "story": "慈溪陈氏随宁波商帮入沪，钱庄、五金业多见。",
+          "path": [
+            {
+              "place": "颍川",
+              "place_id": "yingchuan",
+              "era": "汉魏",
+              "year": 200,
+              "lat": 34.04,
+              "lng": 113.85,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "慈溪",
+              "place_id": "cixi",
+              "era": "明",
+              "year": 1500,
+              "lat": 30.17,
+              "lng": 121.27,
+              "event": "定著慈溪",
+              "aliases": [
+                "慈谿"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1880,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "慈溪陈氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "德星堂陈氏上海支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "chen-haimen-sh",
+          "name": "海门颍川堂支",
+          "junwang": "颍川",
+          "hall": "颍川堂",
+          "arrived_shanghai": true,
+          "story": "通海地区垦殖移民中，陈姓经海门转入上海。",
+          "path": [
+            {
+              "place": "颍川",
+              "place_id": "yingchuan",
+              "era": "汉魏",
+              "year": 200,
+              "lat": 34.04,
+              "lng": 113.85,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "海门",
+              "place_id": "haimen",
+              "era": "清",
+              "year": 1800,
+              "lat": 31.89,
+              "lng": 121.18,
+              "event": "海门厅著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "海门陈氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "颍川堂海门支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "王",
+      "pinyin": "Wang",
+      "blurb": "太原、琅琊二望在江南枝叶最盛。苏州、昆山王氏明清科第相望，近代多入沪从事出版、买办与实业。",
+      "junwang": [
+        "太原",
+        "琅琊"
+      ],
+      "hall_names": [
+        "三槐堂",
+        "太原堂",
+        "琅琊堂"
+      ],
+      "sources": [
+        "上图家谱",
+        "南图古籍",
+        "地名表"
+      ],
+      "branches": [
+        {
+          "id": "wang-suzhou-sh",
+          "name": "苏州三槐堂支",
+          "junwang": "太原",
+          "hall": "三槐堂",
+          "arrived_shanghai": true,
+          "story": "自太原南迁吴中，清代吴县著籍；开埠后一支移居上海县与租界。",
+          "path": [
+            {
+              "place": "太原",
+              "place_id": "taiyuan",
+              "era": "魏晋",
+              "year": 300,
+              "lat": 37.87,
+              "lng": 112.55,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "吴县",
+              "place_id": "wuxian",
+              "era": "明",
+              "year": 1500,
+              "lat": 31.3,
+              "lng": 120.58,
+              "event": "著籍苏州府吴县",
+              "aliases": [
+                "苏州",
+                "蘇州",
+                "吴郡"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清道光后",
+              "year": 1850,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "三槐王氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "吴县王氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "地名表",
+              "type": "地名消歧",
+              "label": "吴县≡苏州府吴县≡吳縣",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "wang-kunshan-sh",
+          "name": "昆山琅琊堂支",
+          "junwang": "琅琊",
+          "hall": "琅琊堂",
+          "arrived_shanghai": true,
+          "story": "琅琊王氏南渡后定昆山，近代沿沪宁线进入上海。",
+          "path": [
+            {
+              "place": "琅琊",
+              "place_id": "langya",
+              "era": "东晋",
+              "year": 320,
+              "lat": 35.1,
+              "lng": 118.35,
+              "event": "南渡前郡望",
+              "migration_type": "战乱"
+            },
+            {
+              "place": "昆山",
+              "place_id": "kunshan",
+              "era": "宋",
+              "year": 1200,
+              "lat": 31.39,
+              "lng": 120.98,
+              "event": "定居崑山",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1915,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "琅琊王氏昆山支谱",
+              "uri": ""
+            },
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "崑山王氏世谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "wang-changshu-sh",
+          "name": "常熟三槐堂支",
+          "junwang": "太原",
+          "hall": "三槐堂",
+          "arrived_shanghai": true,
+          "story": "常熟王氏明清科第相望，近代入沪从事文教与实业。",
+          "path": [
+            {
+              "place": "太原",
+              "place_id": "taiyuan",
+              "era": "魏晋",
+              "year": 300,
+              "lat": 37.87,
+              "lng": 112.55,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "常熟",
+              "place_id": "changshu",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.65,
+              "lng": 120.75,
+              "event": "著籍常熟",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1900,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "常熟王氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "三槐堂常熟支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "wang-nanxun-sh",
+          "name": "南浔太原堂支",
+          "junwang": "太原",
+          "hall": "太原堂",
+          "arrived_shanghai": true,
+          "story": "南浔丝商王氏在开埠后转口上海丝栈。",
+          "path": [
+            {
+              "place": "太原",
+              "place_id": "taiyuan",
+              "era": "魏晋",
+              "year": 300,
+              "lat": 37.87,
+              "lng": 112.55,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "南浔",
+              "place_id": "nanxun",
+              "era": "清",
+              "year": 1780,
+              "lat": 30.85,
+              "lng": 120.43,
+              "event": "南浔定居",
+              "aliases": [
+                "湖州",
+                "乌程"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1875,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "丝业入沪",
+              "migration_type": "经商"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "南浔王氏家乘",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "太原堂南浔支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "张",
+      "pinyin": "Zhang",
+      "blurb": "清河张氏在浙东尤盛。鄞县、镇海张姓随宁波帮入沪，构成近代上海商帮骨干之一。",
+      "junwang": [
+        "清河",
+        "南阳"
+      ],
+      "hall_names": [
+        "清河堂",
+        "百忍堂",
+        "金鉴堂"
+      ],
+      "sources": [
+        "上图家谱",
+        "浙图",
+        "人名规范库"
+      ],
+      "branches": [
+        {
+          "id": "zhang-ningbo-sh",
+          "name": "鄞县清河堂支",
+          "junwang": "清河",
+          "hall": "清河堂",
+          "arrived_shanghai": true,
+          "story": "明州张氏清代繁衍鄞县；五口通商后随沙船与钱庄业大批迁沪。",
+          "path": [
+            {
+              "place": "清河",
+              "place_id": "qinghe",
+              "era": "汉",
+              "year": 100,
+              "lat": 37.07,
+              "lng": 115.67,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "鄞县",
+              "place_id": "yinxian",
+              "era": "明",
+              "year": 1450,
+              "lat": 29.82,
+              "lng": 121.55,
+              "event": "定著鄞县",
+              "aliases": [
+                "宁波",
+                "寧波",
+                "明州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1870,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "宁波帮入沪",
+              "migration_type": "经商"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "鄞县张氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "清河堂张氏家乘",
+              "uri": ""
+            },
+            {
+              "library": "人名规范库",
+              "type": "人名",
+              "label": "关联鄞籍人物规范名",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhang-shaoxing-sh",
+          "name": "绍兴百忍堂支",
+          "junwang": "清河",
+          "hall": "百忍堂",
+          "arrived_shanghai": true,
+          "story": "绍兴师爷与幕僚传统外，近代亦有张姓入沪从事教育与报馆。",
+          "path": [
+            {
+              "place": "清河",
+              "place_id": "qinghe",
+              "era": "汉",
+              "year": 100,
+              "lat": 37.07,
+              "lng": 115.67,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "绍兴",
+              "place_id": "shaoxing",
+              "era": "明",
+              "year": 1500,
+              "lat": 30.0,
+              "lng": 120.58,
+              "event": "会稽著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1925,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "会稽张氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "百忍堂张氏支谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhang-zhenhai-sh",
+          "name": "镇海清河堂支",
+          "junwang": "清河",
+          "hall": "清河堂",
+          "arrived_shanghai": true,
+          "story": "镇海张氏为宁波帮核心支系之一，航运与实业入沪。",
+          "path": [
+            {
+              "place": "清河",
+              "place_id": "qinghe",
+              "era": "汉",
+              "year": 100,
+              "lat": 37.07,
+              "lng": 115.67,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "镇海",
+              "place_id": "zhenhai",
+              "era": "明",
+              "year": 1480,
+              "lat": 29.95,
+              "lng": 121.72,
+              "event": "著籍镇海",
+              "aliases": [
+                "鎮海"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清道光后",
+              "year": 1855,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "镇海张氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "清河堂镇海支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhang-nantong-sh",
+          "name": "南通百忍堂支",
+          "junwang": "清河",
+          "hall": "百忍堂",
+          "arrived_shanghai": true,
+          "story": "通州张氏近代与上海工商业联系紧密。",
+          "path": [
+            {
+              "place": "清河",
+              "place_id": "qinghe",
+              "era": "汉",
+              "year": 100,
+              "lat": 37.07,
+              "lng": 115.67,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "南通",
+              "place_id": "nantong",
+              "era": "清",
+              "year": 1750,
+              "lat": 32.01,
+              "lng": 120.86,
+              "event": "通州著籍",
+              "aliases": [
+                "通州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民初",
+              "year": 1912,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "通州张氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "百忍堂南通支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "李",
+      "pinyin": "Li",
+      "blurb": "陇西李氏南迁后，扬州、徽州支系最引人注目；盐商与茶商网络将其带入上海。",
+      "junwang": [
+        "陇西",
+        "赵郡"
+      ],
+      "hall_names": [
+        "陇西堂",
+        "敦本堂"
+      ],
+      "sources": [
+        "上图",
+        "皖图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "li-yangzhou-sh",
+          "name": "扬州陇西堂支",
+          "junwang": "陇西",
+          "hall": "陇西堂",
+          "arrived_shanghai": true,
+          "story": "运河盐业盛时著籍扬州，清末盐法与商路变迁后转进上海。",
+          "path": [
+            {
+              "place": "陇西",
+              "place_id": "longxi",
+              "era": "唐",
+              "year": 650,
+              "lat": 35.0,
+              "lng": 104.6,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "扬州",
+              "place_id": "yangzhou",
+              "era": "清",
+              "year": 1750,
+              "lat": 32.39,
+              "lng": 119.42,
+              "event": "盐商定居",
+              "migration_type": "经商"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1890,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "维扬李氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "陇西李氏上海支谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "li-huizhou-sh",
+          "name": "休宁敦本堂支",
+          "junwang": "陇西",
+          "hall": "敦本堂",
+          "arrived_shanghai": true,
+          "story": "徽州休宁李氏随徽商东进，经杭州转至上海经营茶、墨与典当。",
+          "path": [
+            {
+              "place": "陇西",
+              "place_id": "longxi",
+              "era": "唐",
+              "year": 650,
+              "lat": 35.0,
+              "lng": 104.6,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "休宁",
+              "place_id": "xiuning",
+              "era": "明",
+              "year": 1480,
+              "lat": 29.79,
+              "lng": 118.18,
+              "event": "新安著籍",
+              "aliases": [
+                "徽州",
+                "新安"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "杭州",
+              "place_id": "hangzhou",
+              "era": "清",
+              "year": 1780,
+              "lat": 30.27,
+              "lng": 120.15,
+              "event": "经商寄居",
+              "migration_type": "经商"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1885,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "定居上海",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "休宁李氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "敦本堂李氏支谱",
+              "uri": ""
+            },
+            {
+              "library": "浙江图书馆",
+              "type": "地名",
+              "label": "新安→徽州消歧样本",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "li-jixi-sh",
+          "name": "绩溪陇西堂支",
+          "junwang": "陇西",
+          "hall": "陇西堂",
+          "arrived_shanghai": true,
+          "story": "绩溪李氏属徽州商帮网络，经杭州转进上海。",
+          "path": [
+            {
+              "place": "陇西",
+              "place_id": "longxi",
+              "era": "唐",
+              "year": 650,
+              "lat": 35.0,
+              "lng": 104.6,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "绩溪",
+              "place_id": "jixi",
+              "era": "明",
+              "year": 1500,
+              "lat": 30.07,
+              "lng": 118.58,
+              "event": "绩溪著籍",
+              "aliases": [
+                "徽州",
+                "新安"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "杭州",
+              "place_id": "hangzhou",
+              "era": "清",
+              "year": 1800,
+              "lat": 30.27,
+              "lng": 120.15,
+              "event": "经商寄居",
+              "migration_type": "经商"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1890,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "定居上海",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "绩溪李氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "陇西堂绩溪支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "li-wuhu-sh",
+          "name": "芜湖敦本堂支",
+          "junwang": "陇西",
+          "hall": "敦本堂",
+          "arrived_shanghai": true,
+          "story": "芜湖开埠后长江商路促进李姓入沪。",
+          "path": [
+            {
+              "place": "陇西",
+              "place_id": "longxi",
+              "era": "唐",
+              "year": 650,
+              "lat": 35.0,
+              "lng": 104.6,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "芜湖",
+              "place_id": "wuhu",
+              "era": "清",
+              "year": 1850,
+              "lat": 31.33,
+              "lng": 118.38,
+              "event": "芜湖经商",
+              "migration_type": "经商"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1905,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "芜湖李氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "敦本堂芜湖支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "徐",
+      "pinyin": "Xu",
+      "blurb": "东海徐氏在江南以昆山、嘉定支最知名，近代教育与科技人物多有入沪轨迹。",
+      "junwang": [
+        "东海"
+      ],
+      "hall_names": [
+        "东海堂",
+        "南州堂"
+      ],
+      "sources": [
+        "上图家谱",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "xu-kunshan-sh",
+          "name": "昆山东海堂支",
+          "junwang": "东海",
+          "hall": "东海堂",
+          "arrived_shanghai": true,
+          "story": "昆山徐氏明清望族，近代子弟就学、就业多选择上海。",
+          "path": [
+            {
+              "place": "东海",
+              "place_id": "donghai",
+              "era": "汉",
+              "year": 150,
+              "lat": 34.6,
+              "lng": 119.2,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "昆山",
+              "place_id": "kunshan",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.39,
+              "lng": 120.98,
+              "event": "著籍崑山",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1910,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "东海徐氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "崑山徐氏家乘",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "xu-jiading-sh",
+          "name": "嘉定南州堂支",
+          "junwang": "东海",
+          "hall": "南州堂",
+          "arrived_shanghai": true,
+          "story": "嘉定本属江南，建市后纳入上海，谱系上呈现「就地入沪」。",
+          "path": [
+            {
+              "place": "东海",
+              "place_id": "donghai",
+              "era": "汉",
+              "year": 150,
+              "lat": 34.6,
+              "lng": 119.2,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "嘉定",
+              "place_id": "jiading",
+              "era": "明",
+              "year": 1600,
+              "lat": 31.38,
+              "lng": 121.25,
+              "event": "著籍嘉定县",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "近现代",
+              "year": 1958,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "行政区划并入上海",
+              "migration_type": "政区"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "嘉定徐氏宗谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "xu-yixing-sh",
+          "name": "宜兴东海堂支",
+          "junwang": "东海",
+          "hall": "东海堂",
+          "arrived_shanghai": true,
+          "story": "宜兴徐氏近代随苏南实业浪潮进入上海。",
+          "path": [
+            {
+              "place": "东海",
+              "place_id": "donghai",
+              "era": "汉",
+              "year": 150,
+              "lat": 34.6,
+              "lng": 119.2,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "宜兴",
+              "place_id": "yixing",
+              "era": "清",
+              "year": 1750,
+              "lat": 31.34,
+              "lng": 119.82,
+              "event": "著籍宜兴",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "宜兴徐氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "东海堂宜兴支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "周",
+      "pinyin": "Zhou",
+      "blurb": "汝南周氏迁吴后，吴江、苏州支系发达；近代有文人、实业家入沪。",
+      "junwang": [
+        "汝南"
+      ],
+      "hall_names": [
+        "汝南堂",
+        "爱莲堂"
+      ],
+      "sources": [
+        "上图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "zhou-wujiang-sh",
+          "name": "吴江爱莲堂支",
+          "junwang": "汝南",
+          "hall": "爱莲堂",
+          "arrived_shanghai": true,
+          "story": "吴江丝绸业兴盛时周姓繁衍，近代转口贸易促其迁沪。",
+          "path": [
+            {
+              "place": "汝南",
+              "place_id": "runan",
+              "era": "汉",
+              "year": 120,
+              "lat": 33.0,
+              "lng": 114.35,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "吴江",
+              "place_id": "wujiang",
+              "era": "明",
+              "year": 1520,
+              "lat": 31.14,
+              "lng": 120.64,
+              "event": "定居吴江",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1900,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "吴江周氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "爱莲堂周氏支谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhou-shaoxing-sh",
+          "name": "绍兴汝南堂支",
+          "junwang": "汝南",
+          "hall": "汝南堂",
+          "arrived_shanghai": true,
+          "story": "绍兴周氏幕僚与文人传统外，近代亦有入沪经商办学。",
+          "path": [
+            {
+              "place": "汝南",
+              "place_id": "runan",
+              "era": "汉",
+              "year": 120,
+              "lat": 33.0,
+              "lng": 114.35,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "绍兴",
+              "place_id": "shaoxing",
+              "era": "明",
+              "year": 1550,
+              "lat": 30.0,
+              "lng": 120.58,
+              "event": "山阴/会稽著籍",
+              "aliases": [
+                "山阴",
+                "会稽"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1898,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "会稽周氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "汝南堂绍兴支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhou-changzhou-sh",
+          "name": "武进爱莲堂支",
+          "junwang": "汝南",
+          "hall": "爱莲堂",
+          "arrived_shanghai": true,
+          "story": "常州武进周姓近代入沪从事教育与出版。",
+          "path": [
+            {
+              "place": "汝南",
+              "place_id": "runan",
+              "era": "汉",
+              "year": 120,
+              "lat": 33.0,
+              "lng": 114.35,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "武进",
+              "place_id": "wujin",
+              "era": "清",
+              "year": 1780,
+              "lat": 31.7,
+              "lng": 119.94,
+              "event": "武进著籍",
+              "aliases": [
+                "常州",
+                "阳湖"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1915,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "武进周氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "爱莲堂武进支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "吴",
+      "pinyin": "Wu",
+      "blurb": "延陵吴氏以常州、无锡为根基，近代民族工业浪潮中大量迁入上海。",
+      "junwang": [
+        "延陵",
+        "渤海"
+      ],
+      "hall_names": [
+        "延陵堂",
+        "至德堂"
+      ],
+      "sources": [
+        "上图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "wu-wuxi-sh",
+          "name": "无锡至德堂支",
+          "junwang": "延陵",
+          "hall": "至德堂",
+          "arrived_shanghai": true,
+          "story": "无锡面粉、纺织资本扩张，吴姓企业家在上海设立行栈与住宅。",
+          "path": [
+            {
+              "place": "延陵",
+              "place_id": "yanling",
+              "era": "春秋—汉",
+              "year": 500,
+              "lat": 31.78,
+              "lng": 119.95,
+              "event": "郡望/祖地",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "无锡",
+              "place_id": "wuxi",
+              "era": "清",
+              "year": 1800,
+              "lat": 31.57,
+              "lng": 120.3,
+              "event": "著籍无锡",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民初",
+              "year": 1918,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "设厂迁沪",
+              "migration_type": "工业"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "锡山吴氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "至德堂吴氏上海支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "wu-yinxian-sh",
+          "name": "鄞县延陵堂支",
+          "junwang": "延陵",
+          "hall": "延陵堂",
+          "arrived_shanghai": true,
+          "story": "鄞县吴氏随宁波帮钱庄、航运入沪。",
+          "path": [
+            {
+              "place": "延陵",
+              "place_id": "yanling",
+              "era": "春秋—汉",
+              "year": 500,
+              "lat": 31.78,
+              "lng": 119.95,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "鄞县",
+              "place_id": "yinxian",
+              "era": "明",
+              "year": 1500,
+              "lat": 29.82,
+              "lng": 121.55,
+              "event": "鄞县著籍",
+              "aliases": [
+                "宁波"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1870,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "鄞县吴氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "延陵堂鄞县支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "wu-shexian-sh",
+          "name": "歙县至德堂支",
+          "junwang": "延陵",
+          "hall": "至德堂",
+          "arrived_shanghai": true,
+          "story": "徽州歙县吴姓商人东进上海。",
+          "path": [
+            {
+              "place": "延陵",
+              "place_id": "yanling",
+              "era": "春秋—汉",
+              "year": 500,
+              "lat": 31.78,
+              "lng": 119.95,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "歙县",
+              "place_id": "shexian",
+              "era": "明",
+              "year": 1480,
+              "lat": 29.86,
+              "lng": 118.43,
+              "event": "歙县著籍",
+              "aliases": [
+                "徽州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1885,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "歙县吴氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "至德堂歙县支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "朱",
+      "pinyin": "Zhu",
+      "blurb": "沛国朱氏与苏州、徽州关联深。考亭学派之后，江南朱姓谱牒极丰。",
+      "junwang": [
+        "沛国",
+        "吴郡"
+      ],
+      "hall_names": [
+        "紫阳堂",
+        "沛国堂"
+      ],
+      "sources": [
+        "上图",
+        "皖图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "zhu-suzhou-sh",
+          "name": "苏州紫阳堂支",
+          "junwang": "沛国",
+          "hall": "紫阳堂",
+          "arrived_shanghai": true,
+          "story": "苏州朱氏以紫阳堂为号，近代文化出版业带动入沪。",
+          "path": [
+            {
+              "place": "沛国",
+              "place_id": "peiguo",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.73,
+              "lng": 116.94,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "苏州",
+              "place_id": "suzhou",
+              "era": "明",
+              "year": 1480,
+              "lat": 31.3,
+              "lng": 120.58,
+              "event": "吴郡著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1922,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "紫阳堂朱氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "吴郡朱氏家谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhu-shexian-sh",
+          "name": "歙县紫阳堂支",
+          "junwang": "沛国",
+          "hall": "紫阳堂",
+          "arrived_shanghai": true,
+          "story": "徽州歙县朱姓奉朱熹为远祖象征，徽商通道将其送入上海。",
+          "path": [
+            {
+              "place": "沛国",
+              "place_id": "peiguo",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.73,
+              "lng": 116.94,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "歙县",
+              "place_id": "shexian",
+              "era": "宋",
+              "year": 1200,
+              "lat": 29.86,
+              "lng": 118.43,
+              "event": "新安繁衍",
+              "aliases": [
+                "徽州",
+                "新安"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1888,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "徽商入沪",
+              "migration_type": "经商"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "歙县朱氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "紫阳堂上海支谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhu-jiaxing-sh",
+          "name": "嘉兴紫阳堂支",
+          "junwang": "沛国",
+          "hall": "紫阳堂",
+          "arrived_shanghai": true,
+          "story": "嘉兴朱氏近代随杭嘉湖文教与商业入沪。",
+          "path": [
+            {
+              "place": "沛国",
+              "place_id": "peiguo",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.73,
+              "lng": 116.94,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "嘉兴",
+              "place_id": "jiaxing",
+              "era": "明",
+              "year": 1550,
+              "lat": 30.75,
+              "lng": 120.76,
+              "event": "嘉兴著籍",
+              "aliases": [
+                "秀水"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "嘉兴朱氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "紫阳堂嘉兴支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "沈",
+      "pinyin": "Shen",
+      "blurb": "吴兴沈氏是典型江南郡姓，湖州、嘉兴支系近代随丝业与文教迁沪。",
+      "junwang": [
+        "吴兴"
+      ],
+      "hall_names": [
+        "吴兴堂",
+        "三易堂"
+      ],
+      "sources": [
+        "上图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "shen-huzhou-sh",
+          "name": "湖州吴兴堂支",
+          "junwang": "吴兴",
+          "hall": "吴兴堂",
+          "arrived_shanghai": true,
+          "story": "吴兴即湖州古称。沈姓在此根基深厚，开埠后丝商入沪。",
+          "path": [
+            {
+              "place": "吴兴",
+              "place_id": "wuxing",
+              "era": "南朝",
+              "year": 500,
+              "lat": 30.87,
+              "lng": 120.09,
+              "event": "郡望/祖地",
+              "aliases": [
+                "湖州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "湖州",
+              "place_id": "huzhou",
+              "era": "清",
+              "year": 1750,
+              "lat": 30.87,
+              "lng": 120.09,
+              "event": "府县城居",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1895,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "丝业迁沪",
+              "migration_type": "经商"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "吴兴沈氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "沈氏上海支谱",
+              "uri": ""
+            },
+            {
+              "library": "地名表",
+              "type": "地名消歧",
+              "label": "吴兴≡湖州",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "shen-wuxian-sh",
+          "name": "吴县吴兴堂支",
+          "junwang": "吴兴",
+          "hall": "吴兴堂",
+          "arrived_shanghai": true,
+          "story": "吴兴沈氏迁苏后，一支自吴县转入上海。",
+          "path": [
+            {
+              "place": "吴兴",
+              "place_id": "wuxing",
+              "era": "南朝",
+              "year": 500,
+              "lat": 30.87,
+              "lng": 120.09,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "吴县",
+              "place_id": "wuxian",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.3,
+              "lng": 120.58,
+              "event": "吴县著籍",
+              "aliases": [
+                "苏州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1900,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "吴县沈氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "吴兴堂吴县支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "shen-deqing-sh",
+          "name": "德清三易堂支",
+          "junwang": "吴兴",
+          "hall": "三易堂",
+          "arrived_shanghai": true,
+          "story": "德清沈氏与湖州丝业网络相连，开埠后入沪。",
+          "path": [
+            {
+              "place": "吴兴",
+              "place_id": "wuxing",
+              "era": "南朝",
+              "year": 500,
+              "lat": 30.87,
+              "lng": 120.09,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "德清",
+              "place_id": "deqing",
+              "era": "清",
+              "year": 1750,
+              "lat": 30.54,
+              "lng": 119.97,
+              "event": "德清著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1895,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "德清沈氏家谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "三易堂德清支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "顾",
+      "pinyin": "Gu",
+      "blurb": "会稽顾氏与吴中顾氏并称。昆山顾姓明清显赫，近代文教、科技界入沪者众。",
+      "junwang": [
+        "会稽",
+        "吴郡"
+      ],
+      "hall_names": [
+        "会稽堂",
+        "三绝堂"
+      ],
+      "sources": [
+        "上图",
+        "南图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "gu-kunshan-sh",
+          "name": "昆山会稽堂支",
+          "junwang": "会稽",
+          "hall": "会稽堂",
+          "arrived_shanghai": true,
+          "story": "崑山顾氏南渡会稽一脉的延续，近代就学沪上而定居。",
+          "path": [
+            {
+              "place": "会稽",
+              "place_id": "kuaiji",
+              "era": "汉晋",
+              "year": 280,
+              "lat": 30.0,
+              "lng": 120.58,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "昆山",
+              "place_id": "kunshan",
+              "era": "明",
+              "year": 1500,
+              "lat": 31.39,
+              "lng": 120.98,
+              "event": "著籍崑山",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1928,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "崑山顾氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "会稽堂顾氏支谱",
+              "uri": ""
+            },
+            {
+              "library": "浙江图书馆",
+              "type": "地名",
+              "label": "会稽≡绍兴消歧",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "gu-wuxi-sh",
+          "name": "无锡会稽堂支",
+          "junwang": "会稽",
+          "hall": "会稽堂",
+          "arrived_shanghai": true,
+          "story": "无锡顾氏近代民族工业与上海联系密切。",
+          "path": [
+            {
+              "place": "会稽",
+              "place_id": "kuaiji",
+              "era": "汉晋",
+              "year": 280,
+              "lat": 30.0,
+              "lng": 120.58,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "无锡",
+              "place_id": "wuxi",
+              "era": "清",
+              "year": 1800,
+              "lat": 31.57,
+              "lng": 120.3,
+              "event": "无锡著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民初",
+              "year": 1918,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "无锡顾氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "会稽堂无锡支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "刘",
+      "pinyin": "Liu",
+      "blurb": "彭城、中山刘氏南迁后，江南支系遍布苏浙；近代多有入沪经商从政。",
+      "junwang": [
+        "彭城",
+        "中山"
+      ],
+      "hall_names": [
+        "彭城堂",
+        "中山堂"
+      ],
+      "sources": [
+        "上图",
+        "南图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "liu-suzhou-sh",
+          "name": "苏州彭城堂支",
+          "junwang": "彭城",
+          "hall": "彭城堂",
+          "arrived_shanghai": true,
+          "story": "苏州刘氏明清著籍，开埠后转入上海。",
+          "path": [
+            {
+              "place": "南京",
+              "place_id": "nanjing",
+              "era": "东晋",
+              "year": 320,
+              "lat": 32.06,
+              "lng": 118.8,
+              "event": "南渡寄居",
+              "migration_type": "战乱"
+            },
+            {
+              "place": "苏州",
+              "place_id": "suzhou",
+              "era": "明",
+              "year": 1500,
+              "lat": 31.3,
+              "lng": 120.58,
+              "event": "苏州著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1890,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "苏州刘氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "彭城堂苏州支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "liu-ningbo-sh",
+          "name": "鄞县中山堂支",
+          "junwang": "中山",
+          "hall": "中山堂",
+          "arrived_shanghai": true,
+          "story": "鄞县刘氏随宁波帮入沪。",
+          "path": [
+            {
+              "place": "鄞县",
+              "place_id": "yinxian",
+              "era": "明",
+              "year": 1500,
+              "lat": 29.82,
+              "lng": 121.55,
+              "event": "鄞县著籍",
+              "aliases": [
+                "宁波"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1875,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "鄞县刘氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "中山堂鄞县支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "杨",
+      "pinyin": "Yang",
+      "blurb": "弘农杨氏在江南以常州、杭州支较显；近代亦有徽州杨姓入沪。",
+      "junwang": [
+        "弘农"
+      ],
+      "hall_names": [
+        "弘农堂",
+        "关西堂"
+      ],
+      "sources": [
+        "上图",
+        "南图",
+        "皖图"
+      ],
+      "branches": [
+        {
+          "id": "yang-changzhou-sh",
+          "name": "常州弘农堂支",
+          "junwang": "弘农",
+          "hall": "弘农堂",
+          "arrived_shanghai": true,
+          "story": "常州杨氏近代入沪从事实业与教育。",
+          "path": [
+            {
+              "place": "弘农",
+              "place_id": "hongnong",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.5,
+              "lng": 110.87,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "常州",
+              "place_id": "changzhou",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.81,
+              "lng": 119.97,
+              "event": "常州著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1915,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "常州杨氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "弘农堂常州支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "yang-wuyuan-sh",
+          "name": "婺源关西堂支",
+          "junwang": "弘农",
+          "hall": "关西堂",
+          "arrived_shanghai": true,
+          "story": "婺源杨氏循徽商通道入沪。",
+          "path": [
+            {
+              "place": "弘农",
+              "place_id": "hongnong",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.5,
+              "lng": 110.87,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "婺源",
+              "place_id": "wuyuan",
+              "era": "明",
+              "year": 1500,
+              "lat": 29.25,
+              "lng": 117.86,
+              "event": "婺源著籍",
+              "aliases": [
+                "徽州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1888,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "婺源杨氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "关西堂婺源支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "黄",
+      "pinyin": "Huang",
+      "blurb": "江夏黄氏在徽州、浙东支系发达，茶商与侨商网络促其入沪。",
+      "junwang": [
+        "江夏"
+      ],
+      "hall_names": [
+        "江夏堂",
+        "宽和堂"
+      ],
+      "sources": [
+        "上图",
+        "皖图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "huang-shexian-sh",
+          "name": "歙县江夏堂支",
+          "junwang": "江夏",
+          "hall": "江夏堂",
+          "arrived_shanghai": true,
+          "story": "歙县黄氏徽商东进，以上海为埠际节点。",
+          "path": [
+            {
+              "place": "歙县",
+              "place_id": "shexian",
+              "era": "宋",
+              "year": 1200,
+              "lat": 29.86,
+              "lng": 118.43,
+              "event": "歙县繁衍",
+              "aliases": [
+                "徽州",
+                "新安"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "杭州",
+              "place_id": "hangzhou",
+              "era": "清",
+              "year": 1780,
+              "lat": 30.27,
+              "lng": 120.15,
+              "event": "寄居杭州",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1880,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "定居上海",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "歙县黄氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "江夏堂歙县支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "huang-wenzhou-sh",
+          "name": "温州江夏堂支",
+          "junwang": "江夏",
+          "hall": "江夏堂",
+          "arrived_shanghai": true,
+          "story": "温州黄氏近代随瓯商北上上海。",
+          "path": [
+            {
+              "place": "温州",
+              "place_id": "wenzhou",
+              "era": "明",
+              "year": 1550,
+              "lat": 28.0,
+              "lng": 120.7,
+              "event": "永嘉著籍",
+              "aliases": [
+                "永嘉"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1925,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "永嘉黄氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "江夏堂温州支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "赵",
+      "pinyin": "Zhao",
+      "blurb": "天水赵氏南迁后，杭州、苏州支系可见；近代亦有入沪。",
+      "junwang": [
+        "天水"
+      ],
+      "hall_names": [
+        "天水堂",
+        "琴鹤堂"
+      ],
+      "sources": [
+        "上图",
+        "浙图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "zhao-hangzhou-sh",
+          "name": "杭州天水堂支",
+          "junwang": "天水",
+          "hall": "天水堂",
+          "arrived_shanghai": true,
+          "story": "杭州赵氏近代随省会与上海经济联动迁沪。",
+          "path": [
+            {
+              "place": "天水",
+              "place_id": "tianshui",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.58,
+              "lng": 105.72,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "杭州",
+              "place_id": "hangzhou",
+              "era": "南宋",
+              "year": 1140,
+              "lat": 30.27,
+              "lng": 120.15,
+              "event": "临安定居",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "钱塘赵氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "天水堂杭州支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "zhao-taicang-sh",
+          "name": "太仓琴鹤堂支",
+          "junwang": "天水",
+          "hall": "琴鹤堂",
+          "arrived_shanghai": true,
+          "story": "太仓赵氏近沪，近代就学就业多入上海。",
+          "path": [
+            {
+              "place": "天水",
+              "place_id": "tianshui",
+              "era": "汉",
+              "year": 100,
+              "lat": 34.58,
+              "lng": 105.72,
+              "event": "郡望",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "太仓",
+              "place_id": "taicang",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.46,
+              "lng": 121.13,
+              "event": "太仓著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1905,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "太仓赵氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "琴鹤堂太仓支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "孙",
+      "pinyin": "Sun",
+      "blurb": "乐安孙氏在江南以绍兴、无锡、余姚支较常见。",
+      "junwang": [
+        "乐安"
+      ],
+      "hall_names": [
+        "乐安堂",
+        "富春堂"
+      ],
+      "sources": [
+        "上图",
+        "浙图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "sun-yuyao-sh",
+          "name": "余姚乐安堂支",
+          "junwang": "乐安",
+          "hall": "乐安堂",
+          "arrived_shanghai": true,
+          "story": "余姚孙氏近代入沪，文教与商业并见。",
+          "path": [
+            {
+              "place": "余姚",
+              "place_id": "yuyao",
+              "era": "明",
+              "year": 1500,
+              "lat": 30.04,
+              "lng": 121.15,
+              "event": "余姚著籍",
+              "aliases": [
+                "餘姚"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1900,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "余姚孙氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "乐安堂余姚支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "sun-wuxi-sh",
+          "name": "无锡富春堂支",
+          "junwang": "乐安",
+          "hall": "富春堂",
+          "arrived_shanghai": true,
+          "story": "无锡孙氏随苏南工业资本进入上海。",
+          "path": [
+            {
+              "place": "无锡",
+              "place_id": "wuxi",
+              "era": "清",
+              "year": 1800,
+              "lat": 31.57,
+              "lng": 120.3,
+              "event": "无锡著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民初",
+              "year": 1916,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "无锡孙氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "富春堂无锡支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "胡",
+      "pinyin": "Hu",
+      "blurb": "安定胡氏在徽州极盛，绩溪、婺源胡姓商人是入沪徽帮主力之一。",
+      "junwang": [
+        "安定"
+      ],
+      "hall_names": [
+        "安定堂",
+        "庐江堂"
+      ],
+      "sources": [
+        "上图",
+        "皖图"
+      ],
+      "branches": [
+        {
+          "id": "hu-jixi-sh",
+          "name": "绩溪安定堂支",
+          "junwang": "安定",
+          "hall": "安定堂",
+          "arrived_shanghai": true,
+          "story": "绩溪胡氏茶商、墨商网络延伸至上海。",
+          "path": [
+            {
+              "place": "绩溪",
+              "place_id": "jixi",
+              "era": "明",
+              "year": 1480,
+              "lat": 30.07,
+              "lng": 118.58,
+              "event": "绩溪著籍",
+              "aliases": [
+                "徽州",
+                "新安"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1885,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "绩溪胡氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "安定堂绩溪支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "hu-ningbo-sh",
+          "name": "鄞县庐江堂支",
+          "junwang": "安定",
+          "hall": "庐江堂",
+          "arrived_shanghai": true,
+          "story": "鄞县胡氏随宁波帮入沪经营。",
+          "path": [
+            {
+              "place": "鄞县",
+              "place_id": "yinxian",
+              "era": "明",
+              "year": 1520,
+              "lat": 29.82,
+              "lng": 121.55,
+              "event": "鄞县著籍",
+              "aliases": [
+                "宁波"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1870,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "鄞县胡氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "庐江堂鄞县支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "陆",
+      "pinyin": "Lu",
+      "blurb": "吴郡陆氏为江南著姓，吴县、嘉定、松江支系与上海地缘最近。",
+      "junwang": [
+        "吴郡",
+        "河南"
+      ],
+      "hall_names": [
+        "吴郡堂",
+        "河南堂"
+      ],
+      "sources": [
+        "上图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "lu-wuxian-sh",
+          "name": "吴县吴郡堂支",
+          "junwang": "吴郡",
+          "hall": "吴郡堂",
+          "arrived_shanghai": true,
+          "story": "吴县陆氏近代就近入沪。",
+          "path": [
+            {
+              "place": "吴县",
+              "place_id": "wuxian",
+              "era": "晋",
+              "year": 300,
+              "lat": 31.3,
+              "lng": 120.58,
+              "event": "吴郡著籍",
+              "aliases": [
+                "苏州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清道光后",
+              "year": 1850,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "吴县陆氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "吴郡堂吴县支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "lu-songjiang-sh",
+          "name": "松江河南堂支",
+          "junwang": "河南",
+          "hall": "河南堂",
+          "arrived_shanghai": true,
+          "story": "松江陆氏在行政区划变迁中并入上海都市网络。",
+          "path": [
+            {
+              "place": "松江",
+              "place_id": "songjiang",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.03,
+              "lng": 121.23,
+              "event": "华亭/松江著籍",
+              "aliases": [
+                "华亭"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "近现代",
+              "year": 1958,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "并入上海",
+              "migration_type": "政区"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "松江陆氏宗谱",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "钱",
+      "pinyin": "Qian",
+      "blurb": "吴越钱氏后裔在杭嘉湖与苏南分布广，近代多入沪。",
+      "junwang": [
+        "彭城",
+        "下邳"
+      ],
+      "hall_names": [
+        "吴越堂",
+        "彭城堂"
+      ],
+      "sources": [
+        "上图",
+        "浙图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "qian-hangzhou-sh",
+          "name": "杭州吴越堂支",
+          "junwang": "彭城",
+          "hall": "吴越堂",
+          "arrived_shanghai": true,
+          "story": "杭州钱氏近代迁沪，文教与金融界多见。",
+          "path": [
+            {
+              "place": "杭州",
+              "place_id": "hangzhou",
+              "era": "宋",
+              "year": 980,
+              "lat": 30.27,
+              "lng": 120.15,
+              "event": "钱塘繁衍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "钱塘钱氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "吴越堂杭州支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "qian-wuxi-sh",
+          "name": "无锡彭城堂支",
+          "junwang": "彭城",
+          "hall": "彭城堂",
+          "arrived_shanghai": true,
+          "story": "无锡钱氏随民族工业浪潮入沪。",
+          "path": [
+            {
+              "place": "无锡",
+              "place_id": "wuxi",
+              "era": "清",
+              "year": 1800,
+              "lat": 31.57,
+              "lng": 120.3,
+              "event": "无锡著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民初",
+              "year": 1915,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "无锡钱氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "彭城堂无锡支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "潘",
+      "pinyin": "Pan",
+      "blurb": "荥阳潘氏在苏州、徽州支系著名，开埠后不少入沪。",
+      "junwang": [
+        "荥阳"
+      ],
+      "hall_names": [
+        "荥阳堂",
+        "花果堂"
+      ],
+      "sources": [
+        "上图",
+        "南图",
+        "皖图"
+      ],
+      "branches": [
+        {
+          "id": "pan-suzhou-sh",
+          "name": "苏州荥阳堂支",
+          "junwang": "荥阳",
+          "hall": "荥阳堂",
+          "arrived_shanghai": true,
+          "story": "苏州潘氏望族，近代子弟多活动于上海。",
+          "path": [
+            {
+              "place": "苏州",
+              "place_id": "suzhou",
+              "era": "明",
+              "year": 1500,
+              "lat": 31.3,
+              "lng": 120.58,
+              "event": "苏州著籍",
+              "aliases": [
+                "吴县"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1895,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "苏州潘氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "荥阳堂苏州支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "pan-qimen-sh",
+          "name": "祁门花果堂支",
+          "junwang": "荥阳",
+          "hall": "花果堂",
+          "arrived_shanghai": true,
+          "story": "祁门潘氏随徽茶贸易进入上海。",
+          "path": [
+            {
+              "place": "祁门",
+              "place_id": "qimen",
+              "era": "明",
+              "year": 1500,
+              "lat": 29.86,
+              "lng": 117.72,
+              "event": "祁门著籍",
+              "aliases": [
+                "徽州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1885,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "祁门潘氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "花果堂祁门支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "曹",
+      "pinyin": "Cao",
+      "blurb": "谯国曹氏南迁后，安徽、苏南支系可考；近代有入沪工商。",
+      "junwang": [
+        "谯国"
+      ],
+      "hall_names": [
+        "谯国堂",
+        "翊公堂"
+      ],
+      "sources": [
+        "上图",
+        "皖图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "cao-anqing-sh",
+          "name": "安庆谯国堂支",
+          "junwang": "谯国",
+          "hall": "谯国堂",
+          "arrived_shanghai": true,
+          "story": "安庆曹氏沿长江商路迁沪。",
+          "path": [
+            {
+              "place": "安庆",
+              "place_id": "anqing",
+              "era": "清",
+              "year": 1750,
+              "lat": 30.53,
+              "lng": 117.05,
+              "event": "安庆著籍",
+              "aliases": [
+                "怀宁"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1900,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "安庆曹氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "谯国堂安庆支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "cao-changshu-sh",
+          "name": "常熟翊公堂支",
+          "junwang": "谯国",
+          "hall": "翊公堂",
+          "arrived_shanghai": true,
+          "story": "常熟曹氏近代入沪。",
+          "path": [
+            {
+              "place": "常熟",
+              "place_id": "changshu",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.65,
+              "lng": 120.75,
+              "event": "常熟著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1918,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "常熟曹氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "翊公堂常熟支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "蒋",
+      "pinyin": "Jiang",
+      "blurb": "乐安蒋氏在宜兴、宁波、绍兴支系较多，近代入沪者众。",
+      "junwang": [
+        "乐安"
+      ],
+      "hall_names": [
+        "乐安堂",
+        "三径堂"
+      ],
+      "sources": [
+        "上图",
+        "南图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "jiang-yixing-sh",
+          "name": "宜兴乐安堂支",
+          "junwang": "乐安",
+          "hall": "乐安堂",
+          "arrived_shanghai": true,
+          "story": "宜兴蒋氏近代入沪从事文教与实业。",
+          "path": [
+            {
+              "place": "宜兴",
+              "place_id": "yixing",
+              "era": "明",
+              "year": 1550,
+              "lat": 31.34,
+              "lng": 119.82,
+              "event": "宜兴著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "宜兴蒋氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "乐安堂宜兴支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "jiang-fenghua-sh",
+          "name": "奉化三径堂支",
+          "junwang": "乐安",
+          "hall": "三径堂",
+          "arrived_shanghai": true,
+          "story": "奉化蒋氏与宁波帮网络相连，近代多活动于上海。",
+          "path": [
+            {
+              "place": "奉化",
+              "place_id": "fenghua",
+              "era": "明",
+              "year": 1500,
+              "lat": 29.66,
+              "lng": 121.41,
+              "event": "奉化著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民初",
+              "year": 1912,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "奉化蒋氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "三径堂奉化支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "冯",
+      "pinyin": "Feng",
+      "blurb": "始平、颍川冯氏在宁波、绍兴、扬州可见，开埠后入沪。",
+      "junwang": [
+        "始平",
+        "颍川"
+      ],
+      "hall_names": [
+        "始平堂",
+        "颍川堂"
+      ],
+      "sources": [
+        "上图",
+        "浙图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "feng-cixi-sh",
+          "name": "慈溪始平堂支",
+          "junwang": "始平",
+          "hall": "始平堂",
+          "arrived_shanghai": true,
+          "story": "慈溪冯氏随宁波帮入沪。",
+          "path": [
+            {
+              "place": "慈溪",
+              "place_id": "cixi",
+              "era": "明",
+              "year": 1500,
+              "lat": 30.17,
+              "lng": 121.27,
+              "event": "慈溪著籍",
+              "aliases": [
+                "慈谿"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1875,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "慈溪冯氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "始平堂慈溪支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "feng-yangzhou-sh",
+          "name": "扬州颍川堂支",
+          "junwang": "颍川",
+          "hall": "颍川堂",
+          "arrived_shanghai": true,
+          "story": "扬州冯氏盐商退潮后转进上海。",
+          "path": [
+            {
+              "place": "扬州",
+              "place_id": "yangzhou",
+              "era": "清",
+              "year": 1750,
+              "lat": 32.39,
+              "lng": 119.42,
+              "event": "扬州著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1895,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "维扬冯氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "颍川堂扬州支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "丁",
+      "pinyin": "Ding",
+      "blurb": "济阳丁氏在镇江、扬州、崇明一带较多，近代近沪迁徙频繁。",
+      "junwang": [
+        "济阳"
+      ],
+      "hall_names": [
+        "济阳堂"
+      ],
+      "sources": [
+        "上图",
+        "南图"
+      ],
+      "branches": [
+        {
+          "id": "ding-chongming-sh",
+          "name": "崇明济阳堂支",
+          "junwang": "济阳",
+          "hall": "济阳堂",
+          "arrived_shanghai": true,
+          "story": "崇明丁氏与上海一江之隔，近代大量进城。",
+          "path": [
+            {
+              "place": "崇明",
+              "place_id": "chongming",
+              "era": "明",
+              "year": 1600,
+              "lat": 31.63,
+              "lng": 121.4,
+              "event": "崇明著籍",
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末民初",
+              "year": 1900,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "入城",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "崇明丁氏宗谱",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "ding-zhenjiang-sh",
+          "name": "镇江济阳堂支",
+          "junwang": "济阳",
+          "hall": "济阳堂",
+          "arrived_shanghai": true,
+          "story": "镇江丁氏沿铁路与长江航线迁沪。",
+          "path": [
+            {
+              "place": "镇江",
+              "place_id": "zhenjiang",
+              "era": "清",
+              "year": 1750,
+              "lat": 32.19,
+              "lng": 119.45,
+              "event": "丹徒著籍",
+              "aliases": [
+                "丹徒"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清末",
+              "year": 1890,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "南京图书馆",
+              "type": "谱目",
+              "label": "丹徒丁氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "济阳堂镇江支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "姚",
+      "pinyin": "Yao",
+      "blurb": "吴兴姚氏在湖州、绍兴支系常见，近代入沪经营丝茶与文教。",
+      "junwang": [
+        "吴兴",
+        "南安"
+      ],
+      "hall_names": [
+        "吴兴堂",
+        "南安堂"
+      ],
+      "sources": [
+        "上图",
+        "浙图"
+      ],
+      "branches": [
+        {
+          "id": "yao-huzhou-sh",
+          "name": "湖州吴兴堂支",
+          "junwang": "吴兴",
+          "hall": "吴兴堂",
+          "arrived_shanghai": true,
+          "story": "湖州姚氏丝商入沪。",
+          "path": [
+            {
+              "place": "湖州",
+              "place_id": "huzhou",
+              "era": "明",
+              "year": 1500,
+              "lat": 30.87,
+              "lng": 120.09,
+              "event": "湖州著籍",
+              "aliases": [
+                "吴兴"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清同治后",
+              "year": 1870,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "丝业入沪",
+              "migration_type": "经商"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "吴兴姚氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "吴兴堂湖州支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "yao-shengxian-sh",
+          "name": "嵊县南安堂支",
+          "junwang": "南安",
+          "hall": "南安堂",
+          "arrived_shanghai": true,
+          "story": "嵊县姚氏近代入沪。",
+          "path": [
+            {
+              "place": "嵊县",
+              "place_id": "shengxian",
+              "era": "清",
+              "year": 1750,
+              "lat": 29.58,
+              "lng": 120.83,
+              "event": "嵊县著籍",
+              "aliases": [
+                "嵊州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "民国",
+              "year": 1920,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "浙江图书馆",
+              "type": "谱目",
+              "label": "嵊县姚氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "南安堂嵊县支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surname": "汪",
+      "pinyin": "Wang",
+      "blurb": "平阳汪氏为徽州大姓，绩溪、婺源、歙县汪商入沪极多。",
+      "junwang": [
+        "平阳"
+      ],
+      "hall_names": [
+        "平阳堂",
+        "越国堂"
+      ],
+      "sources": [
+        "上图",
+        "皖图"
+      ],
+      "branches": [
+        {
+          "id": "wang2-jixi-sh",
+          "name": "绩溪平阳堂支",
+          "junwang": "平阳",
+          "hall": "平阳堂",
+          "arrived_shanghai": true,
+          "story": "绩溪汪氏茶墨贸易延伸至上海。",
+          "path": [
+            {
+              "place": "绩溪",
+              "place_id": "jixi",
+              "era": "明",
+              "year": 1480,
+              "lat": 30.07,
+              "lng": 118.58,
+              "event": "绩溪著籍",
+              "aliases": [
+                "徽州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1880,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "绩溪汪氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "平阳堂绩溪支",
+              "uri": ""
+            }
+          ]
+        },
+        {
+          "id": "wang2-yixian-sh",
+          "name": "黟县越国堂支",
+          "junwang": "平阳",
+          "hall": "越国堂",
+          "arrived_shanghai": true,
+          "story": "黟县汪氏随徽帮入沪。",
+          "path": [
+            {
+              "place": "黟县",
+              "place_id": "yixian",
+              "era": "明",
+              "year": 1500,
+              "lat": 29.93,
+              "lng": 117.94,
+              "event": "黟县著籍",
+              "aliases": [
+                "徽州"
+              ],
+              "migration_type": "垦殖"
+            },
+            {
+              "place": "上海",
+              "place_id": "shanghai",
+              "era": "清光绪",
+              "year": 1888,
+              "lat": 31.23,
+              "lng": 121.47,
+              "event": "迁沪",
+              "migration_type": "垦殖"
+            }
+          ],
+          "evidence": [
+            {
+              "library": "安徽图书馆",
+              "type": "谱目",
+              "label": "黟县汪氏宗谱",
+              "uri": ""
+            },
+            {
+              "library": "上海图书馆",
+              "type": "家谱",
+              "label": "越国堂黟县支",
+              "uri": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

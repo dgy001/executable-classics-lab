@@ -1,0 +1,183 @@
+.wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* Always-rendered hover bridge on the wrap itself. Even when the popover
+   is hidden, this 18px-tall transparent strip sits below the badge so the
+   cursor's first downward motion stays "inside .wrap" and doesn't fire
+   onMouseLeave → scheduleClose before the popover has had a render frame
+   to mount. The strip is only ACTIVE when the wrap is hovered (or its
+   popover is open) so it never blocks pointer events on the rest of the
+   topbar. */
+.wrap::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: -8px;
+  right: -8px;
+  height: 18px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.wrap:hover::after,
+.wrap:focus-within::after {
+  pointer-events: auto;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
+  cursor: default;
+  user-select: none;
+  line-height: 1.5;
+}
+
+.badge svg { display: block; }
+
+.badge:hover, .badge:focus-within {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.popover {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 60;
+  min-width: 320px;
+  max-width: min(520px, 86vw);
+  max-height: 70vh;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+  padding: 8px 6px 8px 8px;
+  padding-top: 10px;
+  /* Visual gap between badge bottom and popover top — feels less crowded
+     than touching them. The hover-bridge below covers the gap so the
+     cursor can cross it without losing focus. */
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+  color: var(--ink);
+  text-align: left;
+}
+
+/* Invisible hover-bridge spanning the visual gap between badge bottom and
+   the popover's top edge. Without it, the gap above triggers the wrap's
+   onMouseLeave during the cursor transit and the popover flashes closed.
+   The pseudo-element is hit-test-only — fully transparent. */
+.popover::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -12px;
+  height: 14px;
+  background: transparent;
+  pointer-events: auto;
+}
+
+.popover[hidden] { display: none; }
+
+.heading {
+  font-size: 11px;
+  color: var(--muted);
+  padding: 2px 8px 6px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 4px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  overflow-y: auto;
+  max-height: calc(70vh - 56px);
+  padding-right: 2px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.row:hover { background: var(--bg); }
+
+.row.onPath {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.row.current {
+  background: rgba(31, 31, 31, 0.06);
+  font-weight: 700;
+}
+
+.row.current::after {
+  content: '◆';
+  margin-left: 6px;
+  color: var(--accent);
+  font-size: 10px;
+}
+
+.guide {
+  color: #B4A793;
+  font-family: 'Menlo', 'Consolas', monospace;
+  font-size: 11px;
+  white-space: pre;
+  flex-shrink: 0;
+}
+
+.title {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Inline spinner before a still-generating node's (possibly empty) title. */
+.spinner {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  vertical-align: -1px;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+  border-top-color: transparent;
+  animation: treeSpin 0.8s linear infinite;
+}
+@keyframes treeSpin { to { transform: rotate(360deg); } }
+
+@media (max-width: 720px) {
+  .popover { min-width: 260px; max-width: 92vw; }
+  /* Catalog now opens as a bottom sheet on mobile — give rows comfortable
+     touch-readable sizing rather than the cramped desktop-dropdown size. */
+  .row { font-size: 14px; padding: 9px 8px; }
+  .guide { font-size: 13px; }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "book2world-papermaking-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "build:live": "PUBLIC_BASE_PATH=dianjing-live/compiler PUBLIC_OUT_DIR=dist-dianjing-live vite build",
+    "smoke": "node scripts/smoke_workflow.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "app": "npm run build && node server.mjs",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "vite": "^7.1.3"
+  },
+  "dependencies": {
+    "opencc-js": "1.4.2"
+  }
+}

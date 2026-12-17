@@ -1,0 +1,71 @@
+[
+  {
+    "id": "jiuzhang-yingbuzu-buy-sheep",
+    "source": {
+      "institution": "上海图书馆",
+      "dataset": "上海图书馆古籍数据库",
+      "title": "九章算術九卷",
+      "edition": "清乾隆四十二年刻本",
+      "chapter": "卷七·盈不足（章节定位依据公版文本；该馆藏版本页码未复核）",
+      "pageOrLocator": "DOI STGJ147344；索书号 線普長328521-29521；题面定位为“今有共買羊”条，具体扫描页待官方 PDF API 复核",
+      "uri": "http://data.library.sh.cn/gj/resource/instance/iskbxo6oktxd41ox",
+      "itemUri": "http://data.library.sh.cn/gj/resource/item/0bzibu1hig0gaign",
+      "doi": "STGJ147344",
+      "shelfMark": "線普長328521-29521",
+      "accessedAt": "2026-08-23",
+      "license": "官方书目元数据仅作署名引用并保留稳定 URI；竞赛官网标注 All rights reserved；原典文本为公版",
+      "redistributionStatus": "仅展示经外部开放文本核对的公版原文节选，不展示或再发布馆藏扫描图"
+    },
+    "transcription": {
+      "text": "今有共買羊，人出五，不足四十五；人出七，不足三。問人數、羊價各幾何？答曰：二十一人，羊價一百五十。其一術曰：置所出率，以少減多，餘為法。兩盈、兩不足，以少減多，餘為實。實如法而一得人數。以所出率乘之，減盈、增不足，即物價。",
+      "status": "verified",
+      "verificationSource": "中国哲学书电子化计划与维基文库《九章算術·盈不足》公版文本；与上海图书馆官方馆藏书目记录交叉使用",
+      "problemSegments": [
+        { "id": "problem-context", "text": "今有共買羊，", "layer": "historical-source" },
+        { "id": "problem-rate-1", "text": "人出五，", "layer": "historical-source" },
+        { "id": "problem-shortfall-1", "text": "不足四十五；", "layer": "historical-source" },
+        { "id": "problem-rate-2", "text": "人出七，", "layer": "historical-source" },
+        { "id": "problem-shortfall-2", "text": "不足三。", "layer": "historical-source" },
+        { "id": "problem-question", "text": "問人數、羊價各幾何？", "layer": "historical-source" }
+      ],
+      "methodSegments": [
+        { "id": "method-setup", "text": "其一術曰：", "layer": "historical-source" },
+        { "id": "method-divisor", "text": "置所出率，以少減多，餘為法。", "layer": "historical-source" },
+        { "id": "method-dividend", "text": "兩盈、兩不足，以少減多，餘為實。", "layer": "historical-source" },
+        { "id": "method-division", "text": "實如法而一得人數。", "layer": "historical-source" },
+        { "id": "method-price", "text": "以所出率乘之，減盈、增不足，即物價。", "layer": "historical-source" }
+      ]
+    },
+    "executableUnit": {
+      "title": "共買羊｜兩不足",
+      "originalProblem": "今有共買羊，人出五，不足四十五；人出七，不足三。問人數、羊價各幾何？",
+      "parameters": [
+        { "id": "r1", "label": "第一次每人出资", "classicalLabel": "所出率・一", "defaultValue": "5", "unit": "钱", "sourceSegmentIds": ["problem-rate-1"] },
+        { "id": "s1", "label": "第一次不足", "classicalLabel": "不足・一", "defaultValue": "45", "unit": "钱", "sourceSegmentIds": ["problem-shortfall-1"] },
+        { "id": "r2", "label": "第二次每人出资", "classicalLabel": "所出率・二", "defaultValue": "7", "unit": "钱", "sourceSegmentIds": ["problem-rate-2"] },
+        { "id": "s2", "label": "第二次不足", "classicalLabel": "不足・二", "defaultValue": "3", "unit": "钱", "sourceSegmentIds": ["problem-shortfall-2"] }
+      ],
+      "steps": [
+        { "id": "divisor", "order": 1, "classicalTerm": "法", "title": "求出资率之差", "modernExplanation": "第二次所出率减第一次所出率，得到每人多出的份额。", "formulaTemplate": "法 = r2 − r1", "sourceMappingIds": ["mapping-divisor"] },
+        { "id": "dividend", "order": 2, "classicalTerm": "實", "title": "求不足之差", "modernExplanation": "第一次不足减第二次不足，得到两次短缺缩小的总量。", "formulaTemplate": "實 = s1 − s2", "sourceMappingIds": ["mapping-dividend"] },
+        { "id": "people", "order": 3, "classicalTerm": "人數", "title": "实如法而一", "modernExplanation": "用“實”除以“法”，得到共同购买的人数；若有分数，保留准确分数。", "formulaTemplate": "人数 = 實 ÷ 法", "sourceMappingIds": ["mapping-people"] },
+        { "id": "price", "order": 4, "classicalTerm": "物價", "title": "以不足补其价", "modernExplanation": "第一次每人出资乘人数，再加第一次不足，得到羊价。", "formulaTemplate": "羊价 = r1 × 人数 + s1", "sourceMappingIds": ["mapping-price"] },
+        { "id": "verify", "order": 5, "classicalTerm": "復核", "title": "以第二组数据复核", "modernExplanation": "用第二次出资率与第二次不足独立计算，结果必须与物价相同。", "formulaTemplate": "复核 = r2 × 人数 + s2", "sourceMappingIds": ["mapping-verify"] }
+      ],
+      "outputs": ["people", "price", "verification"],
+      "sourceMappings": [
+        { "id": "mapping-divisor", "segmentIds": ["problem-rate-1", "problem-rate-2", "method-divisor"], "excerpt": "人出五……人出七；置所出率，以少減多，餘為法", "note": "参数取自题面，“法”与相减规则取自紧随本题的“其一术”；现代变量表达属于编辑转译。" },
+        { "id": "mapping-dividend", "segmentIds": ["problem-shortfall-1", "problem-shortfall-2", "method-dividend"], "excerpt": "不足四十五……不足三；兩不足，以少減多，餘為實", "note": "当前两不足特例用不足之差形成“實”。" },
+        { "id": "mapping-people", "segmentIds": ["problem-question", "method-division"], "excerpt": "問人數……實如法而一得人數", "note": "用實除以法，程序保留分数。" },
+        { "id": "mapping-price", "segmentIds": ["problem-question", "method-price"], "excerpt": "問……羊價各幾何；以所出率乘之……增不足，即物價", "note": "按“其一术”用第一组不足关系重建物价。" },
+        { "id": "mapping-verify", "segmentIds": ["problem-rate-2", "problem-shortfall-2", "problem-question", "method-price"], "excerpt": "人出七，不足三；以所出率乘之……增不足，即物價", "note": "现代交叉复核步骤，依据题面的第二组约束与同一物价重建规则。" }
+      ]
+    },
+    "verification": {
+      "expectedResult": "默认参数得到二十一人，羊价一百五十；两组约束计算出的物价完全相同。",
+      "modernMethod": "设人数为 x、羊价为 y，则 y = r1x + s1 = r2x + s2。",
+      "reviewStatus": "逐项编辑转译（OpenAI Codex 辅助），并经自动测试、真实浏览器验收与来源对照；未声称得到馆方或独立专家审核",
+      "originalAnswer": "答曰：二十一人，羊價一百五十。"
+    }
+  }
+]

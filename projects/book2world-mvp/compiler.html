@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14120d" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="运行典籍：说一句你记得的情节，自动找到原文并编译成像素小游戏。" />
+    <link rel="stylesheet" href="/src/styles.css?v=universal-13" />
+    <title>运行典籍 · Book2World</title>
+  </head>
+  <body class="compiler-page">
+    <main class="compiler-lobby">
+      <header class="compiler-brandbar">
+        <a class="brand" href="./" aria-label="运行典籍首页"><span class="brand-seal">游</span><span><strong>运行典籍</strong><small>BOOK → PLAYABLE WORLD</small></span></a>
+        <p>不是读一段古文，而是进去把它做一遍。</p>
+        <button class="compiler-return" id="return-parent" type="button">← 返回三境</button>
+      </header>
+
+      <section class="compiler-hero" aria-labelledby="compiler-title">
+        <div class="compiler-intro">
+          <p class="compiler-kicker">BOOK2WORLD COMPILER</p>
+          <h1 id="compiler-title">说一句你记得的情节，<br /><em>进去玩它的原典。</em></h1>
+          <p>不用知道篇名，也不用背出原文。系统会先辨认你说的是哪个典故，找到出处与原文，再重新生成场景、角色、物件和玩法。</p>
+          <div class="compiler-proof">
+            <span><b>01</b>辨认典故</span><span><b>02</b>找到原文</span><span><b>03</b>编译玩法</span><span><b>04</b>生成世界</span>
+          </div>
+        </div>
+
+        <div class="compiler-input-card">
+          <label for="classic-input"><span>原文，或者你记得的一点线索</span><small>哪怕只是一句很模糊的白话也可以</small></label>
+          <textarea id="classic-input" rows="9">我记得有个农夫，偶然捡到一只撞树死掉的兔子，后来就不干活了，天天在树旁等下一只。</textarea>
+          <div class="compiler-examples">
+            <button type="button" data-sample="rabbit">模糊说“守株待兔”</button>
+            <button type="button" data-sample="banquet">模糊说“鸿门宴”</button>
+            <button type="button" data-sample="print">直接输入《负荆请罪》</button>
+          </div>
+          <button class="compile-button" id="compile-button" type="button"><span>辨认典故并生成世界</span><b>→</b></button>
+          <button class="saved-game-button" id="saved-game-button" type="button" disabled>
+            <span><b>继续玩最近生成的世界</b><small id="saved-game-status">正在寻找存档…</small></span><em>▶</em>
+          </button>
+          <div class="compile-progress" id="compile-progress" aria-live="polite">
+            <header class="generation-head">
+              <small>BOOK2WORLD · 正在运行</small>
+              <h2>一句线索，正在长成一个世界。</h2>
+              <p>你不用盯着按钮猜。每完成一步，这里都会亮起来。</p>
+            </header>
+            <ol class="generation-steps" id="generation-steps">
+              <li data-stage="resolving"><b>01</b><span>辨认典故</span></li>
+              <li data-stage="found"><b>02</b><span>找到原文</span></li>
+              <li data-stage="compiling"><b>03</b><span>编排玩法</span></li>
+              <li data-stage="generating"><b>04</b><span>生成素材</span></li>
+              <li data-stage="assembling"><b>05</b><span>装配世界</span></li>
+            </ol>
+            <div><i></i><span id="compile-progress-text">正在读懂原文…</span></div>
+            <span class="compile-meter"><i id="compile-progress-fill"></i></span>
+            <article class="source-found" id="source-found" hidden>
+              <small>已找到原典</small>
+              <h2><span id="resolved-title">正在辨认</span><em id="resolved-work"></em></h2>
+              <p id="resolved-reason"></p>
+              <blockquote id="resolved-text"></blockquote>
+            </article>
+            <button class="generation-close" id="generation-close" type="button" hidden>返回修改线索</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/compiler.js?v=universal-13"></script>
+  </body>
+</html>

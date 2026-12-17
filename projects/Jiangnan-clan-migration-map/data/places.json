@@ -1,0 +1,917 @@
+{
+  "canonical": {
+    "shanghai": {
+      "name": "上海",
+      "modern": "上海市",
+      "province": "上海",
+      "lat": 31.23,
+      "lng": 121.47
+    },
+    "songjiang": {
+      "name": "松江",
+      "modern": "上海市松江区",
+      "province": "上海",
+      "lat": 31.03,
+      "lng": 121.23
+    },
+    "jiading": {
+      "name": "嘉定",
+      "modern": "上海市嘉定区",
+      "province": "上海",
+      "lat": 31.38,
+      "lng": 121.25
+    },
+    "chongming": {
+      "name": "崇明",
+      "modern": "上海市崇明区",
+      "province": "上海",
+      "lat": 31.63,
+      "lng": 121.4
+    },
+    "qingpu": {
+      "name": "青浦",
+      "modern": "上海市青浦区",
+      "province": "上海",
+      "lat": 31.15,
+      "lng": 121.12
+    },
+    "jinshan": {
+      "name": "金山",
+      "modern": "上海市金山区",
+      "province": "上海",
+      "lat": 30.72,
+      "lng": 121.34
+    },
+    "nanhui": {
+      "name": "南汇",
+      "modern": "上海市浦东新区",
+      "province": "上海",
+      "lat": 31.05,
+      "lng": 121.76
+    },
+    "chuansha": {
+      "name": "川沙",
+      "modern": "上海市浦东新区",
+      "province": "上海",
+      "lat": 31.19,
+      "lng": 121.7
+    },
+    "baoshan": {
+      "name": "宝山",
+      "modern": "上海市宝山区",
+      "province": "上海",
+      "lat": 31.4,
+      "lng": 121.48
+    },
+    "pudong": {
+      "name": "浦东",
+      "modern": "上海市浦东新区",
+      "province": "上海",
+      "lat": 31.22,
+      "lng": 121.54
+    },
+    "suzhou": {
+      "name": "苏州",
+      "modern": "苏州市",
+      "province": "江苏",
+      "lat": 31.3,
+      "lng": 120.58
+    },
+    "wuxian": {
+      "name": "吴县",
+      "modern": "苏州市",
+      "province": "江苏",
+      "lat": 31.3,
+      "lng": 120.58
+    },
+    "kunshan": {
+      "name": "昆山",
+      "modern": "昆山市",
+      "province": "江苏",
+      "lat": 31.39,
+      "lng": 120.98
+    },
+    "wujiang": {
+      "name": "吴江",
+      "modern": "苏州市吴江区",
+      "province": "江苏",
+      "lat": 31.14,
+      "lng": 120.64
+    },
+    "changshu": {
+      "name": "常熟",
+      "modern": "常熟市",
+      "province": "江苏",
+      "lat": 31.65,
+      "lng": 120.75
+    },
+    "taicang": {
+      "name": "太仓",
+      "modern": "太仓市",
+      "province": "江苏",
+      "lat": 31.46,
+      "lng": 121.13
+    },
+    "zhangjiagang": {
+      "name": "张家港",
+      "modern": "张家港市",
+      "province": "江苏",
+      "lat": 31.88,
+      "lng": 120.55
+    },
+    "wuxi": {
+      "name": "无锡",
+      "modern": "无锡市",
+      "province": "江苏",
+      "lat": 31.57,
+      "lng": 120.3
+    },
+    "jiangyin": {
+      "name": "江阴",
+      "modern": "江阴市",
+      "province": "江苏",
+      "lat": 31.92,
+      "lng": 120.28
+    },
+    "yixing": {
+      "name": "宜兴",
+      "modern": "宜兴市",
+      "province": "江苏",
+      "lat": 31.34,
+      "lng": 119.82
+    },
+    "changzhou": {
+      "name": "常州",
+      "modern": "常州市",
+      "province": "江苏",
+      "lat": 31.81,
+      "lng": 119.97
+    },
+    "wujin": {
+      "name": "武进",
+      "modern": "常州市武进区",
+      "province": "江苏",
+      "lat": 31.7,
+      "lng": 119.94
+    },
+    "yangzhou": {
+      "name": "扬州",
+      "modern": "扬州市",
+      "province": "江苏",
+      "lat": 32.39,
+      "lng": 119.42
+    },
+    "nanjing": {
+      "name": "南京",
+      "modern": "南京市",
+      "province": "江苏",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "zhenjiang": {
+      "name": "镇江",
+      "modern": "镇江市",
+      "province": "江苏",
+      "lat": 32.19,
+      "lng": 119.45
+    },
+    "danyang": {
+      "name": "丹阳",
+      "modern": "丹阳市",
+      "province": "江苏",
+      "lat": 32.0,
+      "lng": 119.58
+    },
+    "nantong": {
+      "name": "南通",
+      "modern": "南通市",
+      "province": "江苏",
+      "lat": 32.01,
+      "lng": 120.86
+    },
+    "haimen": {
+      "name": "海门",
+      "modern": "南通市海门区",
+      "province": "江苏",
+      "lat": 31.89,
+      "lng": 121.18
+    },
+    "qidong": {
+      "name": "启东",
+      "modern": "启东市",
+      "province": "江苏",
+      "lat": 31.81,
+      "lng": 121.66
+    },
+    "rugao": {
+      "name": "如皋",
+      "modern": "如皋市",
+      "province": "江苏",
+      "lat": 32.39,
+      "lng": 120.57
+    },
+    "huaian": {
+      "name": "淮安",
+      "modern": "淮安市",
+      "province": "江苏",
+      "lat": 33.61,
+      "lng": 119.02
+    },
+    "yancheng": {
+      "name": "盐城",
+      "modern": "盐城市",
+      "province": "江苏",
+      "lat": 33.38,
+      "lng": 120.14
+    },
+    "xuzhou": {
+      "name": "徐州",
+      "modern": "徐州市",
+      "province": "江苏",
+      "lat": 34.26,
+      "lng": 117.19
+    },
+    "hangzhou": {
+      "name": "杭州",
+      "modern": "杭州市",
+      "province": "浙江",
+      "lat": 30.27,
+      "lng": 120.15
+    },
+    "haining": {
+      "name": "海宁",
+      "modern": "海宁市",
+      "province": "浙江",
+      "lat": 30.53,
+      "lng": 120.69
+    },
+    "yuhang": {
+      "name": "余杭",
+      "modern": "杭州市余杭区",
+      "province": "浙江",
+      "lat": 30.42,
+      "lng": 120.3
+    },
+    "huzhou": {
+      "name": "湖州",
+      "modern": "湖州市",
+      "province": "浙江",
+      "lat": 30.87,
+      "lng": 120.09
+    },
+    "nanxun": {
+      "name": "南浔",
+      "modern": "湖州市南浔区",
+      "province": "浙江",
+      "lat": 30.85,
+      "lng": 120.43
+    },
+    "deqing": {
+      "name": "德清",
+      "modern": "德清县",
+      "province": "浙江",
+      "lat": 30.54,
+      "lng": 119.97
+    },
+    "jiaxing": {
+      "name": "嘉兴",
+      "modern": "嘉兴市",
+      "province": "浙江",
+      "lat": 30.75,
+      "lng": 120.76
+    },
+    "pinghu": {
+      "name": "平湖",
+      "modern": "平湖市",
+      "province": "浙江",
+      "lat": 30.7,
+      "lng": 121.02
+    },
+    "tongxiang": {
+      "name": "桐乡",
+      "modern": "桐乡市",
+      "province": "浙江",
+      "lat": 30.63,
+      "lng": 120.56
+    },
+    "haiyan": {
+      "name": "海盐",
+      "modern": "海盐县",
+      "province": "浙江",
+      "lat": 30.53,
+      "lng": 120.95
+    },
+    "ningbo": {
+      "name": "宁波",
+      "modern": "宁波市",
+      "province": "浙江",
+      "lat": 29.87,
+      "lng": 121.55
+    },
+    "yinxian": {
+      "name": "鄞县",
+      "modern": "宁波市鄞州区",
+      "province": "浙江",
+      "lat": 29.82,
+      "lng": 121.55
+    },
+    "zhenhai": {
+      "name": "镇海",
+      "modern": "宁波市镇海区",
+      "province": "浙江",
+      "lat": 29.95,
+      "lng": 121.72
+    },
+    "cixi": {
+      "name": "慈溪",
+      "modern": "慈溪市",
+      "province": "浙江",
+      "lat": 30.17,
+      "lng": 121.27
+    },
+    "yuyao": {
+      "name": "余姚",
+      "modern": "余姚市",
+      "province": "浙江",
+      "lat": 30.04,
+      "lng": 121.15
+    },
+    "fenghua": {
+      "name": "奉化",
+      "modern": "宁波市奉化区",
+      "province": "浙江",
+      "lat": 29.66,
+      "lng": 121.41
+    },
+    "ninghai": {
+      "name": "宁海",
+      "modern": "宁海县",
+      "province": "浙江",
+      "lat": 29.3,
+      "lng": 121.43
+    },
+    "xiangshan": {
+      "name": "象山",
+      "modern": "象山县",
+      "province": "浙江",
+      "lat": 29.48,
+      "lng": 121.87
+    },
+    "shaoxing": {
+      "name": "绍兴",
+      "modern": "绍兴市",
+      "province": "浙江",
+      "lat": 30.0,
+      "lng": 120.58
+    },
+    "shangyu": {
+      "name": "上虞",
+      "modern": "绍兴市上虞区",
+      "province": "浙江",
+      "lat": 30.03,
+      "lng": 120.87
+    },
+    "zhuji": {
+      "name": "诸暨",
+      "modern": "诸暨市",
+      "province": "浙江",
+      "lat": 29.71,
+      "lng": 120.24
+    },
+    "shengxian": {
+      "name": "嵊县",
+      "modern": "嵊州市",
+      "province": "浙江",
+      "lat": 29.58,
+      "lng": 120.83
+    },
+    "wenzhou": {
+      "name": "温州",
+      "modern": "温州市",
+      "province": "浙江",
+      "lat": 28.0,
+      "lng": 120.7
+    },
+    "ruian": {
+      "name": "瑞安",
+      "modern": "瑞安市",
+      "province": "浙江",
+      "lat": 27.78,
+      "lng": 120.65
+    },
+    "yueqing": {
+      "name": "乐清",
+      "modern": "乐清市",
+      "province": "浙江",
+      "lat": 28.12,
+      "lng": 120.98
+    },
+    "taizhou": {
+      "name": "台州",
+      "modern": "台州市",
+      "province": "浙江",
+      "lat": 28.66,
+      "lng": 121.42
+    },
+    "huangyan": {
+      "name": "黄岩",
+      "modern": "台州市黄岩区",
+      "province": "浙江",
+      "lat": 28.65,
+      "lng": 121.26
+    },
+    "jinhua": {
+      "name": "金华",
+      "modern": "金华市",
+      "province": "浙江",
+      "lat": 29.08,
+      "lng": 119.65
+    },
+    "lanxi": {
+      "name": "兰溪",
+      "modern": "兰溪市",
+      "province": "浙江",
+      "lat": 29.21,
+      "lng": 119.46
+    },
+    "yiwu": {
+      "name": "义乌",
+      "modern": "义乌市",
+      "province": "浙江",
+      "lat": 29.31,
+      "lng": 120.07
+    },
+    "dongyang": {
+      "name": "东阳",
+      "modern": "东阳市",
+      "province": "浙江",
+      "lat": 29.29,
+      "lng": 120.24
+    },
+    "quzhou": {
+      "name": "衢州",
+      "modern": "衢州市",
+      "province": "浙江",
+      "lat": 28.97,
+      "lng": 118.87
+    },
+    "lishui": {
+      "name": "丽水",
+      "modern": "丽水市",
+      "province": "浙江",
+      "lat": 28.45,
+      "lng": 119.92
+    },
+    "hefei": {
+      "name": "合肥",
+      "modern": "合肥市",
+      "province": "安徽",
+      "lat": 31.82,
+      "lng": 117.23
+    },
+    "huizhou": {
+      "name": "徽州",
+      "modern": "黄山市",
+      "province": "安徽",
+      "lat": 29.72,
+      "lng": 118.34
+    },
+    "xiuning": {
+      "name": "休宁",
+      "modern": "黄山市休宁县",
+      "province": "安徽",
+      "lat": 29.79,
+      "lng": 118.18
+    },
+    "shexian": {
+      "name": "歙县",
+      "modern": "黄山市歙县",
+      "province": "安徽",
+      "lat": 29.86,
+      "lng": 118.43
+    },
+    "jixi": {
+      "name": "绩溪",
+      "modern": "宣城市绩溪县",
+      "province": "安徽",
+      "lat": 30.07,
+      "lng": 118.58
+    },
+    "wuyuan": {
+      "name": "婺源",
+      "modern": "上饶市婺源县",
+      "province": "江西",
+      "lat": 29.25,
+      "lng": 117.86
+    },
+    "qimen": {
+      "name": "祁门",
+      "modern": "黄山市祁门县",
+      "province": "安徽",
+      "lat": 29.86,
+      "lng": 117.72
+    },
+    "yixian": {
+      "name": "黟县",
+      "modern": "黄山市黟县",
+      "province": "安徽",
+      "lat": 29.93,
+      "lng": 117.94
+    },
+    "anqing": {
+      "name": "安庆",
+      "modern": "安庆市",
+      "province": "安徽",
+      "lat": 30.53,
+      "lng": 117.05
+    },
+    "tongcheng": {
+      "name": "桐城",
+      "modern": "桐城市",
+      "province": "安徽",
+      "lat": 31.04,
+      "lng": 116.97
+    },
+    "wuhu": {
+      "name": "芜湖",
+      "modern": "芜湖市",
+      "province": "安徽",
+      "lat": 31.33,
+      "lng": 118.38
+    },
+    "xuancheng": {
+      "name": "宣城",
+      "modern": "宣城市",
+      "province": "安徽",
+      "lat": 30.94,
+      "lng": 118.75
+    },
+    "jingxian": {
+      "name": "泾县",
+      "modern": "宣城市泾县",
+      "province": "安徽",
+      "lat": 30.69,
+      "lng": 118.41
+    },
+    "ningguo": {
+      "name": "宁国",
+      "modern": "宁国市",
+      "province": "安徽",
+      "lat": 30.63,
+      "lng": 118.98
+    },
+    "yingchuan": {
+      "name": "颍川",
+      "modern": "河南省许昌市一带",
+      "province": "河南",
+      "lat": 34.04,
+      "lng": 113.85
+    },
+    "taiyuan": {
+      "name": "太原",
+      "modern": "太原市",
+      "province": "山西",
+      "lat": 37.87,
+      "lng": 112.55
+    },
+    "langya": {
+      "name": "琅琊",
+      "modern": "山东省临沂市一带",
+      "province": "山东",
+      "lat": 35.1,
+      "lng": 118.35
+    },
+    "qinghe": {
+      "name": "清河",
+      "modern": "河北省清河县一带",
+      "province": "河北",
+      "lat": 37.07,
+      "lng": 115.67
+    },
+    "longxi": {
+      "name": "陇西",
+      "modern": "甘肃省定西一带",
+      "province": "甘肃",
+      "lat": 35.0,
+      "lng": 104.6
+    },
+    "donghai": {
+      "name": "东海",
+      "modern": "江苏省连云港一带",
+      "province": "江苏",
+      "lat": 34.6,
+      "lng": 119.2
+    },
+    "runan": {
+      "name": "汝南",
+      "modern": "河南省驻马店一带",
+      "province": "河南",
+      "lat": 33.0,
+      "lng": 114.35
+    },
+    "yanling": {
+      "name": "延陵",
+      "modern": "常州市一带",
+      "province": "江苏",
+      "lat": 31.78,
+      "lng": 119.95
+    },
+    "peiguo": {
+      "name": "沛国",
+      "modern": "江苏省沛县一带",
+      "province": "江苏",
+      "lat": 34.73,
+      "lng": 116.94
+    },
+    "wuxing": {
+      "name": "吴兴",
+      "modern": "湖州市",
+      "province": "浙江",
+      "lat": 30.87,
+      "lng": 120.09
+    },
+    "kuaiji": {
+      "name": "会稽",
+      "modern": "绍兴市",
+      "province": "浙江",
+      "lat": 30.0,
+      "lng": 120.58
+    },
+    "boling": {
+      "name": "博陵",
+      "modern": "河北省安国一带",
+      "province": "河北",
+      "lat": 38.42,
+      "lng": 115.32
+    },
+    "fanyang": {
+      "name": "范阳",
+      "modern": "河北省涿州一带",
+      "province": "河北",
+      "lat": 39.49,
+      "lng": 115.97
+    },
+    "hongnong": {
+      "name": "弘农",
+      "modern": "河南省灵宝一带",
+      "province": "河南",
+      "lat": 34.5,
+      "lng": 110.87
+    },
+    "chenliu": {
+      "name": "陈留",
+      "modern": "河南省开封一带",
+      "province": "河南",
+      "lat": 34.65,
+      "lng": 114.5
+    },
+    "tianshui": {
+      "name": "天水",
+      "modern": "天水市",
+      "province": "甘肃",
+      "lat": 34.58,
+      "lng": 105.72
+    }
+  },
+  "aliases": {
+    "上海": "shanghai",
+    "沪": "shanghai",
+    "申": "shanghai",
+    "上海县": "shanghai",
+    "松江府": "songjiang",
+    "松江": "songjiang",
+    "华亭": "songjiang",
+    "嘉定": "jiading",
+    "嘉定县": "jiading",
+    "崇明": "chongming",
+    "崇明县": "chongming",
+    "青浦": "qingpu",
+    "青浦县": "qingpu",
+    "金山": "jinshan",
+    "金山县": "jinshan",
+    "南汇": "nanhui",
+    "南汇县": "nanhui",
+    "川沙": "chuansha",
+    "川沙厅": "chuansha",
+    "川沙县": "chuansha",
+    "宝山": "baoshan",
+    "宝山县": "baoshan",
+    "浦东": "pudong",
+    "苏州": "suzhou",
+    "蘇州": "suzhou",
+    "苏州府": "suzhou",
+    "吴县": "wuxian",
+    "吳縣": "wuxian",
+    "吴郡": "wuxian",
+    "苏州府吴县": "wuxian",
+    "蘇州府吳縣": "wuxian",
+    "苏州吴县": "wuxian",
+    "蘇州吳縣": "wuxian",
+    "江苏苏州府吴县": "wuxian",
+    "江苏吴县": "wuxian",
+    "昆山": "kunshan",
+    "崑山": "kunshan",
+    "昆山县": "kunshan",
+    "吴江": "wujiang",
+    "吴江县": "wujiang",
+    "常熟": "changshu",
+    "常熟县": "changshu",
+    "昭文": "changshu",
+    "太仓": "taicang",
+    "太仓州": "taicang",
+    "镇洋": "taicang",
+    "张家港": "zhangjiagang",
+    "沙洲": "zhangjiagang",
+    "无锡": "wuxi",
+    "無錫": "wuxi",
+    "无锡县": "wuxi",
+    "金匮": "wuxi",
+    "江阴": "jiangyin",
+    "江阴县": "jiangyin",
+    "宜兴": "yixing",
+    "宜兴县": "yixing",
+    "荆溪": "yixing",
+    "常州": "changzhou",
+    "常州府": "changzhou",
+    "武进": "wujin",
+    "武进县": "wujin",
+    "阳湖": "changzhou",
+    "扬州": "yangzhou",
+    "揚州": "yangzhou",
+    "江都": "yangzhou",
+    "甘泉": "yangzhou",
+    "南京": "nanjing",
+    "金陵": "nanjing",
+    "江宁": "nanjing",
+    "上元": "nanjing",
+    "镇江": "zhenjiang",
+    "鎮江": "zhenjiang",
+    "丹徒": "zhenjiang",
+    "丹阳": "danyang",
+    "丹阳县": "danyang",
+    "南通": "nantong",
+    "通州": "nantong",
+    "通州直隶州": "nantong",
+    "海门": "haimen",
+    "海门厅": "haimen",
+    "海门县": "haimen",
+    "启东": "qidong",
+    "啟東": "qidong",
+    "如皋": "rugao",
+    "如皋县": "rugao",
+    "淮安": "huaian",
+    "淮阴": "huaian",
+    "山阳": "huaian",
+    "盐城": "yancheng",
+    "鹽城": "yancheng",
+    "徐州": "xuzhou",
+    "杭州": "hangzhou",
+    "臨安": "hangzhou",
+    "钱塘": "hangzhou",
+    "仁和": "hangzhou",
+    "海宁": "haining",
+    "海宁州": "haining",
+    "海宁县": "haining",
+    "余杭": "yuhang",
+    "餘杭": "yuhang",
+    "湖州": "huzhou",
+    "湖州府": "huzhou",
+    "乌程": "huzhou",
+    "归安": "huzhou",
+    "南浔": "nanxun",
+    "南潯": "nanxun",
+    "德清": "deqing",
+    "德清县": "deqing",
+    "嘉兴": "jiaxing",
+    "嘉兴府": "jiaxing",
+    "秀水": "jiaxing",
+    "平湖": "pinghu",
+    "平湖县": "pinghu",
+    "桐乡": "tongxiang",
+    "桐乡县": "tongxiang",
+    "海盐": "haiyan",
+    "海盐县": "haiyan",
+    "宁波": "ningbo",
+    "寧波": "ningbo",
+    "明州": "ningbo",
+    "鄞": "yinxian",
+    "鄞县": "yinxian",
+    "鄞縣": "yinxian",
+    "宁波府鄞县": "yinxian",
+    "寧波府鄞縣": "yinxian",
+    "浙江宁波府鄞县": "yinxian",
+    "镇海": "zhenhai",
+    "鎮海": "zhenhai",
+    "镇海县": "zhenhai",
+    "慈溪": "cixi",
+    "慈谿": "cixi",
+    "慈溪县": "cixi",
+    "余姚": "yuyao",
+    "餘姚": "yuyao",
+    "余姚县": "yuyao",
+    "奉化": "fenghua",
+    "奉化县": "fenghua",
+    "宁海": "ninghai",
+    "寧海": "ninghai",
+    "宁海县": "ninghai",
+    "象山": "xiangshan",
+    "象山县": "xiangshan",
+    "绍兴": "shaoxing",
+    "紹興": "shaoxing",
+    "会稽县": "shaoxing",
+    "山阴": "shaoxing",
+    "上虞": "shangyu",
+    "上虞县": "shangyu",
+    "诸暨": "zhuji",
+    "諸暨": "zhuji",
+    "诸暨县": "zhuji",
+    "嵊县": "shengxian",
+    "嵊縣": "shengxian",
+    "嵊州": "shengxian",
+    "温州": "wenzhou",
+    "溫州": "wenzhou",
+    "永嘉": "wenzhou",
+    "瑞安": "ruian",
+    "瑞安县": "ruian",
+    "乐清": "yueqing",
+    "樂清": "yueqing",
+    "台州": "taizhou",
+    "台州府": "taizhou",
+    "临海": "taizhou",
+    "黄岩": "huangyan",
+    "黃岩": "huangyan",
+    "金华": "jinhua",
+    "金華": "jinhua",
+    "婺州": "jinhua",
+    "兰溪": "lanxi",
+    "蘭溪": "lanxi",
+    "义乌": "yiwu",
+    "義烏": "yiwu",
+    "东阳": "dongyang",
+    "東陽": "dongyang",
+    "衢州": "quzhou",
+    "丽水": "lishui",
+    "麗水": "lishui",
+    "处州": "lishui",
+    "合肥": "hefei",
+    "庐州": "hefei",
+    "徽州": "huizhou",
+    "新安": "huizhou",
+    "徽州府": "huizhou",
+    "休宁": "xiuning",
+    "休寧": "xiuning",
+    "休宁县": "xiuning",
+    "安徽休宁县": "xiuning",
+    "徽州休宁": "xiuning",
+    "歙县": "shexian",
+    "歙縣": "shexian",
+    "歙": "shexian",
+    "绩溪": "jixi",
+    "績溪": "jixi",
+    "绩溪县": "jixi",
+    "婺源": "wuyuan",
+    "婺源县": "wuyuan",
+    "祁门": "qimen",
+    "祁門": "qimen",
+    "黟县": "yixian",
+    "黟縣": "yixian",
+    "安庆": "anqing",
+    "安慶": "anqing",
+    "怀宁": "anqing",
+    "桐城": "tongcheng",
+    "桐城县": "tongcheng",
+    "芜湖": "wuhu",
+    "蕪湖": "wuhu",
+    "宣城": "xuancheng",
+    "宁国府": "xuancheng",
+    "泾县": "jingxian",
+    "涇縣": "jingxian",
+    "宁国": "ningguo",
+    "寧國": "ningguo",
+    "颍川": "yingchuan",
+    "潁川": "yingchuan",
+    "太原": "taiyuan",
+    "琅琊": "langya",
+    "琅邪": "langya",
+    "清河": "qinghe",
+    "陇西": "longxi",
+    "隴西": "longxi",
+    "东海": "donghai",
+    "汝南": "runan",
+    "延陵": "yanling",
+    "沛国": "peiguo",
+    "沛國": "peiguo",
+    "吴兴": "wuxing",
+    "吳興": "wuxing",
+    "会稽": "kuaiji",
+    "會稽": "kuaiji",
+    "博陵": "boling",
+    "范阳": "fanyang",
+    "范陽": "fanyang",
+    "弘农": "hongnong",
+    "弘農": "hongnong",
+    "陈留": "chenliu",
+    "陳留": "chenliu",
+    "天水": "tianshui"
+  }
+}

@@ -1,0 +1,62 @@
+/* A single spoiler threshold before the three complete production scrolls. */
+.evidence-unseal {
+ position: relative; isolation: isolate; width: min(980px, 100%); margin: 100px auto 0;
+ overflow: hidden; border-top: 1px solid #b7784b70; border-bottom: 1px solid #b7784b70;
+ color: #ead9b5; background: #100a07; text-align: center;
+}
+.unseal-leaves { position: absolute; z-index: -1; inset: 0; display: flex; pointer-events: none; }
+.unseal-leaves i {
+ width: 50%; height: 100%; border: 1px solid #b58a4d25;
+ background: repeating-linear-gradient(90deg, transparent 0 33px, #e1bd7810 34px, transparent 35px), linear-gradient(90deg, #110c08, #251810);
+ box-shadow: inset 0 0 65px #0008;
+}
+.unseal-leaves i + i { background: repeating-linear-gradient(90deg, transparent 0 33px, #e1bd7810 34px, transparent 35px), linear-gradient(90deg, #251810, #110c08); }
+.unseal-content { position: relative; padding: 38px 36px 44px; }
+.unseal-eyebrow { margin: 0 0 25px; color: #c9a975; font-size: 11px; letter-spacing: .24em; }
+.unseal-eyebrow > span { margin: 0 12px; color: #9d4b3a; }
+.unseal-seal {
+ display: grid; place-items: center; width: 64px; height: 70px; margin: 0 auto 24px;
+ border: 1px solid #d16b53; outline: 1px solid #923c2e; outline-offset: 5px;
+ color: #edc3a0; background: #8a3529; box-shadow: 0 9px 28px #0005;
+ transform: rotate(-7deg); font: 34px/1 "FZKai-Z03", "Kaiti SC", serif;
+}
+.evidence-unseal h2 { margin: 0 0 18px; color: #f0dfbd; font: 400 clamp(32px, 3.4vw, 48px)/1.35 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+.evidence-unseal h2 > span { display: inline-block; }
+.unseal-warning { margin: 0 auto; color: #c6b28e; font-size: 13px; line-height: 2; }
+.unseal-realms { display: flex; justify-content: center; gap: 27px; margin-top: 23px; color: #ac956d; font-size: 11px; letter-spacing: .13em; }
+.unseal-content > button {
+ display: flex; align-items: center; justify-content: space-between; gap: 36px;
+ width: min(320px, 100%); margin: 26px auto 0; border: 1px solid #ad5b46;
+ padding: 15px 20px; background: #793426; color: #f2dfbd; cursor: pointer;
+ font: inherit; font-size: 14px; letter-spacing: .12em; transition: background .2s, border-color .2s;
+}
+.unseal-content > button i { font-style: normal; }
+.unseal-content > button:hover:not(:disabled) { background: #93412e; border-color: #d68e6f; }
+.unseal-content > button:focus-visible { outline: 2px solid #edc99b; outline-offset: 5px; }
+.unseal-content > button:disabled { cursor: wait; }
+.evidence-unseal.is-opening .unseal-leaves i { animation: unseal-left 1s cubic-bezier(.33,0,.2,1) both; animation-delay: var(--unseal-offset); }
+.evidence-unseal.is-opening .unseal-leaves i + i { animation-name: unseal-right; }
+.evidence-unseal.is-opening .unseal-content { animation: unseal-copy 1s ease both; animation-delay: var(--unseal-offset); }
+.evidence-unseal.is-opening .unseal-seal { animation: unseal-stamp 1s ease both; animation-delay: var(--unseal-offset); }
+.evidence-unseal.is-open { display: flex; align-items: center; gap: 24px; padding: 26px 4px; text-align: left; background: transparent; }
+.unseal-open-mark { flex: none; display: grid; place-items: center; width: 46px; height: 50px; border: 1px solid #a95842; color: #c8785d; font: 26px/1 "FZKai-Z03", "Kaiti SC", serif; transform: rotate(-5deg); }
+.evidence-unseal.is-open p { margin: 0 0 9px; color: #c8785d; font-size: 11px; letter-spacing: .14em; }
+.evidence-unseal.is-open h2 { margin: 0 0 9px; font-size: clamp(22px, 2.5vw, 30px); }
+.evidence-unseal.is-open span { color: #b8a586; font-size: 12px; line-height: 1.8; }
+.evidence-full-workflow[hidden] { display: none; }
+.evidence-unseal + .evidence-full-workflow { margin-top: 60px; scroll-margin-top: 28px; outline: none; }
+@keyframes unseal-left { 0%, 15% { transform: translateX(0); } to { transform: translateX(-100%); } }
+@keyframes unseal-right { 0%, 15% { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes unseal-copy { 0%, 18% { opacity: 1; } to { opacity: 0; transform: translateY(-12px); } }
+@keyframes unseal-stamp { 0% { transform: rotate(-7deg); opacity: 1; } 50%, 100% { transform: rotate(-22deg) translateY(-14px) scale(1.12); opacity: 0; } }
+@media (max-width: 700px) {
+ .evidence-unseal { margin-top: 64px; }
+ .unseal-content { padding: 30px 20px 34px; }
+ .unseal-warning { font-size: 12px; }
+ .unseal-realms { gap: 18px; }
+ .evidence-unseal.is-open { align-items: flex-start; gap: 18px; }
+ .evidence-unseal + .evidence-full-workflow { margin-top: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ .evidence-unseal *, .evidence-unseal *::before, .evidence-unseal *::after { animation: none !important; transition: none !important; }
+}

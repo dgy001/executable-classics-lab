@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>典境 · 界面预览</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:grid;grid-template-rows:auto 1fr;background:#0b0d0e;color:#c9baa0;font:13px/1.5 "PingFang SC",sans-serif}header{display:flex;gap:22px;align-items:center;min-height:50px;padding:8px 20px;background:#101212;border-bottom:1px solid #393328}header>b{font-weight:500;white-space:nowrap}nav{display:flex;gap:5px;overflow:auto}button{border:0;background:transparent;padding:7px 12px;border-radius:3px;color:#a79b85;font:inherit;cursor:pointer;white-space:nowrap}button[aria-current=page]{background:#28251e;color:#d0ae72}header>small{margin-left:auto;font-size:12px;white-space:nowrap;color:#978c77}iframe{width:100%;height:100%;border:0;min-height:0;background:#0b0d0e}button:focus-visible{outline:2px solid #d0ae72;outline-offset:2px}@media(max-width:800px){header{gap:8px;padding:8px}header>small,header>b{display:none}button{padding:7px 10px}nav{width:100%}}
+</style>
+</head>
+<body><header><b>典境 · 三境接入预览</b><nav aria-label="预览页面"><button data-page="entry">首页</button><button data-page="source">原典核对</button><button data-page="hub" aria-current="page">三境</button><button data-page="role">活画</button><button data-page="shadow">皮影</button><button data-page="book">运行典籍</button><button data-page="return">回读</button><button data-page="evidence">来源</button></nav><small>本地预览 · 使用已生成范例</small></header><iframe id="preview" title="典境界面预览" src="/?ui-preview=hub"></iframe>
+<script type="module">
+const frame=document.querySelector('#preview');
+function show(page){frame.src=page==='shadow'?'/generated-shadowplays/9991f9b7c6d8806fd002d0a9/index.html':page==='book'?'/compiler/play.html?run=mteeoxbv-ea093c6d&returnTo='+encodeURIComponent(location.origin+'/?ui-preview=hub'):'/?ui-preview='+page;mark(page)}
+function mark(page){document.querySelectorAll('[data-page]').forEach(b=>b.setAttribute('aria-current',b.dataset.page===page?'page':'false'))}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.page)));
+frame.addEventListener('load',()=>{const doc=frame.contentDocument;if(!doc)return;const url=new URL(frame.contentWindow.location.href);mark(url.pathname.includes('/compiler/')?'book':url.pathname.includes('/generated-shadowplays/')?'shadow':url.searchParams.get('ui-preview')||'entry');doc.addEventListener('click',e=>{if(e.target.closest('#dianjing-return,#back-button,#result-back-button')){e.preventDefault();e.stopImmediatePropagation();show('hub')}},true)});
+</script>
+</body></html>

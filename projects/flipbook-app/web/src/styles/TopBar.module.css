@@ -1,0 +1,657 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--topbar-bg);
+  /* Fixed height so the bar doesn't jitter when content swaps between
+     gallery (input + button) and canvas (breadcrumb chips) views. The
+     inner address capsule and icon cluster centre into this strip. */
+  height: 56px;
+  min-height: 56px;
+  flex-shrink: 0;
+  /* Stick to the top of the scroll container while the page/gallery scrolls
+     beneath it. z-index keeps it above cards + above the More popover anchor. */
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.topbar.compact {
+  padding: 0 10px;
+  gap: 6px;
+  height: 44px;
+  min-height: 44px;
+  /* Fullscreen chrome uses the same paper background as the rest of the
+     window (only the stage carries its own background). */
+  border-bottom-color: transparent;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #DCD3C4;
+}
+
+.iconBtn {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.iconBtn:hover { background: var(--bg); }
+
+.iconLabel {
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG icons inside any topbar button — strip baseline gap so they stay
+   vertically aligned with sibling text and don't push the chip taller. */
+.topbar svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.btnText { line-height: 1; }
+
+/* Address-bar capsule — same shape as Chrome's URL bar */
+.address {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+  min-width: 0;
+  min-height: 36px;
+  overflow: hidden;
+}
+
+.addressInput {
+  flex: 1;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  padding: 6px 4px;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.addressInput::placeholder { color: #B4A793; }
+
+.modeTag {
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+
+.submit {
+  border: 0;
+  background: var(--ink);
+  color: var(--on-accent);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.submit:disabled { opacity: 0.5; cursor: default; }
+
+/* Breadcrumb chain inside address bar */
+.breadcrumb {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  overflow: hidden;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.crumbWrap { display: inline-flex; align-items: center; min-width: 0; position: relative; }
+
+.crumb {
+  background: transparent;
+  border: 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-shrink: 1;
+}
+
+.crumb:hover:not(.crumbCurrent) { background: var(--bg); color: var(--ink); }
+
+.crumbCurrent {
+  color: var(--ink);
+  font-weight: 600;
+  cursor: default;
+}
+
+.crumbSep {
+  color: #B4A793;
+  user-select: none;
+  padding: 0 2px;
+  font-size: 13px;
+}
+
+/* Deep-path collapse: the leaf crumb gets more room and never shrinks to an
+   unreadable sliver — it's the most important label in the chain. */
+.crumbLeaf {
+  max-width: min(60vw, 360px);
+  flex-shrink: 0;
+}
+
+/* "…" button standing in for the folded middle ancestors. */
+.crumbEllipsis {
+  background: transparent;
+  border: 0;
+  padding: 2px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.crumbEllipsis:hover { background: var(--bg); color: var(--ink); }
+
+/* Desktop popover listing the collapsed ancestors. */
+.crumbMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 6px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  min-width: 180px;
+  max-width: 320px;
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 80;
+}
+
+.crumbMenuItem {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.crumbMenuItem:hover { background: var(--bg); color: var(--ink); }
+
+.crumbSheetList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.crumbSheetList .crumbMenuItem {
+  font-size: 15px;
+  padding: 12px 12px;
+  white-space: normal;
+}
+
+.newCrumbBtn {
+  border: 1px dashed var(--line);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 3px 10px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  margin-left: 6px;
+  flex-shrink: 0;
+}
+
+.newCrumbBtn:hover { color: var(--ink); border-style: solid; }
+
+.inlineInput {
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  padding: 2px 6px;
+  margin-left: 4px;
+  min-width: 80px;
+  flex: 0 1 200px;
+  color: var(--ink);
+  border-bottom: 1px dotted var(--muted);
+}
+
+/* Right-side mini button cluster */
+.rightCluster {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.miniBtn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0;
+  color: var(--ink);
+}
+
+.miniBtn:hover { background: var(--bg); }
+
+/* "On" state for toggle miniBtns (e.g. export-mode labels switch): tint the
+   button so the active state reads at a glance, matching the More menu's
+   moreItemOn affordance. */
+.miniBtnOn {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--paper);
+}
+.miniBtnOn:hover { background: var(--accent); }
+
+.compact .miniBtn { width: 28px; height: 28px; font-size: 13px; }
+
+/* Language toggle is text-only ("EN" / "中"). Size the inner span to the
+   same 16px box the lucide-react SVG icons render at so it sits on the
+   same vertical centre line as the other miniBtn icons. */
+.langText {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Inline language label inside the More-menu (a textual "EN" / "中"). */
+.langInline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* Match the 14px lucide-icon column of sibling menu rows so the leading
+     glyph left-aligns with them (no border box that would shift it). */
+  width: 14px;
+  height: 14px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Attached-image preview inside the address bar (gallery mode). */
+.attachThumbWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin: 0 4px;
+}
+
+.attachThumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  display: block;
+}
+
+.attachThumbRemove {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #C44;
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.attachThumbRemove:hover { background: #A33; }
+
+/* Paperclip in the address bar — same flat look as the input itself. */
+.attachBtn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 4px 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 6px;
+}
+
+.attachBtn:hover { background: var(--bg); color: var(--ink); }
+
+/* More-menu dropdown wrap — anchors the kebab + popover inside rightCluster. */
+.moreWrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.moreMenu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 6px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  min-width: 220px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 80;
+}
+
+.moreItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 12.5px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.moreItem:hover { background: var(--bg); color: var(--ink); }
+
+.moreItem svg { flex-shrink: 0; }
+
+/* Visual on-state for menuitemcheckbox rows. We render the row's leading
+   icon + label in full ink, give it a soft tinted background so it reads
+   as a filled "enabled" chip, and append a small ◆ marker on the right.
+   Off-state keeps everything muted with no fill. No hint text needed —
+   the icon flips between web-on/off, tag-on/off etc. and the colour
+   shift + fill make the toggle state legible at a glance. */
+.moreItem.moreItemOn {
+  color: var(--ink);
+  font-weight: 500;
+  background: rgba(31, 31, 31, 0.06);
+}
+
+.moreItem.moreItemOn:hover {
+  background: rgba(31, 31, 31, 0.10);
+}
+
+.moreItem.moreItemOn svg { color: var(--ink); }
+
+.moreSep {
+  height: 1px;
+  background: var(--line);
+  margin: 4px 4px;
+}
+
+/* Voice picker submenu — the moods are listed inline, indented under the
+   "Narration voice" row. Reuses .moreItem styling; .voiceItem just adds the
+   left indent so they read as children of the parent row. */
+.voiceSubmenu {
+  display: flex;
+  flex-direction: column;
+}
+
+.voiceItem {
+  padding-left: 30px;
+}
+
+/* Each mood row pairs the radio button (flex:1) with a trailing 试听 button. */
+.voiceRow {
+  display: flex;
+  align-items: center;
+}
+
+.voiceRow .voiceItem {
+  flex: 1;
+}
+
+.voicePreviewBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin-right: 6px;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  color: var(--text-muted, #888);
+  cursor: pointer;
+}
+
+.voicePreviewBtn:hover {
+  background: var(--hover-bg, rgba(127, 127, 127, 0.15));
+  color: var(--accent);
+}
+
+.moreItemLabel {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.moreItemState {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+/* Trailing state TEXT (e.g. "竖屏" / "Landscape") — unlike .moreItemState
+   (a fixed 14px slot for the ◆ marker icon), this holds a short word and
+   must not wrap into vertical characters. */
+.moreItemStateText {
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+/* Info affordance on the Regenerate row — hover/focus reveals a small
+   popover listing the generation inputs that will be replayed. */
+.moreInfo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  color: var(--muted);
+  flex-shrink: 0;
+  cursor: help;
+}
+
+.moreInfo:hover,
+.moreInfo:focus-visible { color: var(--ink); outline: none; }
+
+.moreInfoPop {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: -4px;
+  z-index: 50;
+  min-width: 180px;
+  max-width: 240px;
+  padding: 8px 10px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.16);
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+  white-space: normal;
+  cursor: default;
+}
+
+.moreInfo:hover .moreInfoPop,
+.moreInfo:focus-within .moreInfoPop,
+.moreInfo:focus-visible .moreInfoPop { display: flex; }
+
+.moreInfoRow {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.moreInfoKey {
+  flex-shrink: 0;
+  color: var(--muted);
+  min-width: 56px;
+}
+
+.moreInfoVal {
+  flex: 1;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.moreInfoThumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  cursor: zoom-in;
+  flex-shrink: 0;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  cursor: zoom-out;
+  animation: lbFade 140ms ease-out both;
+}
+
+@keyframes lbFade { from { opacity: 0 } to { opacity: 1 } }
+
+.lightboxImg {
+  max-width: 96vw;
+  max-height: 92vh;
+  border-radius: 8px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Bottom-sheet variant of the More menu on mobile: full-width rows with
+   larger touch targets. */
+.moreSheetList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.moreSheetList .moreItem {
+  font-size: 13.5px;
+  padding: 10px 10px;
+  border-radius: 8px;
+}
+
+.moreSheetList .moreItem svg { width: 16px; height: 16px; }
+
+/* Mobile */
+@media (max-width: 720px) {
+  .topbar { padding: 0 8px; gap: 4px; height: 48px; min-height: 48px; }
+  .dots { display: none; }
+  .btnText { display: none; }
+  .iconBtn { padding: 6px 10px; }
+  .address { padding: 2px 8px; min-height: 32px; }
+  .addressInput { padding: 4px 2px; font-size: 13px; }
+  .modeTag { display: none; }
+  .submit { padding: 4px 10px; font-size: 12px; }
+  .crumb { font-size: 12px; max-width: 120px; padding: 3px 6px; }
+  .crumbSep { font-size: 12px; }
+  .newCrumbBtn { font-size: 10px; padding: 2px 6px; margin-left: 4px; }
+  .miniBtn { width: 28px; height: 28px; font-size: 12px; }
+}
+
+@media (max-width: 480px) {
+  .crumb { max-width: 80px; }
+}

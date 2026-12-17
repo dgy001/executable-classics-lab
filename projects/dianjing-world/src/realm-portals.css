@@ -1,0 +1,119 @@
+/* Only the approved realm portals are added to the original journey. */
+.realm-portals-integrated {
+ --edition-serif: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+ --edition-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+.journey-screen.realm-portals-integrated {
+ height: 100vh; height: 100svh; min-height: 0; overflow-y: auto; overflow-x: hidden;
+ padding-top: 94px; padding-bottom: 32px;
+}
+.journey-screen.realm-portals-integrated .journey-hub {
+ display: block; width: min(1290px, calc(100% - 10vw)); height: auto;
+ min-height: 0; padding: 0; margin: 0 auto;
+}
+.journey-screen.realm-portals-integrated .journey-reveal { width: 100%; }
+.realm-portals-integrated .realm-portals { margin-top: 30px; }
+.realm-portals-integrated .realm-portal { font-family: var(--edition-sans); }
+.realm-portals-integrated .realm-portal:focus-visible { outline: 1px solid #e3c388; outline-offset: 5px; }
+.journey-screen.realm-portals-integrated .generation-proof.task-ledger {
+ position: relative; inset: auto; width: 100%; margin-top: 26px; transform: none;
+}
+.journey-screen.realm-portals-integrated .journey-error { position: static; text-align: center; }
+@media(max-width: 700px) {
+ .journey-screen.realm-portals-integrated { padding-top: 82px; }
+ .journey-screen.realm-portals-integrated .journey-hub { width: calc(100% - 44px); }
+}
+
+
+.realm-portals-integrated .realm-portals { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(16px,2.8vw,40px); }
+.realm-portals-integrated .realm-portal { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: space-between; align-items: stretch; min-width: 0; min-height: clamp(350px,48vh,530px); padding: 27px; overflow: hidden; border: 1px solid #a8906247; background: #161b19; color: #e8d8b9; text-align: left; cursor: pointer; contain: paint; transition: border-color .2s, transform .2s; }
+.realm-portals-integrated .realm-portal::after { content: ""; position: absolute; inset: 7px; border: 1px solid #cab07921; pointer-events: none; }
+.realm-portals-integrated .realm-portal-art { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% center; filter: saturate(.65) brightness(.76); transition: transform .25s ease; }
+.realm-portals-integrated .realm-shadow .realm-portal-art { object-position: 53% center; filter: saturate(.65) brightness(.64); }
+.realm-portals-integrated .realm-book .realm-portal-art { object-position: 25% center; }
+.realm-portals-integrated .realm-portal-veil { position: absolute; z-index: -2; inset: 0; background: linear-gradient(180deg,#080d0ccc,transparent 32%,#0a0e0e60 45%,#090d0df2 85%); }
+.realm-portals-integrated .realm-portal-top { display: flex; justify-content: space-between; gap: 15px; align-items: center; font: 12px/1.5 var(--edition-serif); letter-spacing: .15em; color: #dbc59e; }
+.realm-portals-integrated .realm-portal-top small { color: #c2b18b; font: 10px/1.5 var(--edition-sans); letter-spacing: .12em; }
+.realm-portals-integrated .realm-portal-top small::before { content: ""; display: inline-block; height: 4px; width: 4px; transform: rotate(45deg); margin-right: 7px; background: #b49960; vertical-align: middle; }
+.realm-portals-integrated .realm-portal-mark { position: absolute; right: 28px; top: 26%; color: #dbc398; font: 48px/1 var(--edition-serif); text-shadow: 0 2px 25px #000; opacity: .7; }
+.realm-portals-integrated .realm-portal-content { display: flex; flex-direction: column; padding-top: 90px; }
+.realm-portals-integrated .realm-portal-content > b { font: 500 clamp(25px,2.5vw,35px)/1.5 var(--edition-serif); letter-spacing: .16em; }
+.realm-portals-integrated .realm-portal-content > span:not(.realm-portal-action) { color: #bbad90; font-size: 12px; line-height: 1.9; margin-top: 9px; }
+.realm-portals-integrated .realm-portal-content .realm-portal-action { display: flex; justify-content: space-between; gap: 20px; align-items: center; border-top: 1px solid #bea16a42; margin-top: 25px; padding-top: 18px; color: #d7b87e; font: 14px/1.5 var(--edition-serif); letter-spacing: .2em; }
+.realm-portals-integrated .realm-portal-action i { font: normal 23px/1 var(--edition-sans); transition: transform .25s; }
+.realm-portals-integrated .realm-portal-progress { color: #c4b18d; margin-top: 10px; font-size: 11px; line-height: 1.7; overflow-wrap: anywhere; }
+.realm-portals-integrated .realm-portal.error .realm-portal-progress { color: #dda987; }
+.realm-portals-integrated .realm-portal:disabled { cursor: progress; }.realm-portals-integrated .realm-portal:disabled .realm-portal-art { opacity: .3; }
+.realm-portals-integrated .realm-portal.visited .realm-portal-top small::before { background: #d4b77a; box-shadow: 0 0 7px #d4b77a70; }
+@media (hover:hover) {
+ .realm-portals-integrated .realm-portal:hover:not(:disabled) { transform: translateY(-5px); border-color: #d0af779e; box-shadow: 0 15px 40px #0006; }
+ .realm-portals-integrated .realm-portal:hover:not(:disabled) .realm-portal-art { transform: scale(1.025); }
+ .realm-portals-integrated .realm-portal:hover:not(:disabled) .realm-portal-action i { transform: translateX(5px); }
+}
+@media (max-width: 1000px) { .realm-portals-integrated .realm-portal { padding: 22px; }.realm-portals-integrated .realm-portals { gap: 18px; }.realm-portals-integrated .realm-portal-content > b { font-size: 27px; }.realm-portals-integrated .realm-portal-content > span:not(.realm-portal-action) { font-size: 12px; } }
+@media (max-width: 700px) {
+ .realm-portals-integrated .realm-portals { grid-template-columns: 1fr; gap: 18px; }.realm-portals-integrated .realm-portal { min-height: 285px; padding: 23px; }.realm-portals-integrated .realm-portal-art { object-position: center 50%; }.realm-portals-integrated .realm-portal-mark { top: 25%; right: 28px; font-size: 42px; }.realm-portals-integrated .realm-portal-content { padding-top: 42px; }.realm-portals-integrated .realm-portal-content > b { font-size: 28px; }.realm-portals-integrated .realm-portal-content .realm-portal-action { margin-top: 16px; padding-top: 12px; }.realm-portals-integrated .realm-portal-top { font-size: 12px; }.realm-portals-integrated .realm-portal-content > span:not(.realm-portal-action) { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { .realm-portals-integrated .realm-portal, .realm-portals-integrated .realm-portal * { transition: none !important; animation: none !important; }.realm-portals-integrated .realm-portal:hover:not(:disabled) { transform: none; } }
+
+/* Keep the accepted still composition; idle scenes no longer render continuously. */
+.journey-screen.realm-portals-integrated .page-poster-journey img {
+ animation: none; transform: scale(1.035); will-change: auto;
+}
+.journey-screen.realm-portals-integrated.page-enter,
+.journey-screen.realm-portals-integrated.page-enter > header,
+.journey-screen.realm-portals-integrated.page-enter > .journey-hub,
+.journey-screen.realm-portals-integrated.is-stage-entering .journey-copy,
+.journey-screen.realm-portals-integrated .ritual-source,
+.journey-screen.realm-portals-integrated .ritual-copy > *,
+.journey-screen.realm-portals-integrated .generation-proof-compact {
+ animation: none; opacity: 1;
+}
+
+/* The existing dossier continues in the same page and the same scroll area. */
+.realm-portals-integrated .evidence-embedded {
+ position: relative; width: 100%; max-width: 100%; height: auto; min-height: 0; overflow: visible;
+ inset: auto; transform: none; margin-right: 0; margin-left: 0;
+ margin-top: clamp(54px, 8vh, 100px); border-top: 1px solid #c9a66a45;
+ scroll-margin-top: 24px; text-align: left;
+}
+.realm-portals-integrated .evidence-embedded::before { position: absolute; }
+.realm-portals-integrated .evidence-embedded .evidence-header {
+ position: relative; padding-right: 0; padding-left: 0; background: transparent;
+ box-shadow: none; backdrop-filter: none;
+}
+.realm-portals-integrated .evidence-embedded .evidence-document {
+ width: 100%; padding-bottom: 64px;
+}
+.realm-portals-integrated .evidence-embedded .evidence-scene-sheet > img { display: block; }
+.realm-portals-integrated .evidence-embedded .evidence-full-workflow { grid-template-columns: minmax(0, 1fr); }
+.realm-portals-integrated .evidence-embedded .evidence-raw-section { min-width: 0; }
+.journey-screen.realm-portals-integrated::after { display: none; }
+
+.waiting-room { margin: 30px 0 0; padding: 24px 28px; border: 1px solid #b99d6559; border-left: 3px solid #cba96d; background: #111c1be8; text-align: left; color: #dfcfb1; }
+.waiting-room header { display: flex; gap: 20px; justify-content: space-between; align-items: start; }
+.waiting-room .overline { margin: 0 0 8px; color: #b6a584; font: 11px/1.6 var(--edition-sans); letter-spacing: .1em; }
+.waiting-room h2 { margin: 0; font: 400 clamp(18px,2vw,24px)/1.6 var(--edition-serif); }
+.waiting-elapsed { flex-shrink: 0; padding-top: 6px; font: 12px/1.5 var(--edition-sans); color: #b8ab94; }
+.waiting-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 17px 0; }
+.waiting-room button { border: 1px solid #b998625c; border-radius: 0; background: #c7a86b14; padding: 10px 15px; color: #f0d7a3; font: 13px/1.5 var(--edition-sans); cursor: pointer; }
+.waiting-room button:focus-visible { outline: 2px solid #e7cb93; outline-offset: 3px; }
+.waiting-room button i { margin-left: 16px; font-style: normal; }
+.waiting-shadow { border-top: 1px solid #c7a86b32; padding-top: 16px; }
+.waiting-now { display: flex; gap: 16px; font: 13px/1.7 var(--edition-sans); }
+.waiting-now b { flex-shrink: 0; color: #d7b97e; font-weight: 500; }
+.waiting-now span { color: #d5c8b1; overflow-wrap: anywhere; }
+.waiting-stages { list-style: none; display: flex; padding: 0; margin: 15px 0 8px; gap: 20px; }
+.waiting-stages li { display: flex; align-items: center; gap: 7px; color: #8f9387; font: 11px/1.6 var(--edition-sans); }
+.waiting-stages i { font: normal 11px/1.7 var(--edition-sans); border: 1px solid #9090785c; width: 22px; text-align: center; }
+.waiting-stages .done { color: #adc1a4; }.waiting-stages .current { color: #f2d298; }.waiting-stages .current i { border-color: #cfad70; background: #a6834430; }
+.waiting-proof { color: #b8ad96; font: 12px/1.7 var(--edition-sans); margin: 8px 0; }
+.waiting-proof button { padding: 3px 8px; font-size: 12px; }
+.waiting-room footer { color: #a99e8b; font: 11px/1.8 var(--edition-sans); margin-top: 15px; }
+@media(max-width:700px) {
+ .waiting-room { padding: 20px 16px; margin-top: 20px; }
+ .waiting-room header { display: block; }.waiting-elapsed { display: block; margin-top: 6px; }
+ .waiting-now { display: block; }.waiting-now span { display: block; margin-top: 4px; }
+ .waiting-stages { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+ .waiting-actions button { flex: 1 1 auto; text-align: left; }
+}

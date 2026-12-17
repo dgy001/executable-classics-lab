@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="江南雨谱：让一滴雨落在千年江南，沿地点与年代唤醒地名、诗词、报刊、影像、声音、建筑与今日城市。"
+    />
+    <meta name="theme-color" content="#d7d7c9" />
+    <title>江南雨谱</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/static/styles.css?v=6.0.0" />
+  </head>
+  <body>
+    <main class="rain-atlas is-loading" id="rain-atlas" tabindex="-1" aria-live="polite">
+      <div class="paper-field" id="paper-field" aria-hidden="true">
+        <div class="atlas-image"></div>
+        <div class="atlas-bloom"></div>
+        <div class="atlas-vignette"></div>
+
+        <svg
+          class="memory-map"
+          id="memory-map"
+          viewBox="0 0 1600 900"
+          preserveAspectRatio="xMidYMid slice"
+          role="img"
+          aria-labelledby="memory-map-title memory-map-desc"
+        >
+          <title id="memory-map-title">江南文化记忆雨图</title>
+          <desc id="memory-map-desc">拖动雨滴选择地点，滚轮切换年代，长按查看馆藏来源。</desc>
+          <defs>
+            <filter id="ink-soft">
+              <feGaussianBlur stdDeviation="0.8" />
+            </filter>
+            <filter id="water-glow">
+              <feGaussianBlur stdDeviation="6" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g class="water-veins" id="water-veins" aria-hidden="true"></g>
+          <g class="memory-cells" id="memory-cells"></g>
+        </svg>
+
+        <div class="rain-lens" id="rain-lens" aria-hidden="true">
+          <div class="lens-land"></div>
+          <div class="lens-shine"></div>
+          <i class="lens-ring ring-one"></i>
+          <i class="lens-ring ring-two"></i>
+          <i class="lens-ring ring-three"></i>
+        </div>
+      </div>
+
+      <canvas class="rain-canvas" id="rain-canvas" aria-hidden="true"></canvas>
+
+      <div class="first-rain" id="first-rain" aria-hidden="true">
+        <i class="falling-drop"></i>
+        <div class="first-impact"><i></i><i></i><i></i></div>
+      </div>
+
+      <header class="quiet-header">
+        <button class="wordmark" id="about-button" type="button" aria-label="打开江南雨谱说明">
+          <span>江南</span>
+          <b>雨谱</b>
+        </button>
+        <p class="header-place" id="header-place">
+          <span id="header-modern">江南</span>
+          <i></i>
+          <span id="header-coordinate">数据正在汇流</span>
+        </p>
+        <div class="header-actions">
+          <button class="round-button sound-button" id="sound-button" type="button" aria-label="开启雨声" aria-pressed="false">
+            <i></i><i></i><i></i>
+          </button>
+          <button class="source-button" id="source-button" type="button">
+            <span>共同降雨</span>
+            <b id="source-count">—</b>
+          </button>
+        </div>
+      </header>
+
+      <section class="opening-copy" id="opening-copy" aria-labelledby="opening-title">
+        <p>一滴雨</p>
+        <h1 id="opening-title">落进千年江南</h1>
+      </section>
+
+      <section class="place-voice" id="place-voice" hidden aria-labelledby="place-name">
+        <div class="time-weather">
+          <span id="weather-label">烟雨</span>
+          <i></i>
+          <span id="time-caption">水城与书香</span>
+        </div>
+        <h2 id="place-name">苏州</h2>
+        <p class="place-note" id="place-note">人物、园林与桃花坞图像让城市纹理浮出水面。</p>
+        <p class="memory-count">
+          此刻有 <b id="layer-count">0</b> 层馆藏语境正在显影
+        </p>
+      </section>
+
+      <div class="memory-words" id="memory-words" hidden aria-label="当前地点可探索的资料"></div>
+
+      <section class="time-depth" id="time-depth" hidden aria-label="年代深度">
+        <div class="time-ghost" id="time-ghost">1127</div>
+        <p>
+          <span>时间深度</span>
+          <strong id="time-label">南宋</strong>
+        </p>
+        <div class="depth-ruler" id="depth-ruler"></div>
+      </section>
+
+      <div class="gesture-line" id="gesture-line" hidden>
+        <span>移动雨滴</span><i></i><span>滚动年代</span><i></i><span>停住读史料</span>
+      </div>
+
+      <button class="enter-rain" id="enter-rain" type="button" hidden>
+        <span>移动这滴雨</span>
+        <b>唤醒一方水土</b>
+      </button>
+
+      <p class="loading-copy" id="loading-copy">雨还没有落下。</p>
+
+      <aside class="water-archive" id="water-archive" hidden aria-labelledby="archive-title" aria-modal="true" role="dialog">
+        <div class="archive-water" aria-hidden="true"></div>
+        <button class="archive-close" id="archive-close" type="button" aria-label="让史料沉回水下">
+          <i></i><i></i>
+        </button>
+        <header class="archive-heading">
+          <p><span id="archive-era">南宋</span> · <span id="archive-place">苏州</span></p>
+          <h2 id="archive-title">水下浮出的资料</h2>
+          <small>目录级关联，不等同于已核验的具体史料</small>
+        </header>
+        <div class="archive-stream" id="archive-stream"></div>
+        <footer class="archive-boundary">
+          <span>同地同代</span>
+          <p>
+            当前条目说明哪些官方数据集可照亮这一地点与年代。只有打开并核验具体记录后，
+            才可作为原始史料引用；AIGC 仅用于空间与气氛重构。
+          </p>
+        </footer>
+      </aside>
+
+      <dialog class="source-rain" id="source-rain" aria-labelledby="source-title">
+        <button class="dialog-close" id="source-close" type="button" aria-label="关闭数据来源"><i></i><i></i></button>
+        <header>
+          <p>不是数字墙，是这场雨的水源</p>
+          <h2 id="source-title">共同注入江南的资料</h2>
+          <div class="source-tide">
+            <span><b id="provider-total">—</b> 家数据方</span>
+            <span><b id="resource-total">—</b> 类资源</span>
+            <span><b id="time-span">—</b> 时间跨度</span>
+          </div>
+        </header>
+        <div class="provider-rain" id="provider-rain"></div>
+        <footer>
+          <p id="catalog-boundary">所有来源均按“目录关联 / 具体记录 / 情境重构”分层标注。</p>
+          <a id="catalog-link" href="https://opendata.library.sh.cn/opendata/index.html" target="_blank" rel="noreferrer">
+            查看比赛官方数据目录 ↗
+          </a>
+        </footer>
+      </dialog>
+
+      <dialog class="about-rain" id="about-rain" aria-labelledby="about-title">
+        <button class="dialog-close" id="about-close" type="button" aria-label="关闭作品说明"><i></i><i></i></button>
+        <p class="about-kicker">一滴雨，唤醒一方水土</p>
+        <h2 id="about-title">江南雨谱</h2>
+        <p id="about-statement">
+          以地点与年代为经纬，将地名、人物、诗词、报刊、影像、声音、建筑与今日公共数据，
+          叠合在一张可感知的江南文化记忆图上。
+        </p>
+        <ol>
+          <li><span>移动</span>雨滴在江南落下</li>
+          <li><span>滚动</span>进入不同年代</li>
+          <li><span>停驻</span>让馆藏从水下显影</li>
+        </ol>
+      </dialog>
+
+      <noscript>
+        <section class="no-script">
+          <h1>江南雨谱</h1>
+          <p>这是一张由地点与年代驱动的江南文化记忆地图。请启用 JavaScript 进入互动体验。</p>
+          <a href="https://opendata.library.sh.cn/opendata/index.html">查看上海图书馆开放数据目录</a>
+        </section>
+      </noscript>
+    </main>
+
+    <script type="module" src="/static/app.js?v=6.0.0"></script>
+  </body>
+</html>

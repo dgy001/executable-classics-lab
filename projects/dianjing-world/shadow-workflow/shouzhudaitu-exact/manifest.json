@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "shouzhudaitu-final-exact-v1",
+  "name": "守株待兔最终成品一比一冻结母版",
+  "isolation": {
+    "importsIntoExistingWorkflow": false,
+    "changesExistingEntrypoints": false,
+    "changesExistingCache": false,
+    "changesExistingRuntime": false
+  },
+  "canonicalSource": "../../../shouzhudaitu-shadowplay",
+  "story": {
+    "source": "《韩非子·五蠹》",
+    "totalDurationMs": 48000,
+    "sceneCount": 6,
+    "scenes": [
+      { "title": "宋人有耕者", "durationMs": 7000, "actionFunction": "hoe" },
+      { "title": "田中有株", "durationMs": 5000, "actionFunction": "notice" },
+      { "title": "兔走触株", "durationMs": 8000, "actionFunction": "crash" },
+      { "title": "释耒守株", "durationMs": 8000, "actionFunction": "waitStart" },
+      { "title": "冀复得兔", "durationMs": 12000, "actionFunction": "waiting" },
+      { "title": "宋国笑之", "durationMs": 8000, "actionFunction": "laughed" }
+    ]
+  },
+  "productionRules": [
+    "完整故事先于素材生成",
+    "空背景、角色、动物、道具分层",
+    "SVG 骨架是唯一几何真值",
+    "图片模型只上皮，不决定关节坐标",
+    "完整母图按原画布坐标重复铺入精确遮罩",
+    "道具独立于肢体遮罩并与手臂同步",
+    "每幕手写剧情专属动作函数",
+    "播放器不使用动作库且不猜演员或关节",
+    "日夜、尘、云、荒草、人群和字幕共用同一时间轴"
+  ],
+  "runtimeFiles": [
+    { "path": "index.html", "bytes": 9404, "sha256": "355bb8a61b5eda076a523a240a7f362281b4eda6a595f7b890bc79980f826eb2" },
+    { "path": "styles.css", "bytes": 9113, "sha256": "0a2ac3e933761ab071e4f200098932a39e5a283413fe308ef5900c5552e042ea" },
+    { "path": "script.js", "bytes": 10334, "sha256": "0e0b44a36bf3d48c6a85506d37bbcc747b5b473385e88fcd4a8a4e7e4e323fc9" },
+    { "path": "assets/field.png", "bytes": 2131885, "sha256": "256077cbc15a3f5b2f09abee096b03caa9bde2275808b2d15be42f5d059efcef" },
+    { "path": "assets/farmer-master-v3.png", "bytes": 1825354, "sha256": "15981675cdff54a872486f41f9a1bd2d27e5bc621f1d5b25ae4889f8eb91bc29" },
+    { "path": "assets/rabbit-master-v2.png", "bytes": 2103624, "sha256": "e8467bceb53c123b5640f97bb425a70d029913d46d7fec2d5f200f9723a401fa" },
+    { "path": "assets/farmer-part-11.png", "bytes": 47592, "sha256": "2e9ce2a0a29a190ea5e1243b260b724f02404ba14e909468dbeaf9597b1920b7" },
+    { "path": "assets/prop-01.png", "bytes": 201722, "sha256": "89ada1cce5e7e2a3a4678b070147533506ab720ac3dda38cceeb474dce26878b" },
+    { "path": "assets/prop-03.png", "bytes": 200349, "sha256": "7796a2401486fe890768dcd4f2995de19927503b603acb9954b605d4ed9be198" },
+    { "path": "assets/prop-05.png", "bytes": 94613, "sha256": "4e75b2c824a57c3bc3120815ebbcd8de6ee0e8240a9f6f635a7cfccb36dccba0" },
+    { "path": "assets/prop-06.png", "bytes": 215545, "sha256": "79950ba85d30f1fc2dc8996f5509c7f329b67c5fd1a09b04714b65204fcccc09" }
+  ],
+  "productionContractFiles": [
+    { "path": "assets/rigs/humanoid-tall.svg", "bytes": 4073, "sha256": "46ac1723a792f57cc59cd0af97a1b3fae19d8de6fdeb126a34b3c634f79a682f" },
+    { "path": "assets/rigs/rabbit-runner.svg", "bytes": 2354, "sha256": "49821d7b2d4ef47bfdaa682ca6710870fb8b59bf17dbe2040ef9681e8cec4f88" },
+    { "path": "assets/rigs/humanoid-tall.png", "bytes": 174854, "sha256": "5ad00d7805e8f8a8175880295788ba096c35f2f2b9ccafbff228576891329b13" },
+    { "path": "assets/rigs/rabbit-runner.png", "bytes": 117459, "sha256": "ecdc1878720ec56dc3af7de032c52afca03dd62b5c2bb0e50e31944ac452fce8" }
+  ],
+  "forbiddenDraftPatterns": [
+    "farmer-part-0[1-9].png",
+    "farmer-part-10.png",
+    "farmer-part-12.png",
+    "rabbit-part-*.png",
+    "farmer-master-v2*.png",
+    "*-key.png",
+    "prop-02.png",
+    "prop-04.png",
+    "prop-07.png",
+    "prop-08.png",
+    "output/**"
+  ],
+  "structuralAssertions": {
+    "scriptIncludes": [
+      "function hoe(local)",
+      "function notice(local)",
+      "function crash(local)",
+      "function waitStart(local)",
+      "function waiting(local)",
+      "function laughed(local)",
+      "steps(8,end)",
+      "TOTAL=scenes.reduce"
+    ],
+    "htmlIncludes": [
+      "id=\"farmer-body-mask\"",
+      "id=\"farmer-back-arm-mask\"",
+      "id=\"farmer-front-arm-mask\"",
+      "id=\"rabbit-body-mask\"",
+      "id=\"rabbit-front-mask\"",
+      "id=\"rabbit-rear-mask\"",
+      "farmer-master-v3.png",
+      "rabbit-master-v2.png"
+    ],
+    "cssIncludes": [
+      "transform-origin:385px 450px",
+      "transform-origin:616px 450px",
+      "transform-origin:441px 432px",
+      "transform-origin:779px 440px",
+      "aspect-ratio:16/9"
+    ],
+    "forbiddenRuntimeText": [
+      "actionId",
+      "actionLibrary",
+      "farmer-master-v2.png",
+      "rabbit-part-01.png"
+    ]
+  }
+}

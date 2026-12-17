@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <script>
+      if (window.location.protocol === "file:") {
+        window.location.replace("http://127.0.0.1:4173/");
+      }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#15140f" />
+    <meta
+      name="description"
+      content="运行典籍：粘贴一段古书，自动把知识流程编译成像素小游戏。"
+    />
+    <link rel="preload" href="./generated/mengxi-v1/world-base.png" as="image" />
+    <link rel="stylesheet" href="/src/styles.css?v=child-copy-4" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c65235'/%3E%3Cpath d='M7 8h18v2H7zm2 6h14v2H9zm-2 6h18v2H7z' fill='%23f4dfad'/%3E%3C/svg%3E" />
+    <title>运行典籍 · 活字工坊</title>
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <main class="app-shell game-shell">
+      <header class="masthead game-topbar">
+        <div class="brand" aria-label="活字工坊">
+          <span class="brand-seal" aria-hidden="true">字</span>
+          <span><strong>活字工坊</strong><small>《梦溪笔谈》· 活板篇</small></span>
+        </div>
+        <div class="quest-title"><small>今日委托</small><strong>印出一页《梦溪笔谈》</strong></div>
+        <div class="header-actions">
+          <span class="game-time">WASD / 方向键移动 · E 互动</span>
+          <a class="utility-button dianjing-return-button" href="http://127.0.0.1:8799/">← 返回三境</a>
+          <button class="utility-button text-button" id="back-input" type="button">换典籍</button>
+          <button class="utility-button" id="sound-toggle" type="button" aria-pressed="true" aria-label="切换声音">◖</button>
+          <button class="utility-button" id="reset-button" type="button" aria-label="重新开始">↺</button>
+        </div>
+      </header>
+
+      <section class="world-workbench" aria-label="活字工坊游戏场景">
+        <div class="world-frame">
+          <div class="world" id="world" data-testid="world">
+            <img class="world-art" id="world-art" src="./generated/mengxi-v1/world-base.png" alt="北宋活字印刷工坊像素地图" />
+            <div class="world-wash" aria-hidden="true"></div>
+            <img class="process-sprite" id="process-sprite" alt="当前工序动画" hidden />
+            <img class="worker-sprite" id="worker-sprite" src="./generated/mengxi-v1/worker-idle.png" alt="玩家操控的工坊匠人" />
+
+            <div class="map-objective">
+              <small>当前目标</small>
+              <strong id="hud-phase">前往制字台</strong>
+              <p class="dock-hint" id="dock-hint">用方向键移动，靠近发光工位后按 E。</p>
+            </div>
+
+            <ol class="phase-track game-phase-track" id="phase-track" aria-label="工序进度">
+              <li data-phase="make"><span>壹</span><b>制字</b></li>
+              <li data-phase="fire"><span>贰</span><b>烧字</b></li>
+              <li data-phase="compose"><span>叁</span><b>备板</b></li>
+              <li data-phase="fix"><span>肆</span><b>排版</b></li>
+              <li data-phase="ink"><span>伍</span><b>刷墨</b></li>
+              <li data-phase="print"><span>陆</span><b>印刷</b></li>
+            </ol>
+
+            <button class="station station-pond" data-station="pond" type="button" aria-label="制字台"><span class="station-reticle" aria-hidden="true"></span><span class="station-name"><b>壹</b> 制字</span></button>
+            <button class="station station-steam" data-station="steam" type="button" aria-label="烧字炉"><span class="station-reticle" aria-hidden="true"></span><span class="station-name"><b>贰</b> 烧字</span></button>
+            <button class="station station-mortar" data-station="mortar" type="button" aria-label="备板台"><span class="station-reticle" aria-hidden="true"></span><span class="station-name"><b>叁</b> 备板</span></button>
+            <button class="station station-mould" data-station="mould" type="button" aria-label="排版台"><span class="station-reticle" aria-hidden="true"></span><span class="station-name"><b>肆</b> 排版</span></button>
+            <button class="station station-press" data-station="press" type="button" aria-label="刷墨台"><span class="station-reticle" aria-hidden="true"></span><span class="station-name"><b>伍</b> 刷墨</span></button>
+            <button class="station station-dry" data-station="dry" type="button" aria-label="印刷台"><span class="station-reticle" aria-hidden="true"></span><span class="station-name"><b>陆</b> 印刷</span></button>
+
+            <div class="interaction-prompt" id="interaction-prompt" hidden><kbd>E</kbd><span>使用制字台</span></div>
+
+            <section class="story-onboarding" id="story-onboarding" aria-labelledby="story-title" hidden>
+              <div class="story-scroll">
+                <header class="story-heading">
+                  <span class="story-kicker">别着急 · 先陪你看一遍</span>
+                  <strong><i id="story-index">壹</i> / 陆</strong>
+                </header>
+                <div class="story-demo" id="story-demo">
+                  <div class="story-step-mark" id="story-step-mark" aria-hidden="true">壹</div>
+                  <div>
+                    <small id="story-short">第 1 步 · 制字</small>
+                    <h2 id="story-title">先来做一个个小泥字</h2>
+                    <p id="story-copy">把软软的胶泥刻成小字，一个字一小块。这样等一会儿想怎么排，就能怎么排啦。</p>
+                    <blockquote id="story-quote">其法用胶泥刻字，薄如钱唇，每字为一印。</blockquote>
+                  </div>
+                </div>
+                <ol class="story-route" id="story-route" aria-label="活字印刷工序路线">
+                  <li><span>壹</span><b>制字</b></li>
+                  <li><span>贰</span><b>烧字</b></li>
+                  <li><span>叁</span><b>备板</b></li>
+                  <li><span>肆</span><b>排版</b></li>
+                  <li><span>伍</span><b>刷墨</b></li>
+                  <li><span>陆</span><b>印刷</b></li>
+                </ol>
+                <p class="story-promise">不用一下子全记住，我们会陪你一步一步做。每做完一步，再看看古书原来是怎么说的。</p>
+                <footer class="story-actions">
+                  <button class="story-back" id="story-back" type="button">回去再看</button>
+                  <button class="story-next" id="story-next" type="button">好呀，下一步 <b>→</b></button>
+                </footer>
+              </div>
+            </section>
+
+            <section class="experiment-panel game-action-panel" id="game-action-panel" aria-labelledby="experiment-title">
+              <div class="panel-heading"><span>轮到你了</span><em id="experiment-code">壹 / 陆</em></div>
+              <h2 id="experiment-title">活字用什么做？</h2>
+              <div id="controls"></div>
+            </section>
+
+            <div class="process-curtain" id="process-curtain" aria-live="polite"><span class="process-runes" aria-hidden="true">水 · 火 · 木 · 日</span><strong id="process-label">工序运行中</strong><span class="process-meter"><i></i></span></div>
+            <div class="result-card" id="result-card" aria-live="assertive"></div>
+
+            <aside class="evidence-modal" id="evidence-modal" aria-hidden="true" aria-label="结果原因" hidden>
+              <button class="evidence-close" id="evidence-close" type="button" aria-label="关闭">×</button>
+              <small>典籍线索</small><h2>为什么会这样？</h2>
+              <blockquote id="source-quote"></blockquote>
+              <pre id="rule-code"></pre>
+              <p>《梦溪笔谈·活板》规则样例</p>
+            </aside>
+          </div>
+        </div>
+
+        <div class="material-dock">
+          <div class="dock-title"><span>行囊</span><small>完成挑战获得物料</small></div>
+          <div class="inventory" id="inventory" data-testid="inventory"></div>
+        </div>
+      </section>
+
+      <div hidden><span id="event-count">00</span><ol id="event-list"></ol></div>
+    </main>
+
+    <section class="compiler-gate" id="compiler-gate" aria-labelledby="compiler-title">
+      <div class="compiler-card">
+        <button class="compiler-return" id="return-parent" type="button">← 返回三境</button>
+        <span class="compiler-seal" aria-hidden="true">游</span>
+        <p class="compiler-kicker">BOOK → PIXEL GAME</p>
+        <h1 id="compiler-title">贴一段古书，进去玩它。</h1>
+        <p class="compiler-subtitle">每次提交都会重新生成场景、人物、材料和六组工序动画。</p>
+        <label for="classic-input">典籍原文</label>
+        <textarea id="classic-input" rows="7">板印书籍，唐人尚未盛为之。自冯瀛王始印五经，已后典籍皆为板本。庆历中，有布衣毕昇，又为活板。其法用胶泥刻字，薄如钱唇，每字为一印，火烧令坚。</textarea>
+        <div class="compiler-examples">
+          <button type="button" data-sample="print">《梦溪笔谈》· 活字印刷</button>
+        </div>
+        <button class="compile-button" id="compile-button" type="button"><span>生成像素小游戏</span><b>→</b></button>
+        <button class="saved-game-button" id="saved-game-button" type="button" disabled>
+          <span><b>直接试玩已生成版</b><small id="saved-game-status">正在寻找完整关卡…</small></span><em>▶</em>
+        </button>
+        <div class="compile-progress" id="compile-progress" aria-live="polite">
+          <div><i></i><span>等待生成…</span></div>
+          <span class="compile-meter"><i id="compile-progress-fill"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js?v=child-copy-4"></script>
+  </body>
+</html>

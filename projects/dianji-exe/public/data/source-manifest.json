@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-08-23",
+  "officialResourceScale": {
+    "count": 10802,
+    "unit": "种古籍原文",
+    "meaning": "第十一届上海图书馆开放数据竞赛公告披露的上海图书馆官方资源规模；不表示本项目已导入或可运行的数量。",
+    "source": "https://opendata.library.sh.cn/news/2026/4/23/index.html",
+    "accessedAt": "2026-08-23"
+  },
+  "records": [
+    {
+      "id": "shl-catalog-jiuzhang-qianlong-42",
+      "role": "本项目使用的官方书目与馆藏证据",
+      "institution": "上海图书馆",
+      "dataset": "上海图书馆古籍数据库（第十一届上海图书馆开放数据竞赛 2026 数据支持）",
+      "title": "九章算術九卷",
+      "edition": "清乾隆四十二年刻本",
+      "chapter": "卷七·盈不足（章节定位依据公版文本；该馆藏版本页码未复核）",
+      "pageOrLocator": "DOI STGJ147344；索书号 線普長328521-29521；具体扫描页待通过官方 PDF API 复核",
+      "uri": "http://data.library.sh.cn/gj/resource/instance/iskbxo6oktxd41ox",
+      "itemUri": "http://data.library.sh.cn/gj/resource/item/0bzibu1hig0gaign",
+      "doi": "STGJ147344",
+      "shelfMark": "線普長328521-29521",
+      "accessedAt": "2026-08-23",
+      "license": "竞赛官网当前标注 All rights reserved；本项目仅作书目元数据署名引用并保留稳定 URI，具体原文 PDF 权利以官方接口返回、竞赛规则与馆方说明为准",
+      "redistributionStatus": "书目元数据可引用；扫描图像未纳入本项目，因图片再发布许可与具体页码尚未独立确认"
+    },
+    {
+      "id": "shl-competition-resource-scale-2026",
+      "role": "官方资源规模与竞赛数据范围证据",
+      "institution": "上海图书馆",
+      "dataset": "第十一届上海图书馆开放数据竞赛公告",
+      "title": "上海图书馆开放数据：古籍原文 10,802 种",
+      "edition": "2026 年公告",
+      "chapter": "三、数据支持",
+      "pageOrLocator": "公告正文第 98 行附近",
+      "uri": "https://opendata.library.sh.cn/news/2026/4/23/index.html",
+      "accessedAt": "2026-08-23",
+      "license": "竞赛公开公告",
+      "redistributionStatus": "仅引用规模说明与链接，不复制原始数据包"
+    },
+    {
+      "id": "ctext-yingbuzu-transcription",
+      "role": "公版原文题面与答案的辅助核对，不作为唯一参赛数据",
+      "institution": "中国哲学书电子化计划",
+      "dataset": "《九章算術》电子文本",
+      "title": "九章算術·盈不足",
+      "edition": "电子底本列有《四部叢刊初編》本等",
+      "chapter": "盈不足",
+      "pageOrLocator": "“今有共買羊”条",
+      "uri": "https://ctext.org/nine-chapters/ying-bu-zu/zh",
+      "accessedAt": "2026-08-23",
+      "license": "原典文本为公版；站点编排与服务权利以其使用条款为准",
+      "redistributionStatus": "项目仅收录短篇公版原文节选并标注核对来源，不复制站点影像或现代翻译"
+    },
+    {
+      "id": "wikisource-yingbuzu-transcription",
+      "role": "公版题面、答案与“其一术”字句的第二辅助核对，不作为唯一参赛数据",
+      "institution": "维基文库",
+      "dataset": "《九章算術》协作校本文本",
+      "title": "九章算術·卷七·盈不足",
+      "edition": "维基文库公开文本",
+      "chapter": "卷七·盈不足",
+      "pageOrLocator": "第六题“今有共買羊”及其后“其一術曰”",
+      "uri": "https://zh.wikisource.org/zh/九章算術",
+      "accessedAt": "2026-08-23",
+      "license": "原典文本为公版；页面协作文本许可依维基文库条款",
+      "redistributionStatus": "项目仅收录短篇公版原文节选并标注核对来源，不复制站点影像或现代译文"
+    }
+  ]
+}

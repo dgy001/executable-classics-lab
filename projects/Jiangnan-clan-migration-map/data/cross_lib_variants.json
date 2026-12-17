@@ -1,0 +1,98 @@
+{
+  "places": [
+    {
+      "canonical_id": "wuxian",
+      "library": "上海图书馆",
+      "catalog_form": "江苏苏州府吴县",
+      "surface_forms": ["江苏苏州府吴县", "吴县", "苏州吴县"],
+      "note": "谱目常见清代府县连写"
+    },
+    {
+      "canonical_id": "wuxian",
+      "library": "南京图书馆",
+      "catalog_form": "蘇州吳縣",
+      "surface_forms": ["蘇州吳縣", "吳縣"],
+      "note": "繁体著录，缺「府」字"
+    },
+    {
+      "canonical_id": "wuxian",
+      "library": "浙江图书馆",
+      "catalog_form": "江苏吴县",
+      "surface_forms": ["江苏吴县", "吴县（苏州）"],
+      "note": "民国以后简化行政层级"
+    },
+    {
+      "canonical_id": "wuxian",
+      "library": "安徽图书馆",
+      "catalog_form": "吴郡",
+      "surface_forms": ["吴郡", "吳郡"],
+      "note": "沿用古郡望/古地名，需与吴县消歧"
+    },
+    {
+      "canonical_id": "yinxian",
+      "library": "上海图书馆",
+      "catalog_form": "浙江宁波府鄞县",
+      "surface_forms": ["浙江宁波府鄞县", "鄞县"],
+      "note": "宁波帮迁沪高频祖籍"
+    },
+    {
+      "canonical_id": "yinxian",
+      "library": "浙江图书馆",
+      "catalog_form": "鄞縣",
+      "surface_forms": ["鄞縣", "鄞"],
+      "note": "本地馆常省略府名"
+    },
+    {
+      "canonical_id": "xiuning",
+      "library": "安徽图书馆",
+      "catalog_form": "徽州休宁",
+      "surface_forms": ["徽州休宁", "休宁", "新安休宁"],
+      "note": "徽商谱系，「新安」为徽州别称"
+    },
+    {
+      "canonical_id": "xiuning",
+      "library": "上海图书馆",
+      "catalog_form": "安徽休宁县",
+      "surface_forms": ["安徽休宁县", "休宁县"],
+      "note": "迁沪徽商后裔谱目多用省县"
+    }
+  ],
+  "persons": [
+    {
+      "surname": "陈",
+      "canonical_name": "陈其美",
+      "surface_forms": ["陈其美", "陳其美", "英士", "陈英士"],
+      "libraries": {
+        "上海图书馆": "陈其美（英士）",
+        "南京图书馆": "陳其美",
+        "浙江图书馆": "陈英士",
+        "安徽图书馆": "陳英士（湖州）"
+      },
+      "note": "字号与谱名混用是跨馆消歧典型难点"
+    },
+    {
+      "surname": "王",
+      "canonical_name": "王韬",
+      "surface_forms": ["王韬", "王韜", "紫诠", "仲弢", "天南遁叟"],
+      "libraries": {
+        "上海图书馆": "王韬（紫诠）",
+        "南京图书馆": "王韜",
+        "浙江图书馆": "天南遁叟",
+        "安徽图书馆": "王紫诠"
+      },
+      "note": "别号入著录字段后，字面匹配会失败"
+    },
+    {
+      "surname": "张",
+      "canonical_name": "张謇",
+      "surface_forms": ["张謇", "張謇", "季直", "啬庵"],
+      "libraries": {
+        "上海图书馆": "张謇",
+        "南京图书馆": "張謇（季直）",
+        "浙江图书馆": "张季直",
+        "安徽图书馆": "啬庵张謇"
+      },
+      "note": "南通张氏与上海商业网络交叉出现"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "历史剧 X-Ray",
+  "version": "0.3.0",
+  "description": "自动读取网页播放器字幕，在当前剧情旁补充刚好需要知道的历史。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "options_page": "options.html"
+}

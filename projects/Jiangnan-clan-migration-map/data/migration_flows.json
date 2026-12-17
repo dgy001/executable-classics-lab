@@ -1,0 +1,1466 @@
+{
+  "nodes": [
+    {
+      "name": "颍川",
+      "layer": "junwang"
+    },
+    {
+      "name": "德星堂",
+      "layer": "hall"
+    },
+    {
+      "name": "湖州",
+      "layer": "origin"
+    },
+    {
+      "name": "上海",
+      "layer": "dest"
+    },
+    {
+      "name": "颍川堂",
+      "layer": "hall"
+    },
+    {
+      "name": "杭州",
+      "layer": "origin"
+    },
+    {
+      "name": "慈溪",
+      "layer": "origin"
+    },
+    {
+      "name": "海门",
+      "layer": "origin"
+    },
+    {
+      "name": "太原",
+      "layer": "junwang"
+    },
+    {
+      "name": "三槐堂",
+      "layer": "hall"
+    },
+    {
+      "name": "吴县",
+      "layer": "origin"
+    },
+    {
+      "name": "琅琊",
+      "layer": "junwang"
+    },
+    {
+      "name": "琅琊堂",
+      "layer": "hall"
+    },
+    {
+      "name": "昆山",
+      "layer": "origin"
+    },
+    {
+      "name": "常熟",
+      "layer": "origin"
+    },
+    {
+      "name": "太原堂",
+      "layer": "hall"
+    },
+    {
+      "name": "南浔",
+      "layer": "origin"
+    },
+    {
+      "name": "清河",
+      "layer": "junwang"
+    },
+    {
+      "name": "清河堂",
+      "layer": "hall"
+    },
+    {
+      "name": "鄞县",
+      "layer": "origin"
+    },
+    {
+      "name": "百忍堂",
+      "layer": "hall"
+    },
+    {
+      "name": "绍兴",
+      "layer": "origin"
+    },
+    {
+      "name": "镇海",
+      "layer": "origin"
+    },
+    {
+      "name": "南通",
+      "layer": "origin"
+    },
+    {
+      "name": "陇西",
+      "layer": "junwang"
+    },
+    {
+      "name": "陇西堂",
+      "layer": "hall"
+    },
+    {
+      "name": "扬州",
+      "layer": "origin"
+    },
+    {
+      "name": "敦本堂",
+      "layer": "hall"
+    },
+    {
+      "name": "芜湖",
+      "layer": "origin"
+    },
+    {
+      "name": "东海",
+      "layer": "junwang"
+    },
+    {
+      "name": "东海堂",
+      "layer": "hall"
+    },
+    {
+      "name": "南州堂",
+      "layer": "hall"
+    },
+    {
+      "name": "嘉定",
+      "layer": "origin"
+    },
+    {
+      "name": "宜兴",
+      "layer": "origin"
+    },
+    {
+      "name": "汝南",
+      "layer": "junwang"
+    },
+    {
+      "name": "爱莲堂",
+      "layer": "hall"
+    },
+    {
+      "name": "吴江",
+      "layer": "origin"
+    },
+    {
+      "name": "汝南堂",
+      "layer": "hall"
+    },
+    {
+      "name": "武进",
+      "layer": "origin"
+    },
+    {
+      "name": "延陵",
+      "layer": "junwang"
+    },
+    {
+      "name": "至德堂",
+      "layer": "hall"
+    },
+    {
+      "name": "无锡",
+      "layer": "origin"
+    },
+    {
+      "name": "延陵堂",
+      "layer": "hall"
+    },
+    {
+      "name": "歙县",
+      "layer": "origin"
+    },
+    {
+      "name": "沛国",
+      "layer": "junwang"
+    },
+    {
+      "name": "紫阳堂",
+      "layer": "hall"
+    },
+    {
+      "name": "苏州",
+      "layer": "origin"
+    },
+    {
+      "name": "嘉兴",
+      "layer": "origin"
+    },
+    {
+      "name": "吴兴",
+      "layer": "junwang"
+    },
+    {
+      "name": "吴兴堂",
+      "layer": "hall"
+    },
+    {
+      "name": "三易堂",
+      "layer": "hall"
+    },
+    {
+      "name": "德清",
+      "layer": "origin"
+    },
+    {
+      "name": "会稽",
+      "layer": "junwang"
+    },
+    {
+      "name": "会稽堂",
+      "layer": "hall"
+    },
+    {
+      "name": "彭城",
+      "layer": "junwang"
+    },
+    {
+      "name": "彭城堂",
+      "layer": "hall"
+    },
+    {
+      "name": "中山",
+      "layer": "junwang"
+    },
+    {
+      "name": "中山堂",
+      "layer": "hall"
+    },
+    {
+      "name": "弘农",
+      "layer": "junwang"
+    },
+    {
+      "name": "弘农堂",
+      "layer": "hall"
+    },
+    {
+      "name": "常州",
+      "layer": "origin"
+    },
+    {
+      "name": "关西堂",
+      "layer": "hall"
+    },
+    {
+      "name": "婺源",
+      "layer": "origin"
+    },
+    {
+      "name": "江夏",
+      "layer": "junwang"
+    },
+    {
+      "name": "江夏堂",
+      "layer": "hall"
+    },
+    {
+      "name": "温州",
+      "layer": "origin"
+    },
+    {
+      "name": "天水",
+      "layer": "junwang"
+    },
+    {
+      "name": "天水堂",
+      "layer": "hall"
+    },
+    {
+      "name": "琴鹤堂",
+      "layer": "hall"
+    },
+    {
+      "name": "太仓",
+      "layer": "origin"
+    },
+    {
+      "name": "乐安",
+      "layer": "junwang"
+    },
+    {
+      "name": "乐安堂",
+      "layer": "hall"
+    },
+    {
+      "name": "余姚",
+      "layer": "origin"
+    },
+    {
+      "name": "富春堂",
+      "layer": "hall"
+    },
+    {
+      "name": "安定",
+      "layer": "junwang"
+    },
+    {
+      "name": "安定堂",
+      "layer": "hall"
+    },
+    {
+      "name": "绩溪",
+      "layer": "origin"
+    },
+    {
+      "name": "庐江堂",
+      "layer": "hall"
+    },
+    {
+      "name": "吴郡",
+      "layer": "junwang"
+    },
+    {
+      "name": "吴郡堂",
+      "layer": "hall"
+    },
+    {
+      "name": "河南",
+      "layer": "junwang"
+    },
+    {
+      "name": "河南堂",
+      "layer": "hall"
+    },
+    {
+      "name": "松江",
+      "layer": "origin"
+    },
+    {
+      "name": "吴越堂",
+      "layer": "hall"
+    },
+    {
+      "name": "荥阳",
+      "layer": "junwang"
+    },
+    {
+      "name": "荥阳堂",
+      "layer": "hall"
+    },
+    {
+      "name": "花果堂",
+      "layer": "hall"
+    },
+    {
+      "name": "祁门",
+      "layer": "origin"
+    },
+    {
+      "name": "谯国",
+      "layer": "junwang"
+    },
+    {
+      "name": "谯国堂",
+      "layer": "hall"
+    },
+    {
+      "name": "安庆",
+      "layer": "origin"
+    },
+    {
+      "name": "翊公堂",
+      "layer": "hall"
+    },
+    {
+      "name": "三径堂",
+      "layer": "hall"
+    },
+    {
+      "name": "奉化",
+      "layer": "origin"
+    },
+    {
+      "name": "始平",
+      "layer": "junwang"
+    },
+    {
+      "name": "始平堂",
+      "layer": "hall"
+    },
+    {
+      "name": "济阳",
+      "layer": "junwang"
+    },
+    {
+      "name": "济阳堂",
+      "layer": "hall"
+    },
+    {
+      "name": "崇明",
+      "layer": "origin"
+    },
+    {
+      "name": "镇江",
+      "layer": "origin"
+    },
+    {
+      "name": "南安",
+      "layer": "junwang"
+    },
+    {
+      "name": "南安堂",
+      "layer": "hall"
+    },
+    {
+      "name": "嵊县",
+      "layer": "origin"
+    },
+    {
+      "name": "平阳",
+      "layer": "junwang"
+    },
+    {
+      "name": "平阳堂",
+      "layer": "hall"
+    },
+    {
+      "name": "越国堂",
+      "layer": "hall"
+    },
+    {
+      "name": "黟县",
+      "layer": "origin"
+    }
+  ],
+  "links": [
+    {
+      "source": "颍川",
+      "target": "德星堂",
+      "value": 16,
+      "surname": "陈"
+    },
+    {
+      "source": "德星堂",
+      "target": "湖州",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "湖州",
+      "target": "上海",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "颍川",
+      "target": "颍川堂",
+      "value": 16,
+      "surname": "陈"
+    },
+    {
+      "source": "颍川堂",
+      "target": "杭州",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "杭州",
+      "target": "上海",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "德星堂",
+      "target": "慈溪",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "慈溪",
+      "target": "上海",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "颍川堂",
+      "target": "海门",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "海门",
+      "target": "上海",
+      "value": 8,
+      "surname": "陈"
+    },
+    {
+      "source": "太原",
+      "target": "三槐堂",
+      "value": 16,
+      "surname": "王"
+    },
+    {
+      "source": "三槐堂",
+      "target": "吴县",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "吴县",
+      "target": "上海",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "琅琊",
+      "target": "琅琊堂",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "琅琊堂",
+      "target": "昆山",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "昆山",
+      "target": "上海",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "三槐堂",
+      "target": "常熟",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "常熟",
+      "target": "上海",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "太原",
+      "target": "太原堂",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "太原堂",
+      "target": "南浔",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "南浔",
+      "target": "上海",
+      "value": 8,
+      "surname": "王"
+    },
+    {
+      "source": "清河",
+      "target": "清河堂",
+      "value": 16,
+      "surname": "张"
+    },
+    {
+      "source": "清河堂",
+      "target": "鄞县",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "鄞县",
+      "target": "上海",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "清河",
+      "target": "百忍堂",
+      "value": 16,
+      "surname": "张"
+    },
+    {
+      "source": "百忍堂",
+      "target": "绍兴",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "绍兴",
+      "target": "上海",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "清河堂",
+      "target": "镇海",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "镇海",
+      "target": "上海",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "百忍堂",
+      "target": "南通",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "南通",
+      "target": "上海",
+      "value": 8,
+      "surname": "张"
+    },
+    {
+      "source": "陇西",
+      "target": "陇西堂",
+      "value": 16,
+      "surname": "李"
+    },
+    {
+      "source": "陇西堂",
+      "target": "扬州",
+      "value": 8,
+      "surname": "李"
+    },
+    {
+      "source": "扬州",
+      "target": "上海",
+      "value": 8,
+      "surname": "李"
+    },
+    {
+      "source": "陇西",
+      "target": "敦本堂",
+      "value": 16,
+      "surname": "李"
+    },
+    {
+      "source": "敦本堂",
+      "target": "杭州",
+      "value": 8,
+      "surname": "李"
+    },
+    {
+      "source": "杭州",
+      "target": "上海",
+      "value": 16,
+      "surname": "李"
+    },
+    {
+      "source": "陇西堂",
+      "target": "杭州",
+      "value": 8,
+      "surname": "李"
+    },
+    {
+      "source": "敦本堂",
+      "target": "芜湖",
+      "value": 8,
+      "surname": "李"
+    },
+    {
+      "source": "芜湖",
+      "target": "上海",
+      "value": 8,
+      "surname": "李"
+    },
+    {
+      "source": "东海",
+      "target": "东海堂",
+      "value": 16,
+      "surname": "徐"
+    },
+    {
+      "source": "东海堂",
+      "target": "昆山",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "昆山",
+      "target": "上海",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "东海",
+      "target": "南州堂",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "南州堂",
+      "target": "嘉定",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "嘉定",
+      "target": "上海",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "东海堂",
+      "target": "宜兴",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "宜兴",
+      "target": "上海",
+      "value": 8,
+      "surname": "徐"
+    },
+    {
+      "source": "汝南",
+      "target": "爱莲堂",
+      "value": 16,
+      "surname": "周"
+    },
+    {
+      "source": "爱莲堂",
+      "target": "吴江",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "吴江",
+      "target": "上海",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "汝南",
+      "target": "汝南堂",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "汝南堂",
+      "target": "绍兴",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "绍兴",
+      "target": "上海",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "爱莲堂",
+      "target": "武进",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "武进",
+      "target": "上海",
+      "value": 8,
+      "surname": "周"
+    },
+    {
+      "source": "延陵",
+      "target": "至德堂",
+      "value": 16,
+      "surname": "吴"
+    },
+    {
+      "source": "至德堂",
+      "target": "无锡",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "无锡",
+      "target": "上海",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "延陵",
+      "target": "延陵堂",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "延陵堂",
+      "target": "鄞县",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "鄞县",
+      "target": "上海",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "至德堂",
+      "target": "歙县",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "歙县",
+      "target": "上海",
+      "value": 8,
+      "surname": "吴"
+    },
+    {
+      "source": "沛国",
+      "target": "紫阳堂",
+      "value": 24,
+      "surname": "朱"
+    },
+    {
+      "source": "紫阳堂",
+      "target": "苏州",
+      "value": 8,
+      "surname": "朱"
+    },
+    {
+      "source": "苏州",
+      "target": "上海",
+      "value": 8,
+      "surname": "朱"
+    },
+    {
+      "source": "紫阳堂",
+      "target": "歙县",
+      "value": 8,
+      "surname": "朱"
+    },
+    {
+      "source": "歙县",
+      "target": "上海",
+      "value": 8,
+      "surname": "朱"
+    },
+    {
+      "source": "紫阳堂",
+      "target": "嘉兴",
+      "value": 8,
+      "surname": "朱"
+    },
+    {
+      "source": "嘉兴",
+      "target": "上海",
+      "value": 8,
+      "surname": "朱"
+    },
+    {
+      "source": "吴兴",
+      "target": "吴兴堂",
+      "value": 16,
+      "surname": "沈"
+    },
+    {
+      "source": "吴兴堂",
+      "target": "湖州",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "湖州",
+      "target": "上海",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "吴兴堂",
+      "target": "吴县",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "吴县",
+      "target": "上海",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "吴兴",
+      "target": "三易堂",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "三易堂",
+      "target": "德清",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "德清",
+      "target": "上海",
+      "value": 8,
+      "surname": "沈"
+    },
+    {
+      "source": "会稽",
+      "target": "会稽堂",
+      "value": 16,
+      "surname": "顾"
+    },
+    {
+      "source": "会稽堂",
+      "target": "昆山",
+      "value": 8,
+      "surname": "顾"
+    },
+    {
+      "source": "昆山",
+      "target": "上海",
+      "value": 8,
+      "surname": "顾"
+    },
+    {
+      "source": "会稽堂",
+      "target": "无锡",
+      "value": 8,
+      "surname": "顾"
+    },
+    {
+      "source": "无锡",
+      "target": "上海",
+      "value": 8,
+      "surname": "顾"
+    },
+    {
+      "source": "彭城",
+      "target": "彭城堂",
+      "value": 8,
+      "surname": "刘"
+    },
+    {
+      "source": "彭城堂",
+      "target": "苏州",
+      "value": 8,
+      "surname": "刘"
+    },
+    {
+      "source": "苏州",
+      "target": "上海",
+      "value": 8,
+      "surname": "刘"
+    },
+    {
+      "source": "中山",
+      "target": "中山堂",
+      "value": 8,
+      "surname": "刘"
+    },
+    {
+      "source": "中山堂",
+      "target": "鄞县",
+      "value": 8,
+      "surname": "刘"
+    },
+    {
+      "source": "鄞县",
+      "target": "上海",
+      "value": 8,
+      "surname": "刘"
+    },
+    {
+      "source": "弘农",
+      "target": "弘农堂",
+      "value": 8,
+      "surname": "杨"
+    },
+    {
+      "source": "弘农堂",
+      "target": "常州",
+      "value": 8,
+      "surname": "杨"
+    },
+    {
+      "source": "常州",
+      "target": "上海",
+      "value": 8,
+      "surname": "杨"
+    },
+    {
+      "source": "弘农",
+      "target": "关西堂",
+      "value": 8,
+      "surname": "杨"
+    },
+    {
+      "source": "关西堂",
+      "target": "婺源",
+      "value": 8,
+      "surname": "杨"
+    },
+    {
+      "source": "婺源",
+      "target": "上海",
+      "value": 8,
+      "surname": "杨"
+    },
+    {
+      "source": "江夏",
+      "target": "江夏堂",
+      "value": 16,
+      "surname": "黄"
+    },
+    {
+      "source": "江夏堂",
+      "target": "杭州",
+      "value": 8,
+      "surname": "黄"
+    },
+    {
+      "source": "杭州",
+      "target": "上海",
+      "value": 8,
+      "surname": "黄"
+    },
+    {
+      "source": "江夏堂",
+      "target": "温州",
+      "value": 8,
+      "surname": "黄"
+    },
+    {
+      "source": "温州",
+      "target": "上海",
+      "value": 8,
+      "surname": "黄"
+    },
+    {
+      "source": "天水",
+      "target": "天水堂",
+      "value": 8,
+      "surname": "赵"
+    },
+    {
+      "source": "天水堂",
+      "target": "杭州",
+      "value": 8,
+      "surname": "赵"
+    },
+    {
+      "source": "杭州",
+      "target": "上海",
+      "value": 8,
+      "surname": "赵"
+    },
+    {
+      "source": "天水",
+      "target": "琴鹤堂",
+      "value": 8,
+      "surname": "赵"
+    },
+    {
+      "source": "琴鹤堂",
+      "target": "太仓",
+      "value": 8,
+      "surname": "赵"
+    },
+    {
+      "source": "太仓",
+      "target": "上海",
+      "value": 8,
+      "surname": "赵"
+    },
+    {
+      "source": "乐安",
+      "target": "乐安堂",
+      "value": 8,
+      "surname": "孙"
+    },
+    {
+      "source": "乐安堂",
+      "target": "余姚",
+      "value": 8,
+      "surname": "孙"
+    },
+    {
+      "source": "余姚",
+      "target": "上海",
+      "value": 8,
+      "surname": "孙"
+    },
+    {
+      "source": "乐安",
+      "target": "富春堂",
+      "value": 8,
+      "surname": "孙"
+    },
+    {
+      "source": "富春堂",
+      "target": "无锡",
+      "value": 8,
+      "surname": "孙"
+    },
+    {
+      "source": "无锡",
+      "target": "上海",
+      "value": 8,
+      "surname": "孙"
+    },
+    {
+      "source": "安定",
+      "target": "安定堂",
+      "value": 8,
+      "surname": "胡"
+    },
+    {
+      "source": "安定堂",
+      "target": "绩溪",
+      "value": 8,
+      "surname": "胡"
+    },
+    {
+      "source": "绩溪",
+      "target": "上海",
+      "value": 8,
+      "surname": "胡"
+    },
+    {
+      "source": "安定",
+      "target": "庐江堂",
+      "value": 8,
+      "surname": "胡"
+    },
+    {
+      "source": "庐江堂",
+      "target": "鄞县",
+      "value": 8,
+      "surname": "胡"
+    },
+    {
+      "source": "鄞县",
+      "target": "上海",
+      "value": 8,
+      "surname": "胡"
+    },
+    {
+      "source": "吴郡",
+      "target": "吴郡堂",
+      "value": 8,
+      "surname": "陆"
+    },
+    {
+      "source": "吴郡堂",
+      "target": "吴县",
+      "value": 8,
+      "surname": "陆"
+    },
+    {
+      "source": "吴县",
+      "target": "上海",
+      "value": 8,
+      "surname": "陆"
+    },
+    {
+      "source": "河南",
+      "target": "河南堂",
+      "value": 8,
+      "surname": "陆"
+    },
+    {
+      "source": "河南堂",
+      "target": "松江",
+      "value": 8,
+      "surname": "陆"
+    },
+    {
+      "source": "松江",
+      "target": "上海",
+      "value": 8,
+      "surname": "陆"
+    },
+    {
+      "source": "彭城",
+      "target": "吴越堂",
+      "value": 8,
+      "surname": "钱"
+    },
+    {
+      "source": "吴越堂",
+      "target": "杭州",
+      "value": 8,
+      "surname": "钱"
+    },
+    {
+      "source": "杭州",
+      "target": "上海",
+      "value": 8,
+      "surname": "钱"
+    },
+    {
+      "source": "彭城",
+      "target": "彭城堂",
+      "value": 8,
+      "surname": "钱"
+    },
+    {
+      "source": "彭城堂",
+      "target": "无锡",
+      "value": 8,
+      "surname": "钱"
+    },
+    {
+      "source": "无锡",
+      "target": "上海",
+      "value": 8,
+      "surname": "钱"
+    },
+    {
+      "source": "荥阳",
+      "target": "荥阳堂",
+      "value": 8,
+      "surname": "潘"
+    },
+    {
+      "source": "荥阳堂",
+      "target": "苏州",
+      "value": 8,
+      "surname": "潘"
+    },
+    {
+      "source": "苏州",
+      "target": "上海",
+      "value": 8,
+      "surname": "潘"
+    },
+    {
+      "source": "荥阳",
+      "target": "花果堂",
+      "value": 8,
+      "surname": "潘"
+    },
+    {
+      "source": "花果堂",
+      "target": "祁门",
+      "value": 8,
+      "surname": "潘"
+    },
+    {
+      "source": "祁门",
+      "target": "上海",
+      "value": 8,
+      "surname": "潘"
+    },
+    {
+      "source": "谯国",
+      "target": "谯国堂",
+      "value": 8,
+      "surname": "曹"
+    },
+    {
+      "source": "谯国堂",
+      "target": "安庆",
+      "value": 8,
+      "surname": "曹"
+    },
+    {
+      "source": "安庆",
+      "target": "上海",
+      "value": 8,
+      "surname": "曹"
+    },
+    {
+      "source": "谯国",
+      "target": "翊公堂",
+      "value": 8,
+      "surname": "曹"
+    },
+    {
+      "source": "翊公堂",
+      "target": "常熟",
+      "value": 8,
+      "surname": "曹"
+    },
+    {
+      "source": "常熟",
+      "target": "上海",
+      "value": 8,
+      "surname": "曹"
+    },
+    {
+      "source": "乐安",
+      "target": "乐安堂",
+      "value": 8,
+      "surname": "蒋"
+    },
+    {
+      "source": "乐安堂",
+      "target": "宜兴",
+      "value": 8,
+      "surname": "蒋"
+    },
+    {
+      "source": "宜兴",
+      "target": "上海",
+      "value": 8,
+      "surname": "蒋"
+    },
+    {
+      "source": "乐安",
+      "target": "三径堂",
+      "value": 8,
+      "surname": "蒋"
+    },
+    {
+      "source": "三径堂",
+      "target": "奉化",
+      "value": 8,
+      "surname": "蒋"
+    },
+    {
+      "source": "奉化",
+      "target": "上海",
+      "value": 8,
+      "surname": "蒋"
+    },
+    {
+      "source": "始平",
+      "target": "始平堂",
+      "value": 8,
+      "surname": "冯"
+    },
+    {
+      "source": "始平堂",
+      "target": "慈溪",
+      "value": 8,
+      "surname": "冯"
+    },
+    {
+      "source": "慈溪",
+      "target": "上海",
+      "value": 8,
+      "surname": "冯"
+    },
+    {
+      "source": "颍川",
+      "target": "颍川堂",
+      "value": 8,
+      "surname": "冯"
+    },
+    {
+      "source": "颍川堂",
+      "target": "扬州",
+      "value": 8,
+      "surname": "冯"
+    },
+    {
+      "source": "扬州",
+      "target": "上海",
+      "value": 8,
+      "surname": "冯"
+    },
+    {
+      "source": "济阳",
+      "target": "济阳堂",
+      "value": 16,
+      "surname": "丁"
+    },
+    {
+      "source": "济阳堂",
+      "target": "崇明",
+      "value": 8,
+      "surname": "丁"
+    },
+    {
+      "source": "崇明",
+      "target": "上海",
+      "value": 8,
+      "surname": "丁"
+    },
+    {
+      "source": "济阳堂",
+      "target": "镇江",
+      "value": 8,
+      "surname": "丁"
+    },
+    {
+      "source": "镇江",
+      "target": "上海",
+      "value": 8,
+      "surname": "丁"
+    },
+    {
+      "source": "吴兴",
+      "target": "吴兴堂",
+      "value": 8,
+      "surname": "姚"
+    },
+    {
+      "source": "吴兴堂",
+      "target": "湖州",
+      "value": 8,
+      "surname": "姚"
+    },
+    {
+      "source": "湖州",
+      "target": "上海",
+      "value": 8,
+      "surname": "姚"
+    },
+    {
+      "source": "南安",
+      "target": "南安堂",
+      "value": 8,
+      "surname": "姚"
+    },
+    {
+      "source": "南安堂",
+      "target": "嵊县",
+      "value": 8,
+      "surname": "姚"
+    },
+    {
+      "source": "嵊县",
+      "target": "上海",
+      "value": 8,
+      "surname": "姚"
+    },
+    {
+      "source": "平阳",
+      "target": "平阳堂",
+      "value": 8,
+      "surname": "汪"
+    },
+    {
+      "source": "平阳堂",
+      "target": "绩溪",
+      "value": 8,
+      "surname": "汪"
+    },
+    {
+      "source": "绩溪",
+      "target": "上海",
+      "value": 8,
+      "surname": "汪"
+    },
+    {
+      "source": "平阳",
+      "target": "越国堂",
+      "value": 8,
+      "surname": "汪"
+    },
+    {
+      "source": "越国堂",
+      "target": "黟县",
+      "value": 8,
+      "surname": "汪"
+    },
+    {
+      "source": "黟县",
+      "target": "上海",
+      "value": 8,
+      "surname": "汪"
+    }
+  ]
+}
