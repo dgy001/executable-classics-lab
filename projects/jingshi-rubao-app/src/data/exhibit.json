@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "title": "一句话的铅字旅行",
+  "phrase": "自强不息",
+  "source_context": "天行健，君子以自强不息",
+  "source_context_original": "天行健，君子以自強不息。",
+  "source_work": "周易",
+  "source_section": "乾卦·象传",
+  "source_work_uri": "http://data.library.sh.cn/gj/resource/work/uxl77dqet786a16v",
+  "source_work_alignment": "verified_work_catalog_exact_unique",
+  "source_phrase_witness": {
+    "status": "verified_immutable_open_text_revision",
+    "provider": "维基文库",
+    "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2404991",
+    "revision_id": 2404991,
+    "revision_timestamp": "2024-05-09T09:29:29Z",
+    "locator": "象曰",
+    "quote_original": "天行健，君子以自強不息。",
+    "quote_sha256": "d37fc6b97df2f62c3320b08ebbf96e861c26cf333fde3564fbbe65403a460aa7",
+    "relation": "verbatim_substring_after_script_normalization"
+  },
+  "candidate_pool": {
+    "string_supported_phrase_links": 243,
+    "note": "接口候选中由原短语或已登记历史异体字直接支持的关系数；非总体流行率。"
+  },
+  "claim_boundary": "展览记录是全国报刊索引中的题名与书目候选。除非另行标注，它们尚未核对报刊原页，也不是正文引用证据。",
+  "records": [
+    {
+      "sequence": 1,
+      "record_id": "npi-title-859419f65e1f92c6",
+      "year": 1898,
+      "magazine": "万国公报",
+      "title": "中朝政典：自强不息",
+      "authors": [
+        "蔡爾康"
+      ],
+      "volume": "",
+      "issue": "110",
+      "page": "20-22页",
+      "match_type": "normalized_substring",
+      "editorial_note": "晚清政论题名",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 2,
+      "record_id": "npi-title-247e41f89ce71e52",
+      "year": 1900,
+      "magazine": "皇朝经济报",
+      "title": "甄別經：天行健君子以自彊不息",
+      "authors": [
+        "盛時望"
+      ],
+      "volume": "",
+      "issue": "首册",
+      "page": "237,240,229,239,242,230页",
+      "match_type": "accepted_historical_variant",
+      "editorial_note": "异体字进入铅字",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 3,
+      "record_id": "npi-title-cc234678e15b39ab",
+      "year": 1916,
+      "magazine": "中华童子界",
+      "title": "读者成绩:自强不息说",
+      "authors": [
+        "许祯祥"
+      ],
+      "volume": "",
+      "issue": "25",
+      "page": "79-80页",
+      "match_type": "normalized_substring",
+      "editorial_note": "从经义走向教育",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 4,
+      "record_id": "npi-title-31abb7e7c3004fc1",
+      "year": 1920,
+      "magazine": "清华周刊",
+      "title": "自强不息,厚德载物:[题词]",
+      "authors": [],
+      "volume": "",
+      "issue": "205",
+      "page": "2页",
+      "match_type": "normalized_substring",
+      "editorial_note": "成为机构题词",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 5,
+      "record_id": "npi-title-8325bdd384dd910c",
+      "year": 1929,
+      "magazine": "御侮宣传报",
+      "title": "自強不息：[題詞]",
+      "authors": [],
+      "volume": "",
+      "issue": "2",
+      "page": "4页",
+      "match_type": "accepted_historical_variant",
+      "editorial_note": "进入御侮语境",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 6,
+      "record_id": "npi-title-000164ed1c21802a",
+      "year": 1935,
+      "magazine": "防空杂志(南京)",
+      "title": "自强不息:[题词]",
+      "authors": [
+        "蒋中正"
+      ],
+      "volume": "",
+      "issue": "创刊号",
+      "page": "1页",
+      "match_type": "normalized_substring",
+      "editorial_note": "与防空动员并置",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 7,
+      "record_id": "npi-title-98f61b70b6f7fb34",
+      "year": 1938,
+      "magazine": "中国社会",
+      "title": "儒家学说与抗战精神:八.“天行健,君子以自强不息”",
+      "authors": [
+        "陈顾远"
+      ],
+      "volume": "5",
+      "issue": "1",
+      "page": "34-36页",
+      "match_type": "normalized_substring",
+      "editorial_note": "题名直接连接抗战",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    },
+    {
+      "sequence": 8,
+      "record_id": "npi-title-839f258925ec3de4",
+      "year": 1949,
+      "magazine": "工程界",
+      "title": "自力更生,自强不息,发展生产,繁荣经济:大连工展和天津工展",
+      "authors": [
+        "扬以"
+      ],
+      "volume": "4",
+      "issue": "11/12",
+      "page": "11-13页",
+      "match_type": "normalized_substring",
+      "editorial_note": "嵌入生产与建设",
+      "evidence_scope": "article_title_and_index_metadata",
+      "verification_status": "candidate_not_original_page_verified",
+      "source_dataset": "全国报刊索引开放数据接口"
+    }
+  ]
+}

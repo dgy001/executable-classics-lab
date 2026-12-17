@@ -1,0 +1,1252 @@
+{
+  "schema_version": "1.1.0",
+  "title": "《经史入题》七句题名证据校样台 · 公开精选样本",
+  "snapshot_date": "2026-07-30",
+  "year_range": [
+    1833,
+    1949
+  ],
+  "scope": "newspaper_article_title_and_index_metadata",
+  "release": {
+    "mode": "public",
+    "is_curated_public_sample": true,
+    "dataset_label": "公开精选样本 · 每句最多 8 条",
+    "description": "公开版按每句的时间序列确定性等距抽取，最多八条；它不是完整研究语料，也不是全国总体样本。",
+    "download_path": "/curated-research-sample.json",
+    "download_label": "公开精选样本 JSON",
+    "selection": {
+      "method": "chronological_evenly_spaced_endpoints_included",
+      "per_phrase_limit": 8,
+      "total_edge_limit": 56,
+      "deterministic": true
+    },
+    "deployment_policy": "public_deployable_curated_sample"
+  },
+  "claim_boundary": "这是公开精选样本：七句各按时间序列确定性等距选取最多八条，不包含完整 569 条研究语料。本数据只收录由题名字符串或已登记历史异体字直接支持的候选关系。它不是报刊正文、原页或全国总体样本；原页未核验时不得推断作者意图。",
+  "annotation_boundary": "浏览器本地标注是研究工作记录，不自动等同于双人盲标金标准。只有独立标注、仲裁和版本冻结完成后才能升级为reuse_verified。",
+  "independent_verification": {
+    "provider": "Internet Archive",
+    "provider_independent_from_npi": true,
+    "external_issue_count": 3,
+    "mapped_candidate_record_count": 9,
+    "issue_metadata_corroborated_count": 9,
+    "page_content_pending_human_transcription_count": 1,
+    "page_field_conflict_or_ambiguity_count": 1,
+    "bibliographic_verified_count": 0,
+    "page_verified_count": 0,
+    "public_or_current_release_mapped_record_count": 1,
+    "strict_non_upgrade_rule": "Issue metadata alone never upgrades an article candidate. bibliographic_verified requires explicit independent corroboration of article title, container, year, issue and page; volume is also required when the candidate states one."
+  },
+  "stats": {
+    "all_candidate_records": 1882,
+    "strong_unique_records": 53,
+    "strong_relation_edges": 53,
+    "research_strong_unique_records": 569,
+    "research_strong_relation_edges": 572,
+    "api_fuzzy_only_records": 1313,
+    "independent_issue_corroborated_records": 1,
+    "research_independent_issue_corroborated_records": 9,
+    "phrase_count": 7
+  },
+  "phrases": [
+    {
+      "slug": "zijiangbuxi",
+      "query_phrase": "自强不息",
+      "source_work": "周易",
+      "source_section": "乾卦·象传",
+      "source_context": "天行健，君子以自强不息",
+      "source_context_original": "天行健，君子以自強不息。",
+      "relation_to_source": "verbatim_substring_after_script_normalization",
+      "accepted_variants": [
+        "自強不息",
+        "自彊不息"
+      ],
+      "is_verbatim_after_script_normalization": true,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2404991",
+        "revision_id": 2404991,
+        "locator": "象曰",
+        "quote_original": "天行健，君子以自強不息。",
+        "quote_sha256": "d37fc6b97df2f62c3320b08ebbf96e861c26cf333fde3564fbbe65403a460aa7"
+      },
+      "cautions": [
+        "所选原典篇章修订写作“自強”，不写作“自彊”；后者另有《周易会通》公开书页见证。"
+      ],
+      "counts": {
+        "strong_edges": 8,
+        "normalized_substring": 6,
+        "accepted_historical_variant": 2,
+        "decades": {
+          "1890": 1,
+          "1930": 4,
+          "1940": 3
+        },
+        "research_strong_edges": 243
+      },
+      "records": [
+        {
+          "edge_id": "edge-5bb77309d8f6b68e9a5d",
+          "record_id": "npi-title-859419f65e1f92c6",
+          "year": 1898,
+          "decade": 1890,
+          "title": "中朝政典：自强不息",
+          "authors": [
+            "蔡爾康"
+          ],
+          "magazine": "万国公报",
+          "volume": "",
+          "issue": "110",
+          "page": "20-22页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-010f605710a52c55d140",
+          "record_id": "npi-title-de1ee8c7909a5bc9",
+          "year": 1931,
+          "decade": 1930,
+          "title": "为政在以身作则自强不息:在内政会议闭幕时之训词",
+          "authors": [
+            "蒋中正"
+          ],
+          "magazine": "前导(广州)",
+          "volume": "",
+          "issue": "12",
+          "page": "159-167页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-aabac0f252d24e1faac9",
+          "record_id": "npi-title-b58a307b4b5c8992",
+          "year": 1934,
+          "decade": 1930,
+          "title": "精神團結自強不息：[題詞]",
+          "authors": [
+            "童冠賢"
+          ],
+          "magazine": "安徽大学旅京同学会会刊",
+          "volume": "",
+          "issue": "",
+          "page": "14-15页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-cbbb370c3aa20aa4fe60",
+          "record_id": "npi-title-a321ac17741d4bf7",
+          "year": 1935,
+          "decade": 1930,
+          "title": "母校二十四週年紀念：自强不息",
+          "authors": [],
+          "magazine": "国立清华大学校刊",
+          "volume": "",
+          "issue": "655",
+          "page": "0页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-442e29421acba2db49cb",
+          "record_id": "npi-title-109a46235c7b9436",
+          "year": 1937,
+          "decade": 1930,
+          "title": "自強不息：[題詞]",
+          "authors": [
+            "俞飛鵬"
+          ],
+          "magazine": "轮机期刊",
+          "volume": "",
+          "issue": "14",
+          "page": "16页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-0e973510aeae1af292c8",
+          "record_id": "npi-title-fd5c961e6466977e",
+          "year": 1942,
+          "decade": 1940,
+          "title": "天行健君子以自强不息：[題詞]",
+          "authors": [
+            "右任"
+          ],
+          "magazine": "新运总会陪都新运模范区周年纪念特刊",
+          "volume": "",
+          "issue": "2月",
+          "page": "19页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-036977a75326bf8aea1d",
+          "record_id": "npi-title-8c9c0bfdb416ef7a",
+          "year": 1947,
+          "decade": 1940,
+          "title": "论自强不息与大夏(第三名)",
+          "authors": [
+            "何以聰"
+          ],
+          "magazine": "大夏周报",
+          "volume": "24",
+          "issue": "4",
+          "page": "9,14页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-6a7f304d58211aa05ead",
+          "record_id": "npi-title-3e6316775de64473",
+          "year": 1949,
+          "decade": 1940,
+          "title": "自强不息（一）：斯大林與鋼鐵",
+          "authors": [
+            "孚",
+            "謨"
+          ],
+          "magazine": "新语",
+          "volume": "14",
+          "issue": "12",
+          "page": "6页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    },
+    {
+      "slug": "houdezaiwu",
+      "query_phrase": "厚德载物",
+      "source_work": "周易",
+      "source_section": "坤卦·象传",
+      "source_context": "地势坤，君子以厚德载物",
+      "source_context_original": "地勢坤，君子以厚德載物。",
+      "relation_to_source": "verbatim_substring_after_script_normalization",
+      "accepted_variants": [
+        "厚德載物"
+      ],
+      "is_verbatim_after_script_normalization": true,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2404999",
+        "revision_id": 2404999,
+        "locator": "象曰",
+        "quote_original": "地勢坤，君子以厚德載物。",
+        "quote_sha256": "7c7aec0b28bd4e90549d82d787db98f45a61cc08d3c985e5bc801ea9d6d724fc"
+      },
+      "cautions": [],
+      "counts": {
+        "strong_edges": 5,
+        "normalized_substring": 3,
+        "accepted_historical_variant": 2,
+        "decades": {
+          "1920": 2,
+          "1930": 2,
+          "1940": 1
+        },
+        "research_strong_edges": 5
+      },
+      "records": [
+        {
+          "edge_id": "edge-f275f9e85c0194a45ea9",
+          "record_id": "npi-title-31abb7e7c3004fc1",
+          "year": 1920,
+          "decade": 1920,
+          "title": "自强不息,厚德载物:[题词]",
+          "authors": [],
+          "magazine": "清华周刊",
+          "volume": "",
+          "issue": "205",
+          "page": "2页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-3e00ffaca2e685962e02",
+          "record_id": "npi-title-52579e6849bfcae6",
+          "year": 1926,
+          "decade": 1920,
+          "title": "郭济邦:“厚德载物,自强不息”:易经(附照片)(中英文对照)",
+          "authors": [
+            "明钧",
+            "Choa,T.H."
+          ],
+          "magazine": "光华年刊",
+          "volume": "",
+          "issue": "1",
+          "page": "118页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-a783fd3e6242b4fb8845",
+          "record_id": "npi-title-972451b02f397b1d",
+          "year": 1931,
+          "decade": 1930,
+          "title": "校训:自强不息,厚德载物",
+          "authors": [],
+          "magazine": "消夏周刊",
+          "volume": "",
+          "issue": "7",
+          "page": "193页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-243932e8c0c7a130be7d",
+          "record_id": "npi-title-199f88e7c29532dc",
+          "year": 1934,
+          "decade": 1930,
+          "title": "大德不官大道不器論：易曰地勢坤君子以厚德載物……",
+          "authors": [
+            "葉書麟"
+          ],
+          "magazine": "大成会丛录",
+          "volume": "",
+          "issue": "48",
+          "page": "47-49页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-5c9c8fbbde9ec9048286",
+          "record_id": "npi-title-87877a4864de642f",
+          "year": 1948,
+          "decade": 1940,
+          "title": "厚德載物：[題詞]",
+          "authors": [
+            "吳國楨"
+          ],
+          "magazine": "上海清华同学会会刊",
+          "volume": "",
+          "issue": "11-12",
+          "page": "3页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    },
+    {
+      "slug": "tianxiaweigong",
+      "query_phrase": "天下为公",
+      "source_work": "礼记",
+      "source_section": "礼运",
+      "source_context": "大道之行也，天下为公",
+      "source_context_original": "大道之行也，天下為公。",
+      "relation_to_source": "verbatim_substring_after_script_normalization",
+      "accepted_variants": [
+        "天下為公"
+      ],
+      "is_verbatim_after_script_normalization": true,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2626644",
+        "revision_id": 2626644,
+        "locator": "开篇“大同”段",
+        "quote_original": "大道之行也，天下為公。",
+        "quote_sha256": "b955fb2ba65d28bb271fe8daab6ce172524fb87099b94193b625abfdae5b664c"
+      },
+      "cautions": [
+        "维基文库该页自身标注文本完成度25%；永久修订可复核句子，但正式论文仍宜补版本页影像。"
+      ],
+      "counts": {
+        "strong_edges": 8,
+        "normalized_substring": 3,
+        "accepted_historical_variant": 5,
+        "decades": {
+          "1910": 1,
+          "1920": 2,
+          "1930": 3,
+          "1940": 2
+        },
+        "research_strong_edges": 101
+      },
+      "records": [
+        {
+          "edge_id": "edge-b034b027fdbc4b4c041f",
+          "record_id": "npi-title-2b9011cceaa02695",
+          "year": 1914,
+          "decade": 1910,
+          "title": "文藝志：天下為公說",
+          "authors": [
+            "劉籀爻"
+          ],
+          "magazine": "繁华杂志",
+          "volume": "",
+          "issue": "4",
+          "page": "27-28页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-4c3bf16f964c98af8e37",
+          "record_id": "npi-title-af68a0004b4e081c",
+          "year": 1928,
+          "decade": 1920,
+          "title": "天下為公",
+          "authors": [
+            "文壽"
+          ],
+          "magazine": "北平特别市公安局政治训练部旬刊",
+          "volume": "",
+          "issue": "7",
+          "page": "54-55页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-328dc6b8af639cff9b3b",
+          "record_id": "npi-title-162aa0aafe208d91",
+          "year": 1929,
+          "decade": 1920,
+          "title": "总理遗墨(一):天下为公:[题词]",
+          "authors": [],
+          "magazine": "河北周刊(北平1929)",
+          "volume": "",
+          "issue": "8/9",
+          "page": "1页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-ed4fbe6787b5dba07ced",
+          "record_id": "npi-title-08a0ca8163307b91",
+          "year": 1931,
+          "decade": 1930,
+          "title": "大道之行，天下為公：[題詞]",
+          "authors": [
+            "孫文"
+          ],
+          "magazine": "中央周报",
+          "volume": "",
+          "issue": "新年增刊",
+          "page": "7页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-f3db0f7032e2b63129cf",
+          "record_id": "npi-title-b75a83a2dc1d39d2",
+          "year": 1934,
+          "decade": 1930,
+          "title": "教材介绍:孔子纪念歌(即“天下为公”)[歌曲]",
+          "authors": [],
+          "magazine": "江苏省小学教师半月刊",
+          "volume": "2",
+          "issue": "4",
+          "page": "178页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-935181979134bd9e0a2a",
+          "record_id": "npi-title-89b1458b0156b30e",
+          "year": 1936,
+          "decade": 1930,
+          "title": "林主席讲天下为公:于四月六日国府纪念周",
+          "authors": [],
+          "magazine": "陆大月刊",
+          "volume": "2",
+          "issue": "5",
+          "page": "1-4页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-e35eed6ec53dec768228",
+          "record_id": "npi-title-8c4887eed9c7a3de",
+          "year": 1946,
+          "decade": 1940,
+          "title": "首都風光：陵墓內門門額上刻有“天下為公”四字：[照片]",
+          "authors": [],
+          "magazine": "士兵周刊",
+          "volume": "",
+          "issue": "2",
+          "page": "14页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-6b69d1a71310e2a9a79a",
+          "record_id": "npi-title-970a2db0020941dd",
+          "year": 1949,
+          "decade": 1940,
+          "title": "孔子降生紀念：“大道之行也天下為公”孔子降生二千五百年（附照片）",
+          "authors": [
+            "阿木"
+          ],
+          "magazine": "东风画报",
+          "volume": "",
+          "issue": "94",
+          "page": "5-6页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    },
+    {
+      "slug": "shishiqiushi",
+      "query_phrase": "实事求是",
+      "source_work": "汉书",
+      "source_section": "卷五十三·景十三王传·河间献王德",
+      "source_context": "修学好古，实事求是",
+      "source_context_original": "河間獻王德以孝景前二年立，修學好古，實事求是。",
+      "relation_to_source": "verbatim_substring_after_script_normalization",
+      "accepted_variants": [
+        "實事求是"
+      ],
+      "is_verbatim_after_script_normalization": true,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/1458329",
+        "revision_id": 1458329,
+        "locator": "河间献王德",
+        "quote_original": "河間獻王德以孝景前二年立，修學好古，實事求是。",
+        "quote_sha256": "5d6c5ab42c6a5f317bbeabae0fccca99e485377e553fb5930b745edaeea9bd9d"
+      },
+      "cautions": [
+        "查询短语与原文关系只是简繁差异，不应把“实事求是”的现代政治语义反投射为《汉书》中的原义。"
+      ],
+      "counts": {
+        "strong_edges": 8,
+        "normalized_substring": 3,
+        "accepted_historical_variant": 5,
+        "decades": {
+          "1880": 1,
+          "1910": 1,
+          "1920": 1,
+          "1930": 2,
+          "1940": 3
+        },
+        "research_strong_edges": 142
+      },
+      "records": [
+        {
+          "edge_id": "edge-56784281180cb01c6a4b",
+          "record_id": "npi-title-0e347856ac36aab4",
+          "year": 1880,
+          "decade": 1880,
+          "title": "各國近事：大英國：實事求是",
+          "authors": [],
+          "magazine": "万国公报",
+          "volume": "",
+          "issue": "583",
+          "page": "12-13页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-75de9a0fbef08727dd6e",
+          "record_id": "npi-title-470b8e39a4416641",
+          "year": 1917,
+          "decade": 1910,
+          "title": "近闻:此门合中外各界有关妇女之新闻或由访得或录他报实事求是足供检查:女界杂志",
+          "authors": [
+            "仰"
+          ],
+          "magazine": "女铎",
+          "volume": "6",
+          "issue": "2",
+          "page": "56页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-4d92572faea85e18364c",
+          "record_id": "npi-title-d522ff6786425512",
+          "year": 1925,
+          "decade": 1920,
+          "title": "實事求是的精神與現代中國",
+          "authors": [
+            "磊"
+          ],
+          "magazine": "普益(上海)",
+          "volume": "",
+          "issue": "210",
+          "page": "0页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-d19a57036135fcac143e",
+          "record_id": "npi-title-91cc894008e03717",
+          "year": 1931,
+          "decade": 1930,
+          "title": "實事求是之中國工業人材老焱若君及其成績之一班：改良線包之電風扇，能開用一日無燃燒之虞：[照片]",
+          "authors": [],
+          "magazine": "良友",
+          "volume": "",
+          "issue": "62",
+          "page": "30页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": {
+            "provider": "Internet Archive",
+            "source_id": "ia-liangyou-1931-issue-62",
+            "item_identifier": "liangyou-1931.10",
+            "item_uri": "https://archive.org/details/liangyou-1931.10",
+            "metadata_uri": "https://archive.org/metadata/liangyou-1931.10",
+            "external_container": "良友",
+            "external_year": 1931,
+            "external_issue": 62,
+            "issue_metadata_corroborated": true,
+            "page_content_assessment_status": null,
+            "page_uri": null,
+            "bibliographic_verified": false,
+            "page_verified": false,
+            "non_upgrade_note": "No strict upgrade: the external item record is issue-level, not an explicit article-title-and-page catalog record."
+          }
+        },
+        {
+          "edge_id": "edge-c1cdd175af2950424fb6",
+          "record_id": "npi-title-0c73434926a38691",
+          "year": 1935,
+          "decade": 1930,
+          "title": "講演：“實事求是”與“精益求精”：秦專員五月十三日在紀念週席上講詞",
+          "authors": [],
+          "magazine": "行政月刊",
+          "volume": "",
+          "issue": "2",
+          "page": "6-7页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-c85ef6ec27eadc752c2d",
+          "record_id": "npi-title-de3c427266e18503",
+          "year": 1940,
+          "decade": 1940,
+          "title": "实事求是的中国人(中英文对照)",
+          "authors": [],
+          "magazine": "英华文摘",
+          "volume": "1",
+          "issue": "5",
+          "page": "32页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-0acd9575efb101f162d7",
+          "record_id": "npi-title-a99e19f4b371c7a9",
+          "year": 1946,
+          "decade": 1940,
+          "title": "實事求是，奮鬥樂觀！（八月六日李主任對本班官生訓詞）（附照片）",
+          "authors": [],
+          "magazine": "建警",
+          "volume": "2",
+          "issue": "4",
+          "page": "1页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-9a302670f2a39363b13d",
+          "record_id": "npi-title-97c4a98aade795e0",
+          "year": 1949,
+          "decade": 1940,
+          "title": "英人民之生活:樸质·安定·实事求是:世界小知识",
+          "authors": [],
+          "magazine": "青年问题",
+          "volume": "6",
+          "issue": "2",
+          "page": "31-34页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    },
+    {
+      "slug": "minweibangben",
+      "query_phrase": "民为邦本",
+      "source_work": "尚书",
+      "source_section": "五子之歌·其一",
+      "source_context": "民惟邦本，本固邦宁",
+      "source_context_original": "民惟邦本，本固邦寧。",
+      "relation_to_source": "modernized_lexical_variant_after_script_normalization",
+      "accepted_variants": [
+        "民為邦本",
+        "民惟邦本"
+      ],
+      "is_verbatim_after_script_normalization": false,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2616187",
+        "revision_id": 2616187,
+        "locator": "其一",
+        "quote_original": "民惟邦本，本固邦寧。",
+        "quote_sha256": "6189b328bf475584a22490bf70dadd65b188dc9784cf0434ae36fb4c3f9b979a"
+      },
+      "cautions": [
+        "原文是“民惟邦本”，不是“民为邦本”；后者只能标作现代化换字变体。",
+        "该篇属于今传《古文尚书》传统；维基文库页面明确标注“（伪）”。本表只证明句子见于传世《五子之歌》，不把它直接断代为夏代原话。"
+      ],
+      "counts": {
+        "strong_edges": 8,
+        "normalized_substring": 6,
+        "accepted_historical_variant": 2,
+        "decades": {
+          "1910": 2,
+          "1920": 1,
+          "1930": 2,
+          "1940": 3
+        },
+        "research_strong_edges": 28
+      },
+      "records": [
+        {
+          "edge_id": "edge-a401583abb9b91b1efa6",
+          "record_id": "npi-title-1e456c11816fc1e8",
+          "year": 1914,
+          "decade": 1910,
+          "title": "中央命令:大总统训词:民为邦本本固邦宁固本之责惟在官吏而官吏之责任最重者尤莫如县知事……",
+          "authors": [],
+          "magazine": "浙江警察杂志",
+          "volume": "",
+          "issue": "10",
+          "page": "2-13页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-c626a8ad5c6d064a814c",
+          "record_id": "npi-title-a5e0efdc8f9a5c7f",
+          "year": 1916,
+          "decade": 1910,
+          "title": "民为邦本说",
+          "authors": [
+            "罗雪澄"
+          ],
+          "magazine": "中华妇女界",
+          "volume": "2",
+          "issue": "6",
+          "page": "2-3页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-7b0f545b9a2226bc4ee1",
+          "record_id": "npi-title-77540c1df9ef413a",
+          "year": 1929,
+          "decade": 1920,
+          "title": "总理遗训:“民为邦本,本固邦宁”……",
+          "authors": [],
+          "magazine": "浙江民政旬刊",
+          "volume": "",
+          "issue": "1",
+          "page": "36页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-62c2db0502f3b173fc41",
+          "record_id": "npi-title-a140f21fe0abae52",
+          "year": 1935,
+          "decade": 1930,
+          "title": "问题讨论:马相伯先生等发起之普及教育助成会,制有普及教育车,开办流动教学民众识字班·其计划是否完善?能否通行全国?试详加讨论;并按照地方情形拟具本省教育实施方案:民为邦本,本固邦宁……",
+          "authors": [
+            "曾操巩"
+          ],
+          "magazine": "湖北地方政务研究半月刊",
+          "volume": "",
+          "issue": "18",
+          "page": "27-28页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-09bb40c3a30d63566ee0",
+          "record_id": "npi-title-0b24ddf102043c8b",
+          "year": 1937,
+          "decade": 1930,
+          "title": "靜安小學十週年紀念頌詞：民為邦本，建國莫先於化民，敎學為先……",
+          "authors": [
+            "黄維藩"
+          ],
+          "magazine": "静安",
+          "volume": "",
+          "issue": "3",
+          "page": "15页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-b09ec45bd0d9966d25fd",
+          "record_id": "npi-title-26c6cfcc0f290602",
+          "year": 1943,
+          "decade": 1940,
+          "title": "民为邦本食为民三周官九职农刊其先伟业宏启于今十年大计:[书法]",
+          "authors": [
+            "孔祥熙"
+          ],
+          "magazine": "本行通讯",
+          "volume": "",
+          "issue": "53/54",
+          "page": "1页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-257063ba322635cd3685",
+          "record_id": "npi-title-eb39907b5b0e27c6",
+          "year": 1946,
+          "decade": 1940,
+          "title": "发刊词:“民为邦本,本固邦甯”……",
+          "authors": [],
+          "magazine": "河南社政月刊",
+          "volume": "",
+          "issue": "1",
+          "page": "2页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-faea80de6cde538f2e1d",
+          "record_id": "npi-title-98cdb1c6fecc259b",
+          "year": 1948,
+          "decade": 1940,
+          "title": "如何爭取民衆完成戰亂建國：浙省中等學校學生戡亂建國論文選輯之二：（第三篇）民為邦本，本固邦甯",
+          "authors": [
+            "王恆訓"
+          ],
+          "magazine": "廓清",
+          "volume": "1",
+          "issue": "8",
+          "page": "12-13页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    },
+    {
+      "slug": "renzhongdaoyuan",
+      "query_phrase": "任重道远",
+      "source_work": "论语",
+      "source_section": "泰伯第八·八之七",
+      "source_context": "士不可以不弘毅，任重而道远",
+      "source_context_original": "曾子曰：「士不可以不弘毅，任重而道遠。仁以爲己任，不亦重乎；死而後已，不亦遠乎。」",
+      "relation_to_source": "compressed_formulation_after_script_normalization",
+      "accepted_variants": [
+        "任重道遠",
+        "任重而道远",
+        "任重而道遠"
+      ],
+      "is_verbatim_after_script_normalization": false,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2120928",
+        "revision_id": 2120928,
+        "locator": "八之七",
+        "quote_original": "曾子曰：「士不可以不弘毅，任重而道遠。仁以爲己任，不亦重乎；死而後已，不亦遠乎。」",
+        "quote_sha256": "c9d57e2eee2c847959c53975740bbb3ae9c2be3ae87588bb1d0f3dfe8452d983"
+      },
+      "cautions": [
+        "原文含“而”字；“任重道远”是删去“而”的四字压缩形式，不是《论语》逐字短语。"
+      ],
+      "counts": {
+        "strong_edges": 8,
+        "normalized_substring": 2,
+        "accepted_historical_variant": 6,
+        "decades": {
+          "1920": 1,
+          "1930": 4,
+          "1940": 3
+        },
+        "research_strong_edges": 17
+      },
+      "records": [
+        {
+          "edge_id": "edge-bc47fcfd2dab89197d1a",
+          "record_id": "npi-title-74a286b2b0dbe1e5",
+          "year": 1925,
+          "decade": 1920,
+          "title": "任重道遠：[題詞]",
+          "authors": [
+            "黎元__"
+          ],
+          "magazine": "寰球中国学生会……周年纪念册",
+          "volume": "",
+          "issue": "二十周年纪念册",
+          "page": "22页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-f225e380e6d10efc62b9",
+          "record_id": "npi-title-21287718fe09038d",
+          "year": 1932,
+          "decade": 1930,
+          "title": "任重道遠：[漫畫]",
+          "authors": [],
+          "magazine": "论语",
+          "volume": "",
+          "issue": "4",
+          "page": "12页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-6ddf74c1456337f4ae87",
+          "record_id": "npi-title-a7be5ccd39460a86",
+          "year": 1933,
+          "decade": 1930,
+          "title": "任重道遠：[照片]",
+          "authors": [
+            "澄之"
+          ],
+          "magazine": "艺风",
+          "volume": "1",
+          "issue": "6",
+          "page": "111页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-613fdd33608d9de80a53",
+          "record_id": "npi-title-3806bd557d179d23",
+          "year": 1934,
+          "decade": 1930,
+          "title": "任重道遠：[題詞]",
+          "authors": [
+            "郝更生"
+          ],
+          "magazine": "勤奋体育月报",
+          "volume": "2",
+          "issue": "1",
+          "page": "41页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-335888d15fdb6f89f10e",
+          "record_id": "npi-title-ba9395bb5429caa7",
+          "year": 1938,
+          "decade": 1930,
+          "title": "任重道远:[画图]",
+          "authors": [
+            "丰子愷"
+          ],
+          "magazine": "文丛",
+          "volume": "2",
+          "issue": "1",
+          "page": "1页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-2280a014effd9105e707",
+          "record_id": "npi-title-a8e5a84ecd6f628c",
+          "year": 1941,
+          "decade": 1940,
+          "title": "任重道遠……：[題詞]",
+          "authors": [
+            "塵空"
+          ],
+          "magazine": "中国佛教会安徽省分会会务人员训练班纪念刊",
+          "volume": "",
+          "issue": "5月",
+          "page": "22页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-e8c7954679be7d88546e",
+          "record_id": "npi-title-99c3bff623db6e84",
+          "year": 1947,
+          "decade": 1940,
+          "title": "任重道远:[漫画]",
+          "authors": [],
+          "magazine": "国民教育辅导月刊(上海)",
+          "volume": "",
+          "issue": "3",
+          "page": "13页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-ea3cad76d4025e309d42",
+          "record_id": "npi-title-a2e3ab0846cd7b63",
+          "year": 1949,
+          "decade": 1940,
+          "title": "任重道遠：[題詞]",
+          "authors": [
+            "陈育顏"
+          ],
+          "magazine": "曙光级刊",
+          "volume": "",
+          "issue": "创刊号",
+          "page": "10页",
+          "match_type": "accepted_historical_variant",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    },
+    {
+      "slug": "gewuzhizhi",
+      "query_phrase": "格物致知",
+      "source_work": "礼记",
+      "source_section": "大学",
+      "source_context": "致知在格物。物格而后知至",
+      "source_context_original": "欲誠其意者，先致其知，致知在格物。物格而後知至，知至而後意誠，",
+      "relation_to_source": "later_reordered_compound_not_verbatim",
+      "accepted_variants": [],
+      "is_verbatim_after_script_normalization": false,
+      "source_evidence": {
+        "provider": "维基文库",
+        "permanent_url": "https://zh.wikisource.org/wiki/Special:PermanentLink/2644779",
+        "revision_id": 2644779,
+        "locator": "首章八条目",
+        "quote_original": "欲誠其意者，先致其知，致知在格物。物格而後知至，知至而後意誠，",
+        "quote_sha256": "905fb7b6470425ba8498ceb57ea79c68767ef95ab36d55697e71b4a171e565ca"
+      },
+      "cautions": [
+        "《大学》原文没有连续的“格物致知”四字；原文是“致知在格物”，并在下文说“物格而後知至”。查询短语是后世把两个条目配对、倒序并合的固定说法。",
+        "正式论文不可把“格物致知”放进引号后直接署作《礼记》逐字原句。"
+      ],
+      "counts": {
+        "strong_edges": 8,
+        "normalized_substring": 8,
+        "accepted_historical_variant": 0,
+        "decades": {
+          "1870": 1,
+          "1910": 1,
+          "1920": 1,
+          "1930": 2,
+          "1940": 3
+        },
+        "research_strong_edges": 36
+      },
+      "records": [
+        {
+          "edge_id": "edge-3970c9a29512b797dcc5",
+          "record_id": "npi-title-d4861119baf8f276",
+          "year": 1878,
+          "decade": 1870,
+          "title": "教事：儒教辨謬論格物致知",
+          "authors": [
+            "知非子"
+          ],
+          "magazine": "万国公报",
+          "volume": "",
+          "issue": "502",
+          "page": "7-8页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-055fbcdf396cec02e23b",
+          "record_id": "npi-title-3e3832036af105c1",
+          "year": 1910,
+          "decade": 1910,
+          "title": "國文課選：國文大攷課卷：大學以格物致知爲先論：古今宇宙之間，有龐然而無匹……",
+          "authors": [
+            "施賡"
+          ],
+          "magazine": "震旦学院",
+          "volume": "2",
+          "issue": "1",
+          "page": "51-52页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-4ebd8c4ce43e621583c5",
+          "record_id": "npi-title-15e16139d0b7a2d3",
+          "year": 1928,
+          "decade": 1920,
+          "title": "校訓：正心誠意，格物致知",
+          "authors": [],
+          "magazine": "广东省立第一女子中学校校刊",
+          "volume": "",
+          "issue": "[创刊号]",
+          "page": "6页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-1a85375512021949c0a3",
+          "record_id": "npi-title-203547ae4fa7bfaa",
+          "year": 1934,
+          "decade": 1930,
+          "title": "治平基礎格物致知……：[題詞]",
+          "authors": [
+            "楊鏸業"
+          ],
+          "magazine": "安中校职业班校刊",
+          "volume": "",
+          "issue": "[创刊号]",
+          "page": "7页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-4ccb05708ddb51be236b",
+          "record_id": "npi-title-ea0be04f6ceed5f3",
+          "year": 1936,
+          "decade": 1930,
+          "title": "格物致知……：[題詞二首]",
+          "authors": [
+            "吳世昌",
+            "劉厚滋"
+          ],
+          "magazine": "小科学",
+          "volume": "1",
+          "issue": "1",
+          "page": "3页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-ce36173c533393f22249",
+          "record_id": "npi-title-d9317798314cb230",
+          "year": 1941,
+          "decade": 1940,
+          "title": "大学“格物致知”三种解释:读“大学之道”后",
+          "authors": [
+            "刘承汉"
+          ],
+          "magazine": "中央训练团团刊",
+          "volume": "",
+          "issue": "98",
+          "page": "780-782页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-a17ed17ea7f91b8af8e0",
+          "record_id": "npi-title-047145dfb33a854a",
+          "year": 1942,
+          "decade": 1940,
+          "title": "今日的輔仁：格物致知致知格物：數理系與液體空氣",
+          "authors": [],
+          "magazine": "辅仁生活",
+          "volume": "4",
+          "issue": "5",
+          "page": "9页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        },
+        {
+          "edge_id": "edge-d643e2c1ae58c29eda80",
+          "record_id": "npi-title-0be714517bad6dae",
+          "year": 1948,
+          "decade": 1940,
+          "title": "唯睡覺可以格物致知修身齊家治國平天下論",
+          "authors": [
+            "楊梅"
+          ],
+          "magazine": "论语",
+          "volume": "",
+          "issue": "155",
+          "page": "46-51页",
+          "match_type": "normalized_substring",
+          "evidence_scope": "article_title_and_index_metadata",
+          "verification_status": "candidate_not_original_page_verified",
+          "independent_evidence": null
+        }
+      ]
+    }
+  ]
+}

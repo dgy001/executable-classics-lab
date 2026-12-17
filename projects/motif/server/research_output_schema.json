@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "thesis", "lockedFacts", "inferences", "blanks", "conflicts", "outline"],
+  "properties": {
+    "title": { "type": "string" },
+    "thesis": { "type": "string" },
+    "lockedFacts": {
+      "type": "array",
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/researchItem" }
+    },
+    "inferences": {
+      "type": "array",
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/researchItem" }
+    },
+    "blanks": {
+      "type": "array",
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/researchItem" }
+    },
+    "conflicts": {
+      "type": "array",
+      "maxItems": 1,
+      "items": { "$ref": "#/$defs/researchItem" }
+    },
+    "outline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["workingTitle", "pointOfView", "hook", "beats", "ending"],
+      "properties": {
+        "workingTitle": { "type": "string" },
+        "pointOfView": { "type": "string" },
+        "hook": { "type": "string" },
+        "beats": { "type": "array", "maxItems": 8, "items": { "type": "string" } },
+        "ending": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "researchItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim",
+        "question",
+        "people",
+        "whyLocked",
+        "reasoning",
+        "knownBoundary",
+        "mustNotContradict",
+        "fictionOpening",
+        "dramaticUse",
+        "evidenceIds"
+      ],
+      "properties": {
+        "claim": { "type": "string" },
+        "question": { "type": "string" },
+        "people": { "type": "array", "items": { "type": "string" } },
+        "whyLocked": { "type": "string" },
+        "reasoning": { "type": "string" },
+        "knownBoundary": { "type": "string" },
+        "mustNotContradict": { "type": "string" },
+        "fictionOpening": { "type": "string" },
+        "dramaticUse": { "type": "string" },
+        "evidenceIds": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

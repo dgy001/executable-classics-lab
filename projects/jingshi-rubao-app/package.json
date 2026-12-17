@@ -1,0 +1,28 @@
+{
+  "name": "jingshi-rubao-app",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "npm@11.12.1",
+  "engines": {
+    "node": ">=22.12.0 <26",
+    "npm": ">=10 <12"
+  },
+  "type": "module",
+  "scripts": {
+    "data": "npm run data:public",
+    "data:public": "python3 scripts/build_exhibit.py && WORKBENCH_RELEASE_MODE=public python3 scripts/build_workbench.py && python3 scripts/validate_release.py --mode public",
+    "data:competition": "python3 scripts/build_exhibit.py && WORKBENCH_RELEASE_MODE=competition python3 scripts/build_workbench.py && python3 scripts/validate_release.py --mode competition",
+    "dev": "npm run data:public && vite --host 127.0.0.1",
+    "dev:competition": "npm run data:competition && vite --host 127.0.0.1",
+    "build": "npm run build:public",
+    "build:public": "npm run data:public && tsc && vite build && python3 scripts/validate_release.py --mode public --dist dist",
+    "build:frozen": "tsc && vite build && python3 scripts/validate_release.py --mode public --dist dist",
+    "build:competition": "npm run data:competition && tsc && vite build && python3 scripts/validate_release.py --mode competition --dist dist",
+    "test": "python3 -m unittest discover -s tests -p 'test_*.py'",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.1.0",
+  "snapshot_date": "2026-07-30",
+  "public_exhibit": "一句话的铅字旅行",
+  "selected_record_count": 8,
+  "credential_persisted": false,
+  "browser_api_requests": false,
+  "claim_scope": {
+    "classical_source": "immutable_public_text_revision",
+    "work_identity": "shanghai_library_work_catalog",
+    "newspaper_records": "title_and_index_metadata_only",
+    "original_pages": "not_yet_verified"
+  },
+  "inputs": [
+    {
+      "role": "derived_newspaper_title_corpus",
+      "path": "research/jingshi_rubao/data/derived/preferred/title_reuse_preferred_corpus.json",
+      "sha256": "88ea1ed940027b039bb6633f4bc083de3920882eaadd7daff93f12b8c471e4d8"
+    },
+    {
+      "role": "verified_classical_phrase_registry",
+      "path": "research/jingshi_rubao/config/phrase_registry.verified.json",
+      "sha256": "5eb33a85d133e571d372ec25cf7c412b8e8d6cb3d201d0b0d941d067e1d0be15"
+    },
+    {
+      "role": "raw_snapshot_index",
+      "path": "research/jingshi_rubao/data/snapshot_index_2026-07-30.json",
+      "sha256": "234f34b7cb10ad41e48a9fcb8d728327455391d2b4e58f67e9477f848a90d8a1"
+    }
+  ],
+  "release": {
+    "mode": "public",
+    "is_curated_public_sample": true,
+    "dataset_label": "公开精选样本 · 每句最多 8 条",
+    "description": "公开版按每句的时间序列确定性等距抽取，最多八条；它不是完整研究语料，也不是全国总体样本。",
+    "download_path": "/curated-research-sample.json",
+    "download_label": "公开精选样本 JSON",
+    "selection": {
+      "method": "chronological_evenly_spaced_endpoints_included",
+      "per_phrase_limit": 8,
+      "total_edge_limit": 56,
+      "deterministic": true
+    },
+    "deployment_policy": "public_deployable_curated_sample",
+    "source_bundle_contains_same_payload": true,
+    "full_research_corpus_emitted": false
+  },
+  "research_universe_counts": {
+    "strong_relation_edges": 572,
+    "strong_unique_records": 569
+  },
+  "public_outputs": [
+    {
+      "role": "seven_phrase_curated_public_sample",
+      "path": "curated-research-sample.json",
+      "sha256": "125d35dda80e680c2341627a0f230f0175ad7c1534c496d7ea64a2e67b225b39",
+      "release_mode": "public",
+      "relation_edges": 53,
+      "unique_records": 53,
+      "full_research_corpus": false
+    }
+  ],
+  "competition_outputs": [],
+  "withheld_outputs": [
+    {
+      "role": "seven_phrase_full_competition_corpus",
+      "path": "research-corpus.json",
+      "emitted": false,
+      "reason": "Public mode exposes only a deterministic curated sample; the complete competition corpus is not a public artifact.",
+      "strong_relation_edges": 572,
+      "strong_unique_records": 569
+    }
+  ],
+  "research_outputs": [
+    {
+      "role": "frozen_descriptive_analysis",
+      "path": "research/jingshi_rubao/data/analysis/descriptive_analysis.json",
+      "sha256": "d17dac92be5ae52c55a013848dfc2dbb3cc53fea671cf989cf91bf80da599fdb",
+      "publicly_emitted": false
+    },
+    {
+      "role": "independent_bibliographic_verification",
+      "path": "research/jingshi_rubao/data/verification/independent_bibliography_results.json",
+      "sha256": "c1b03f0fb38527cdda0fc0d77612b6572ea1112b379e0ae4b41c070282076c0a",
+      "publicly_emitted": false,
+      "strict_bibliographic_verified": 0,
+      "strict_page_verified": 0
+    }
+  ],
+  "auxiliary_sources": [
+    {
+      "provider": "Internet Archive",
+      "role": "independent_issue_level_corroboration",
+      "collection_url": "https://archive.org/details/liangyou_magazine",
+      "external_issue_count": 3,
+      "mapped_candidate_record_count": 9,
+      "issue_metadata_corroborated_count": 9,
+      "page_content_pending_human_transcription_count": 1,
+      "page_field_conflict_or_ambiguity_count": 1,
+      "bibliographic_verified_count": 0,
+      "page_verified_count": 0,
+      "public_asset_policy": "link_only_no_scan_rehosting"
+    }
+  ]
+}

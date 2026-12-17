@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "protagonist",
+    "pointOfView",
+    "historicalCore",
+    "coreEvidenceIds",
+    "documentedOutcome",
+    "fictionPremise",
+    "dramaticPromise",
+    "relationshipCore",
+    "emotionalDebt",
+    "relationshipTurn",
+    "castFunctions",
+    "relationshipThreads",
+    "readerPromise",
+    "openingHook",
+    "informationGap",
+    "revealLadder",
+    "payoff",
+    "humanCounterforce",
+    "ordinaryLifeHook",
+    "openingCollision",
+    "midpointCost",
+    "irreversibleChoice",
+    "emotionalAftertaste",
+    "oneSentenceStory",
+    "desire",
+    "obstacle",
+    "centralQuestion",
+    "anchorObject",
+    "recurringImage",
+    "historicalPressure",
+    "turn",
+    "endingImage",
+    "scenes",
+    "forbiddenClaims"
+  ],
+  "properties": {
+    "title": { "type": "string" },
+    "protagonist": { "type": "string" },
+    "pointOfView": { "type": "string" },
+    "historicalCore": { "type": "string" },
+    "coreEvidenceIds": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "items": { "type": "string" }
+    },
+    "documentedOutcome": { "type": "string" },
+    "fictionPremise": { "type": "string" },
+    "dramaticPromise": { "type": "string" },
+    "relationshipCore": { "type": "string" },
+    "emotionalDebt": { "type": "string" },
+    "relationshipTurn": { "type": "string" },
+    "castFunctions": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["person", "wantsFromOthers", "activeChoice", "relationshipCost"],
+        "properties": {
+          "person": { "type": "string" },
+          "wantsFromOthers": { "type": "string" },
+          "activeChoice": { "type": "string" },
+          "relationshipCost": { "type": "string" }
+        }
+      }
+    },
+    "relationshipThreads": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["fromPerson", "toPerson", "factualRelation", "emotionalTension", "storyEffect"],
+        "properties": {
+          "fromPerson": { "type": "string" },
+          "toPerson": { "type": "string" },
+          "factualRelation": { "type": "string" },
+          "emotionalTension": { "type": "string" },
+          "storyEffect": { "type": "string" }
+        }
+      }
+    },
+    "readerPromise": { "type": "string" },
+    "openingHook": { "type": "string" },
+    "informationGap": { "type": "string" },
+    "revealLadder": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["reveal", "previousBelief", "newUnderstanding", "relationshipChange"],
+        "properties": {
+          "reveal": { "type": "string" },
+          "previousBelief": { "type": "string" },
+          "newUnderstanding": { "type": "string" },
+          "relationshipChange": { "type": "string" }
+        }
+      }
+    },
+    "payoff": { "type": "string" },
+    "humanCounterforce": { "type": "string" },
+    "ordinaryLifeHook": { "type": "string" },
+    "openingCollision": { "type": "string" },
+    "midpointCost": { "type": "string" },
+    "irreversibleChoice": { "type": "string" },
+    "emotionalAftertaste": { "type": "string" },
+    "oneSentenceStory": { "type": "string" },
+    "desire": { "type": "string" },
+    "obstacle": { "type": "string" },
+    "centralQuestion": { "type": "string" },
+    "anchorObject": { "type": "string" },
+    "recurringImage": { "type": "string" },
+    "historicalPressure": { "type": "string" },
+    "turn": { "type": "string" },
+    "endingImage": { "type": "string" },
+    "scenes": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["number", "timeAndPlace", "visibleAction", "innerChange", "evidenceIds", "fictionSpace"],
+        "properties": {
+          "number": { "type": "integer" },
+          "timeAndPlace": { "type": "string" },
+          "visibleAction": { "type": "string" },
+          "innerChange": { "type": "string" },
+          "evidenceIds": { "type": "array", "items": { "type": "string" } },
+          "fictionSpace": { "type": "string" }
+        }
+      }
+    },
+    "forbiddenClaims": {
+      "type": "array",
+      "maxItems": 10,
+      "items": { "type": "string" }
+    }
+  }
+}

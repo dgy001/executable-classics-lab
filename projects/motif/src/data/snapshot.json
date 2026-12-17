@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "product": "关系反搜",
+    "snapshot": "cbdb_20260822.sqlite3",
+    "snapshotDate": "2026-08-22",
+    "snapshotSha256": "25861a3506ace7163348557f1ba0f59ef24cbe49f408f8cdde3041bd0083dffb",
+    "citation": "中国历代人物传记资料库，本地固定快照，二〇二六年八月二十二日。",
+    "license": "资料用于赛事与非商业研究；商业使用须遵守原资料库许可。",
+    "officialCompetitionScope": 649533
+  },
+  "database": {
+    "people": 660835,
+    "songPeople": 83373,
+    "associations": 189916,
+    "kinships": 560957
+  }
+}

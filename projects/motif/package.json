@@ -1,0 +1,22 @@
+{
+  "name": "motif-relation-reverse-search",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "api": "python3 server/app.py --port 4194 --api-only",
+    "app": "npm run build && python3 server/app.py --port 4193",
+    "service:start": "python3 scripts/service.py start",
+    "service:status": "python3 scripts/service.py status",
+    "service:stop": "python3 scripts/service.py stop",
+    "test:runtime": "python3 scripts/verify_runtime_search.py",
+    "build": "tsc --noEmit && vite build",
+    "check": "npm run test:runtime && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  }
+}
