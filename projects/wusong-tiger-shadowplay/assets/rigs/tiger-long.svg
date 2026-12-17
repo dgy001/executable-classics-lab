@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <rect width="1536" height="1024" fill="#f3ead5"/>
+  <g fill="#d8a53a" stroke="#24170f" stroke-width="12" stroke-linejoin="round">
+    <path d="M390 335C470 247 648 217 850 232 1076 248 1234 355 1238 510 1243 675 1078 747 842 715L548 664C430 642 353 571 340 470Z"/>
+    <path d="M198 345C258 290 354 288 422 344 490 402 489 508 417 568 345 627 239 606 189 531 149 470 151 387 198 345Z"/>
+    <path d="M217 346 235 226 320 312 365 219 400 350"/>
+    <path d="M1209 346C1342 230 1453 270 1420 360 1392 435 1288 424 1230 483" fill="none" stroke-linecap="round"/>
+  </g>
+  <g fill="#4a90e2" stroke="#24170f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 552 641 554 606 806 483 806Z"/><path d="M479 782 610 782 670 871 445 876Z"/>
+  </g>
+  <g fill="#4fa36c" stroke="#24170f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1002 559 1150 542 1112 806 970 806Z"/><path d="M966 782 1118 782 1215 867 940 876Z"/>
+  </g>
+  <g fill="#fff4c9" stroke="#24170f" stroke-width="10">
+    <circle cx="574" cy="572" r="49"/><circle cx="548" cy="790" r="45"/>
+    <circle cx="1072" cy="572" r="53"/><circle cx="1042" cy="790" r="47"/>
+  </g>
+  <g fill="#a76720" stroke="#24170f" stroke-width="6">
+    <circle cx="574" cy="572" r="18"/><circle cx="548" cy="790" r="17"/>
+    <circle cx="1072" cy="572" r="19"/><circle cx="1042" cy="790" r="18"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#4f3b25">
+    <text x="48" y="62">LONG TIGER SHADOW-PUPPET RIG · LEFT-FACING</text>
+    <text x="48" y="974">KEEP THE TIGER WHOLE · FIX SHOULDER, HIP AND PAW AXES</text>
+  </g>
+</svg>

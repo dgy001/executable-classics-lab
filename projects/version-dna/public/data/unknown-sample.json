@@ -1,0 +1,27 @@
+{
+  "id": "unknown-yuan",
+  "siglum": "U",
+  "title": "周易九卷略例一卷",
+  "label": "待定元刻本",
+  "date": { "label": "元", "start": 1271, "end": 1368, "precision": "dynasty" },
+  "sourceName": "未知版本导入样例",
+  "readings": {
+    "bi-6-ta": { "text": "它" },
+    "dayou-bianxi": { "text": "辩晢" },
+    "kan-qi": { "text": "祇" },
+    "kun-jili": { "text": "蒺藜" },
+    "xici-sancai": { "text": "材" },
+    "xugua-fanyu": { "text": "反於家" },
+    "xugua-youyu": { "text": "决必有遇" },
+    "xugua-dongzhi": { "text": "物不可以终动，动必止之" },
+    "qian-yan": { "text": "可与几也" },
+    "fu-qi": { "text": "无祗悔" },
+    "zhongfu-mi": { "text": "靡" },
+    "xici-lishao": { "text": "力小" },
+    "zagua-shi": { "text": "饬" },
+    "zagua-gou": { "text": "姤遇" }
+  },
+  "layout": {
+    "division": "经九卷、略例一卷；序卦与杂卦分子卷"
+  }
+}

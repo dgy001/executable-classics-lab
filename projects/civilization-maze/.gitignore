@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+.cache/
+dist/
+output/playwright/*.png
+output/playwright/*.webp
+__pycache__/
+app/__pycache__/

@@ -1,0 +1,6 @@
+.env
+.env.local
+.cache/
+output/
+public/generated/*
+!public/generated/.gitkeep

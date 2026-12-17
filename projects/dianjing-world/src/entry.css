@@ -1,0 +1,44 @@
+/* Preserve the book-and-scroll homepage; keep its actions readable. */
+.entry-screen .story-form label {
+  color: rgba(232, 215, 184, .68);
+  font-size: 11px;
+}
+.entry-screen .input-line button {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 128px;
+  color: #ead8b7;
+}
+.entry-screen .input-line button span {
+  display: inline;
+  font-size: 13px;
+  letter-spacing: .12em;
+}
+.entry-screen .input-line input::placeholder {
+  color: rgba(226, 211, 183, .5);
+}
+.entry-screen .entry-example-link > span {
+  color: rgba(237, 218, 181, .66);
+  font-size: 11px;
+  letter-spacing: .08em;
+}
+.entry-screen .entry-example-link > b {
+  color: #d9c6a4;
+  font-size: 14px;
+}
+.entry-screen .entry-example-link:focus-visible,
+.entry-screen .recent-works button:focus-visible {
+  outline: 1px solid #cdb58d;
+  outline-offset: 4px;
+}
+@media (max-width: 480px) {
+  .entry-screen .input-line button {
+    min-width: 112px;
+    gap: 8px;
+    padding: 0 12px;
+  }
+  .entry-screen .input-line button span { font-size: 12px; }
+  .entry-screen .entry-example-link { gap: 8px; }
+  .entry-screen .entry-example-link > span { font-size: 10px; }
+  .entry-screen .entry-example-link > b { font-size: 12px; }
+}

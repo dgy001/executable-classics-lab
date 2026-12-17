@@ -1,0 +1,21 @@
+[Unit]
+Description=Dianjing Next cultural-scene service
+After=network.target
+
+[Service]
+Type=simple
+User=nginx
+Group=nginx
+WorkingDirectory=/opt/dianjing-next/current/apps/scene
+Environment=NODE_ENV=production
+Environment=PORT=8799
+Environment=DIANJING_PUBLIC_BASE_PATH=/dianjing-next/scene
+Environment=DIANJING_RETURN_URL=/dianjing-next/
+ExecStart=/usr/bin/node deploy/production-server.mjs
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

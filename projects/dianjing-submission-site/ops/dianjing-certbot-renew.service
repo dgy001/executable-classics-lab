@@ -1,0 +1,9 @@
+[Unit]
+Description=Renew the trusted HTTPS certificate for the Dianjing review site
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/certbot/bin/certbot renew --quiet
+ExecStartPost=/usr/sbin/nginx -t
+ExecStartPost=/bin/systemctl reload nginx

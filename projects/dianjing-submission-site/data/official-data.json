@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "source_provider": "上海图书馆",
+  "source_dataset": "上海图书馆古籍知识库",
+  "source_endpoint": "https://data1.library.sh.cn/gj/webapi/works",
+  "retrieved_at": "2026-07-30T14:03:18.504072+00:00",
+  "usage": "在统一评审入口中作为《史记》相关体验的官方书目数据锚点，展示作品题名和稳定作品 URI。",
+  "claim_boundary": "这些记录验证作品目录身份与上海图书馆知识库 URI，不验证《鸿门宴》原文全文、具体版本或引文校勘。",
+  "records": [
+    {
+      "title": "唐荆川先生批点史记",
+      "uri": "http://data.library.sh.cn/gj/resource/work/h34xp7fjqaxgy3ri"
+    },
+    {
+      "title": "唐荆川批选史记",
+      "uri": "http://data.library.sh.cn/gj/resource/work/zu5jdpokmq74r2ov"
+    },
+    {
+      "title": "史记榷参",
+      "uri": "http://data.library.sh.cn/gj/resource/work/gb12ev653tnz6qq5"
+    }
+  ],
+  "provenance": {
+    "local_snapshot": "research/jingshi_rubao/data/shl_classic_works/raw/work-003-844f1f33/query_01/page_001.json",
+    "api_document": "上海图书馆开放数据应用开发竞赛(2026）应用程序接口（API）说明书",
+    "credential_persisted": false
+  }
+}

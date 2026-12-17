@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f3ead5"/>
+  <path d="M80 430H1120M600 70V730" fill="none" stroke="#785e3c" stroke-width="2" stroke-dasharray="10 10" opacity=".35"/>
+  <g id="body" fill="#d8a53a" stroke="#24170f" stroke-width="9" stroke-linejoin="round">
+    <path d="M327 300C374 268 422 258 470 270 525 224 619 213 710 235 828 264 902 340 889 437 878 526 787 568 660 552L463 516C385 502 330 455 312 392Z"/>
+    <path d="M180 275C231 234 314 236 363 282 411 327 401 407 347 450 295 491 212 475 176 420 144 371 148 315 180 275Z"/>
+    <circle cx="895" cy="342" r="72" fill="#e3c36f"/>
+  </g>
+  <g id="ears" fill="#df5550" stroke="#24170f" stroke-width="9" stroke-linejoin="round">
+    <path d="M231 282C188 226 160 139 183 57 252 102 287 183 279 276Z"/>
+    <path d="M276 270C260 197 273 112 325 53 360 133 340 226 316 292Z"/>
+  </g>
+  <g id="front-legs" fill="#4a90e2" stroke="#24170f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M421 413C452 398 480 416 484 449L470 591C466 626 440 642 410 628 385 616 380 589 387 558Z"/>
+    <path d="M411 585C435 565 464 571 481 595L526 650C541 673 526 697 499 696L395 691C366 687 354 661 372 639Z"/>
+  </g>
+  <g id="rear-legs" fill="#4fa36c" stroke="#24170f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M733 423C771 389 825 400 845 445 863 486 843 531 799 555L690 606C654 620 621 599 623 563 625 536 648 516 676 492Z"/>
+    <path d="M704 573C748 545 796 560 812 599L840 646 936 665C971 674 973 705 940 717L780 720C746 717 729 700 721 678L676 621C662 602 676 584 704 573Z"/>
+  </g>
+  <g fill="#fff4c9" stroke="#24170f" stroke-width="8">
+    <circle cx="441" cy="432" r="38"/><circle cx="430" cy="595" r="34"/>
+    <circle cx="779" cy="440" r="42"/><circle cx="704" cy="594" r="38"/>
+  </g>
+  <g fill="#a76720" stroke="#24170f" stroke-width="5">
+    <circle cx="441" cy="432" r="14"/><circle cx="430" cy="595" r="13"/>
+    <circle cx="779" cy="440" r="15"/><circle cx="704" cy="594" r="14"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#4f3b25">
+    <text x="38" y="48">RABBIT RUNNER RIG · LEFT-FACING · 1200 × 800</text>
+    <text x="38" y="765">KEEP BODY, EARS AND FOUR LEG PIVOTS FIXED</text>
+  </g>
+</svg>

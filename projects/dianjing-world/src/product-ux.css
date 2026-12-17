@@ -1,0 +1,31 @@
+/* Keep the existing paper, ink and cinnabar palette; prioritise the next action. */
+.entry-screen:has(.recent-works) { height: 100vh; height: 100svh; overflow-y: auto; }
+.entry-screen:has(.recent-works) .entry-core { margin-top: 32px; }
+.recent-works { margin-top: 18px; width: min(610px, 100%); text-align: left; }
+.recent-works header { margin: 0 0 5px; }
+.recent-works h2 { margin: 0; font: inherit; font-size: 11px; line-height: 1.6; color: rgba(224,210,180,.48); }
+.recent-works header span, .recent-works button > span:first-child small, .recent-works i { display: none; }
+.recent-works small { font-size: 11px; line-height: 1.6; }
+.recent-works button { width: 100%; min-height: 30px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 5px 0; border: 0; background: transparent; color: rgba(224,210,180,.62); text-align: left; cursor: pointer; }
+.recent-works button > span { display: block; min-width: 0; }
+.recent-works button > span:first-child { flex: 1; }
+.recent-works button > span:last-child { text-align: right; flex-shrink: 0; white-space: nowrap; }
+.recent-works b { display: block; font-size: 12px; line-height: 1.6; font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.recent-works button:hover { color: #d9c6a4; }
+.recent-works summary { width: fit-content; cursor: pointer; padding: 7px 0; color: rgba(224,210,180,.48); font-size: 11px; line-height: 1.6; }
+.recent-works summary:hover { color: #d9c6a4; }
+.hub-actions, .work-actions { display: flex; align-items: center; gap: 14px; }
+.hub-actions .corner-action { position: static; }
+.work-actions button { padding: 9px 12px; border: 1px solid rgba(224,210,180,.28); background: rgba(7,6,5,.35); color: #eadcbe; font: inherit; font-size: 13px; cursor: pointer; }
+.source-text-citation { margin: 8px 0; color: rgba(224,210,180,.5); font-size: 11px; line-height: 1.7; overflow-wrap: anywhere; }
+.source-text-citation a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.source-text-citation a:hover { color: #d9c6a4; }
+@media (max-width: 700px) {
+  .recent-works { margin-top: 16px; }
+  .recent-works button { gap: 10px; }
+  .recent-works button > span:last-child { max-width: 120px; }
+  .realm-hub-header { align-items: flex-start; }
+  .hub-actions { align-items: flex-end; gap: 8px; flex-direction: column-reverse; }
+  .work-actions { gap: 7px; }
+  .work-actions button { font-size: 12px; padding: 8px; }
+}

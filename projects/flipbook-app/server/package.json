@@ -1,0 +1,25 @@
+{
+  "name": "@flipbook/server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --env-file-if-exists=../.env --watch src/index.js",
+    "start": "node --env-file-if-exists=../.env src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "msedge-tts": "^2.0.5",
+    "multer": "^2.1.1",
+    "nanoid": "^5.0.7",
+    "sequelize": "^6.37.8",
+    "sharp": "^0.34.5",
+    "sqlite3": "^6.0.1"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  }
+}

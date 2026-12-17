@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">1935·从银幕响起标志</title>
+  <rect width="160" height="160" rx="80" fill="#15100d"/>
+  <circle cx="80" cy="80" r="61" fill="none" stroke="#c64231" stroke-width="2"/>
+  <path d="M80 20 94 61l42-16-27 35 36 23-44-5-4 44-17-40-36 26 24-37-42-14 44-1z" fill="#d9b86c" opacity=".9"/>
+  <circle cx="80" cy="80" r="24" fill="#15100d" stroke="#efe3c6" stroke-width="2"/>
+  <text x="80" y="87" text-anchor="middle" fill="#efe3c6" font-size="18" font-family="Georgia,serif" letter-spacing="1">1935</text>
+</svg>

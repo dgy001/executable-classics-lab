@@ -1,0 +1,15 @@
+{
+  "dataset": "上海图书馆古籍知识库",
+  "sourceEndpoint": "https://data1.library.sh.cn/gj/webapi/works",
+  "retrievedAt": "2026-07-30T14:03:18.504072+00:00",
+  "provenance": "工作区既有上图 API 响应的最小可演示索引；实时接口优先",
+  "records": [
+    { "canonical": "史记", "dtitle": "史記天官書補目", "uri": "http://data.library.sh.cn/gj/resource/work/jrv5x3gf8mm5clse" },
+    { "canonical": "史记", "dtitle": "史記榷參", "uri": "http://data.library.sh.cn/gj/resource/work/gb12ev653tnz6qq5" },
+    { "canonical": "史记", "dtitle": "唐荊川先生批點史記", "uri": "http://data.library.sh.cn/gj/resource/work/h34xp7fjqaxgy3ri" },
+    { "canonical": "汉书", "dtitle": "後漢書", "uri": "http://data.library.sh.cn/gj/resource/work/kh3lw10f8bw4hxet" },
+    { "canonical": "周易", "dtitle": "周易", "uri": "http://data.library.sh.cn/gj/resource/work/uxl77dqet786a16v" },
+    { "canonical": "论语", "dtitle": "何晏注論語", "uri": "http://data.library.sh.cn/gj/resource/work/fqo2zck8chom4t2f" },
+    { "canonical": "论语", "dtitle": "古文論語", "uri": "http://data.library.sh.cn/gj/resource/work/5sqablafy76apx1z" }
+  ]
+}

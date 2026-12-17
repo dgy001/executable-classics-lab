@@ -1,0 +1,16 @@
+node_modules/
+server/data/
+web/dist/
+web/dist-export/
+docs-pages/
+.DS_Store
+*.log
+.env
+.env.local
+*.tsbuildinfo
+douyin-export/
+social-export/
+.codebuddy/worktrees/
+topics-history/
+/themes.json
+/themes-*.json

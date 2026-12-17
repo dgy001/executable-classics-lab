@@ -1,0 +1,18 @@
+[Unit]
+Description=寻根江南 Xungen Jiangnan
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/xungen
+Environment=APP_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=8787
+EnvironmentFile=-/opt/xungen/.env
+ExecStart=/opt/xungen/.venv/bin/uvicorn server:app --host 127.0.0.1 --port 8787 --workers 2
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

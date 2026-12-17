@@ -1,0 +1,53 @@
+{
+  "status": "verified-extract",
+  "generatedAtUtc": "2026-08-26T09:06:41.340983+00:00",
+  "input": {
+    "path": "/Users/yourname/Documents/上图/real-lives/data/raw/cbdb_20260822.sqlite3",
+    "sha256": "25861a3506ace7163348557f1ba0f59ef24cbe49f408f8cdde3041bd0083dffb",
+    "people": 660835,
+    "postingRecords": 590580,
+    "entryRecords": 264683
+  },
+  "rules": {
+    "qingYears": [
+      1644,
+      1911
+    ],
+    "qingOfficeDynastyCode": 20,
+    "regionRootAddressId": 7599,
+    "regionName": "浙江",
+    "entryCode": 39,
+    "entryName": "举人",
+    "targetAge": 34,
+    "ageRange": [
+      30,
+      39
+    ],
+    "minimumPostings": 4,
+    "minimumOrderedStages": 4,
+    "transitionRule": "same person + same source + next sequence equals current sequence + 1",
+    "missingPlaceRule": "do not create a place or coordinate"
+  },
+  "outputs": {
+    "allEntryPeople": 711,
+    "exactAgePeople": 10,
+    "ageBandPeople": 87,
+    "eligibleExactAgePeople": 3,
+    "eligibleAgeBandPeople": 34,
+    "continuousCareerPeople": 16,
+    "sixStagePeople": 9,
+    "entryEdges": 9,
+    "consecutiveEdges": 57,
+    "stageRecords": 93,
+    "sourceIds": [
+      9602,
+      18417
+    ]
+  },
+  "assertions": {
+    "everyPersonHasAtLeastFourStages": true,
+    "everyRecordHasCbdbCoordinates": true,
+    "noInventedCoordinates": true,
+    "sequenceGapsNotConnected": true
+  }
+}

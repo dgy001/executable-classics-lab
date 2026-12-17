@@ -1,0 +1,48 @@
+# 密钥与本地环境
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node（隧道试验残留，本项目不依赖 npm）
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# 隧道/二进制工具（体积大，本地按需下载）
+deploy/bin/
+*.exe
+
+# 日志与临时文件
+*.log
+api_probe.txt
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 打包产物
+dist/
+build/
+output/
+.playwright-cli/
+*.zip
+!static/**/*.zip

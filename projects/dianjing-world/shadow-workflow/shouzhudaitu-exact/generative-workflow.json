@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "shouzhudaitu-success-path-generative-v1",
+  "skillPath": "/Users/yourname/.codex/skills/shouzhudaitu-shadowplay-workflow",
+  "existingWorkflowModified": false,
+  "acceptsNewStory": true,
+  "directorModel": "gpt-5.6-sol",
+  "directorReasoningEffort": "high",
+  "steps": [
+    { "index": 0, "id": "input", "output": "00-input/request.json" },
+    { "index": 1, "id": "source", "output": "01-source/source.json" },
+    { "index": 2, "id": "script", "output": "02-script/story.json" },
+    { "index": 3, "id": "asset-plan", "output": "03-production/asset-plan.json" },
+    { "index": 4, "id": "rigs", "output": "04-assets/rigs/rig-manifest.json" },
+    { "index": 5, "id": "backgrounds", "output": "04-assets/backgrounds/background-manifest.json" },
+    { "index": 6, "id": "props", "output": "04-assets/props/prop-manifest.json" },
+    { "index": 7, "id": "characters", "output": "04-assets/characters/character-manifest.json" },
+    { "index": 8, "id": "motion", "output": "05-performance/script.js" },
+    { "index": 9, "id": "player", "output": "06-player/index.html" },
+    { "index": 10, "id": "audit", "output": "07-audit/report.json" }
+  ],
+  "completionRule": "11/11 deterministic artifacts plus technicalPassed=true; visualAccepted remains null until the user watches it",
+  "forbiddenSubstitutes": [
+    "copying the Shouzhudaitu final page and changing the title",
+    "creating only a frozen manifest",
+    "choosing generic action-library IDs",
+    "letting runtime guess actors or joints",
+    "using detached body-part atlases"
+  ]
+}

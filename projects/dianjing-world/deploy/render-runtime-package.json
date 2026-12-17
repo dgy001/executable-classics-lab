@@ -1,0 +1,1 @@
+{"private":true,"description":"Isolated, network-blocked renderer for the shadow-play rehearsal pipeline","dependencies":{"puppeteer-core":"21.5.2","@sparticuz/chromium":"119.0.2"}}

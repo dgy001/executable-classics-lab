@@ -1,0 +1,46 @@
+{
+  "title": "周易十卷",
+  "sourceLabel": "上海图书馆古籍循证记录 · 自动校勘片段",
+  "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+  "witnesses": [
+    {
+      "id": "auto-song",
+      "siglum": "S",
+      "label": "宋刊本循证读法片段",
+      "title": "周易十卷",
+      "date": { "label": "南宋孝宗时期", "start": 1162, "end": 1189, "precision": "reign" },
+      "text": "有它吉。明辩晢。祇既平。蒺藜。三材。反於家。决必有遇。物不可以终动，动必止之。可与言几也。无祇悔。縻。力少。蛊则饰也。遘遇也。十三字注文存。十八字注文存。",
+      "sourceName": "上海图书馆古籍知识库循证记录",
+      "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+      "license": "第十一届竞赛非商业使用",
+      "textScope": "excerpt",
+      "verification": "sample"
+    },
+    {
+      "id": "auto-yuan",
+      "siglum": "Y",
+      "label": "元相臺岳氏本循证读法片段",
+      "title": "周易十卷",
+      "date": { "label": "元", "start": 1271, "end": 1368, "precision": "dynasty" },
+      "text": "有它吉。明辩晢。祇既平。蒺藜。三材。反於家。决必有遇。物不可以终动，动必止之。可与几也。无祗悔。靡。力小。蛊则饬也。姤遇也。",
+      "sourceName": "上海图书馆古籍知识库循证记录",
+      "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+      "license": "第十一届竞赛非商业使用",
+      "textScope": "excerpt",
+      "verification": "sample"
+    },
+    {
+      "id": "auto-received",
+      "siglum": "T",
+      "label": "通行本循证读法片段",
+      "title": "周易十卷",
+      "date": { "label": "明清通行系统", "start": 1368, "end": 1911, "precision": "dynasty" },
+      "text": "有他吉。明辨晳。祗既平。藜。三才。反於其家。决必有所遇。物不可以终动止之。可与几也。无祗悔。靡。力小。蛊则饬也。姤遇也。十三字注文佚。十八字注文佚。",
+      "sourceName": "上海图书馆古籍知识库循证记录中的对校见本",
+      "sourceUri": "http://data.library.sh.cn/gj/resource/annotation/6lyaehjm36cokio8",
+      "license": "第十一届竞赛非商业使用",
+      "textScope": "excerpt",
+      "verification": "sample"
+    }
+  ]
+}

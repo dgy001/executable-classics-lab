@@ -1,0 +1,33 @@
+/* AI-generated leather skins and painted stage backdrops; motion remains code-driven. */
+.bamboo-world {
+  background: linear-gradient(180deg, #d4ae7233, #52301966),
+    url('assets/backgrounds/bamboo-grove.png') center / cover no-repeat;
+}
+
+.court-world {
+  background: linear-gradient(#77372c22, #2d120b55),
+    url('assets/backgrounds/court-hall.png') center / cover no-repeat;
+}
+
+.prison-world {
+  background: linear-gradient(#14232c88, #1b181688),
+    url('assets/backgrounds/prison.png') center / cover no-repeat;
+}
+
+.market-world {
+  background: linear-gradient(#657d7d22, #7b432955),
+    url('assets/backgrounds/east-market.png') center / cover no-repeat;
+}
+
+.ai-skinned {
+  filter: drop-shadow(6px 9px 3px #120a0799) saturate(1.08);
+}
+
+.ai-skinned .trim {
+  opacity: 0;
+}
+
+.ai-skinned .joint {
+  stroke: #2b160e;
+  stroke-width: 2;
+}

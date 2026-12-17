@@ -1,0 +1,46 @@
+export const shlEvidence = {
+  provider: "上海图书馆开放数据",
+  dataset: "古籍知识库 · 古籍普查目录",
+  retrievedDate: "2026-08-27",
+  work: {
+    title: "岳陽樓記",
+    uri: "http://data.library.sh.cn/gj/resource/work/wougskzd677nbvqa",
+  },
+  instance: {
+    title: "岳陽樓記",
+    edition: "清乾隆八年（1743）刻石清道光拓本",
+    extent: "1册",
+    responsibility: "（宋）范仲淹撰；（清）張照書",
+    source: "古籍普查目錄",
+    uri: "http://data.library.sh.cn/gj/resource/instance/a0qenpw8say26rth",
+    itemUri: "http://data.library.sh.cn/gj/resource/item/tuns2cg4id2yow7m",
+    shelfMark: "391.1/159",
+    heldBy: "湖南省圖書館",
+  },
+  duplicateInstance: {
+    uri: "http://data.library.sh.cn/gj/resource/instance/nh83of3njmg5i380",
+    itemUri: "http://data.library.sh.cn/gj/resource/item/fvmnf2wejp1rynhg",
+  },
+  author: {
+    label: "范仲淹",
+    dynasty: "宋",
+    role: "撰",
+    uri: "http://data.library.sh.cn/entity/person/d91t839bpzovnjcf",
+    linkMethod: "由作品/版本记录中的稳定人物 URI 唯一关联",
+  },
+  calligrapher: {
+    label: "張照",
+    dynasty: "清",
+    role: "書",
+    uri: "http://data.library.sh.cn/entity/person/n0vsh4l7ibxblp4d",
+  },
+  boundary: "该馆藏记录证明作品身份、责任方式、版本描述与馆藏定位；不单独证明页面所引每一句原文出现在该拓本的哪一页。上图 PDF 资源接口按简繁题名查询时未返回可开放下载页，因此本版不展示伪造的古籍原页。",
+  query: {
+    workStatus: "work_catalog_exact_unique",
+    candidateCount: 2,
+    exactCandidateCount: 1,
+    pdfTitleQueryTotal: 0,
+    rawCatalogSha256: "a610a8c9b8c71392d1356f2832188f2cbb4e6c3831d6f2c60cec0a5ea3de9ac3",
+    workInfoSha256: "b73bc4fd18b24f669068376ed4ffc7dfcbabc20677e6980a88935dbdeab52858",
+  },
+} as const;

@@ -1,0 +1,18 @@
+services:
+  web:
+    build: .
+    container_name: xungen-jiangnan
+    ports:
+      # 仅本机 / 同机 Nginx 访问时，可改为 "127.0.0.1:8787:8787"
+      - "8787:8787"
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      HOST: 0.0.0.0
+      PORT: 8787
+    restart: unless-stopped
+    volumes:
+      # 方便线上热更新演示数据，不必重建镜像
+      - ./data:/app/data:ro
+      - ./static:/app/static:ro
